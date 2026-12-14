@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="referrer" content="strict-origin-when-cross-origin">
+        <link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
+        <title>Nori - Education & Online Course WordPress Theme</title>
+        <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/bootstrap.css" />
+        <link rel="stylesheet" href="css/prism.css"/>
+        <link rel="stylesheet" href="css/style.css"/>
+    </head>
+<body>
+<div class="container">
+<div class="wrapper-left">
+  <div class="logo"> <img src="images/logo.png" alt=""/> </div>
+  <div class="nav-wrapper">
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li> <a href="#installation">Installation</a>
+          <ul>
+            <li><a href="#installation">Theme Installation</a></li>
+            <li><a href="#plugin-installation">Plugins Installation</a></li>
+            <li><a href="#wordPress-importer">Demo Content</a></li>
+            <li><a href="#one-click-installation">One Click Installation</a></li>
+            <li><a href="#update-theme">Updating Theme </a></li>
+          </ul>
+        </li>
+
+        <li><a href="#home-page">Theme Setting Up</a>
+          <ul>
+            <li><a href="#home-page">Home Page</a></li>
+            <li><a href="#menu-setting">Menu Setup</a></li>
+            <li><a href="#one-page">Build OnePage</a></li>
+            <li><a href="#sidebar-widget">Sidebar & Widgets</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#use-page-builder">Pages Setting Up</a>
+          <ul>
+            <li><a href="#use-page-builder">Page builder</a></li>
+            <li><a href="#Config-row">Creating Section</a></li>
+            <li><a href="#row-separator">Section Options</a></li>
+            <li><a href="#background-section">Set Background Section</a></li>
+            <li><a href="#build-an-example">Example HomePage</a></li>
+            <li><a href="#page-options">Page Options</a></li>
+          </ul>
+        </li>
+
+       <li><a href="#learnpress">LearnPress</a></li>
+       <li><a href="#tutor">Tutor LMS</a></li>
+       <li><a href="#event">Events</a></li>
+       <li><a href="#zoom">Zoom Conference</a></li>
+
+       <li><a href="#blog">Blog</a></li>
+       <li><a href="#portfolio">Portfolio</a></li>
+
+        <li><a href="#general-options">Theme Options</a>
+          <ul>
+            <li><a href="#general-options">General Options</a></li>
+            <li><a href="#color-options">Color Options</a></li>
+            <li><a href="#typography-options">Typography Options</a></li>
+            <li><a href="#logo-options">Logo Options</a></li>
+            <li><a href="#header-options">Header Options</a></li>
+            <li><a href="#main-menu-options">Main Menu Options</a></li>
+            <li><a href="#footer-options">Footer Options</a></li>
+            <li><a href="#title-bar-options">Title Bar Options</a></li>
+            <li><a href="#blog-options">Blog Options</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact-form-settings">Contact form 7</a></li>
+        <li><a href="#mailchimp-setting">MailChimp</a></li>
+        <li><a href="#woocommerce">WooCommerce</a></li>
+        <li><a href="#update-theme">Updates</a></li>
+      </ul>
+    </nav>
+  </div>
+  <footer> Copyright MotivoWeb 2026 </footer>
+</div>
+<div class="wrapper-right">
+<section id="introduction">
+  <h2>Nori - Consulting Business WordPress Theme</h2>
+  <ul>
+    <p>
+      Thank you for purchasing our <strong>Nori - Education &amp; Online Course WordPress Theme</strong>. We are happy that you are one of our customers and we assure you will not be disappointed. We do our best to produce top notch items with great functionality, premium designs,
+      and clear code.
+    </p>
+    <p>Nori is a <strong>WordPress Theme</strong>, mainly focused on Education niche. It is a clean and modern Education Theme. It’s suitable for any university, online course, motivation, photography, school, kindergarten and distance learning institution to get you started with ease. This theme comes packed with tons of pre-built section blocks to choose from which lets you build your own website without messing around too much. It's pages are easy to edit, making it perfect for customizing it the way you need, such as an SEO-optimized site.</p>
+    <li>By: MotivoWeb</li>
+    <li><a href="https://themeforest.net/user/motivoweb">https://themeforest.net/user/motivoweb</a></li>
+    <li>Email: <a href="mailto:support@motivoweb.com">support@motivoweb.com</a></li>
+  </ul>
+  <p class="thank-you">Thank you for purchasing our theme. If you have any questions that are beyond the scope of this documentation, please feel free to contact us via email. Thanks so much!</p>
+
+  <h5><span class="step">Files Included</span></h5>
+  <div class="content">
+    <ul class="files-included">
+        <li>Nori WordPress Theme</li>
+        <li>Child Theme</li>
+        <li>Theme Documentation</li>
+        <li>Plugins (included nori_core plugin)</li>
+     </ul>
+  </div>
+
+  <h5><span class="step">Theme Requirements</span></h5>
+  <div class="content">
+    <p>There are system requirements in order to install and setup Nori theme and its components properly. Make sure that you are running the <strong>latest version of WordPress,</strong>  <strong>PHP version 5.6</strong> or higher and <strong>MySQL version 5.6</strong> or higher. We also recommend the following PHP configuration limits. <a href="https://wordpress.org/about/requirements/">https://wordpress.org/about/requirements/</a></p>
+    <p><strong> Minimum server configuration</strong></p>
+     <pre><code class="language-html" data-lang="html">max_execution_time<span class="token space"> </span>=<span class="token space"> </span>300;<span class="token lf">
+</span>upload_max_filesize<span class="token space"> </span>=<span class="token space"> </span>128M;<span class="token lf">
+</span>post_max_size<span class="token space"> </span>=<span class="token space"> </span>128M;<span class="token lf">
+</span>max_input_time<span class="token space"> </span>=<span class="token space"> </span>300;<span class="token lf">
+</span>memory_limit<span class="token space"> </span>=<span class="token space"> </span>256M;</code></pre>
+      </div>
+ 
+</section>
+<section id="installation">
+	<h5><span class="step">Download Nori Theme</span></h5>
+  <div class="content">
+    <p>Get the <strong>Nori</strong> Theme installation package from your account(after login on Themeforest.net) at <a href="http://themeforest.net/downloads">downloads page</a> and save it to your computer. </p>
+    <p><img src="images/wp_downloads.jpg" alt="dashboard" class="img-center"></p>
+  </div>
+  <div class="content">
+    <h5><span class="step">Installation via Wordpress</span></h5>
+    <p><strong>Step 1</strong> - Login to your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Go to Appearance > Themes. Click Add new button, located at the top of the screen or Add New theme ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Click on Upload button at the top of the screen.</p>
+    <p><strong>Step 4</strong> - Choose Nori.zip.</p>
+    <p><strong>Step 5</strong> - Wait while the theme is uploaded and installed then activate the theme.</p>
+    <p><img src="images/wp_upload.png" alt="upload" class="img-center img-mid"></p>
+    <p><img src="images/wp_upload2.png" alt="upload" class="img-center img-mid"></p>
+
+    <h5><span class="step">Installation via FTP</span></h5>
+    <p><strong>Step 1</strong> - Log into your Hosting server using an FTP client (like FileZilla ).</p>
+    <p><strong>Step 2</strong> - Locate <strong>Nori.zip</strong> that you found in your ThemeForest Package and unzip it somewhere on your hard drive. Once it is unzipped it will look like a folder named Nori with all theme files in it.</p>
+    <p><strong>Step 3</strong> - Locate your Wordpress installation and upload the theme directory Nori (you unzipped in the previous step) into <i>../wp-content/themes/</i> in your Wordpress installation.</p>
+    <p><strong>Step 4</strong> - Click on the Activate button to activate Nori. Congratulations, you have now activated Nori successfully! You can now proceed with Nori Plugin Installation.</p>
+  </div>
+</section>
+<section id="plugin-installation">
+  <h5><span class="step">Install Nori Required Plugins</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - After activating the theme a notice should appear on the top of the screen, click on begin installing plugins ( see screenshots below ).</p>
+    <p><strong>Step 2</strong> - Select all the plugin,change Bulk Actions drop to Install then click apply ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Congratulation you are ready to use Nori, check the First Steps part of our documentation to see what you may want to do before starting to edit your WordPress Site.</p>
+    <p><img class="img-center img-mid" src="images/wp_install_plugins.png" alt="active all required plugins"></p>
+    <p><img class="img-center img-mid" src="images/wp_install_plugins2.png" alt="active all required plugins"></p>
+  </div>
+</section>
+<section id="wordPress-importer">
+  <h5><span class="step">WordPress Importer</span></h5>
+      <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+      <p><strong>Step 2</strong> - Go to Tools > Import. Then click on WordPress ( bottom of the list ).</p>
+      <p><strong>Step 3</strong> - A window should appear click the Install now button which is on bottom right. </p>
+      <p><strong>Step 4</strong> - Click Activate plugin & Run Importer. Then choose the <strong>content.xml</strong> file and click upload file and import Do not interrupt/cancel the import process!</p>
+      <p><strong>Step 5</strong> - Done! But you still need to set the Menu, Homepage.</p>
+      <p><img class="img-center" src="images/wp_import_demo.jpg" alt="import demo"></p>
+
+   <h5><span class="step">Theme Options Importer</span></h5>
+      <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+      <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Import/Export and import theme options<strong>(theme-options.json)</strong> .</p>
+      <p><img class="img-center" src="images/wp_import_demo2.png" alt="import demo"></p>
+
+    <h5><span class="step">Widget Importer</span></h5>
+      <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+      <p><strong>Step 2</strong> - Install plugin <a href="https://wordpress.org/plugins/widget-importer-exporter/">Widget Importer & Exporter.</a></p>
+      <p><strong>Step 3</strong> - Go to Tools > Widget Importer/Exporter and import widget<strong>(widgets.wie)</strong> .</p>
+      <p><img class="img-center" src="images/wp_import_demo3.jpg" alt="import demo"></p>
+
+      <h5><span class="step">Home Pages</span></h5>
+      <p>Nori demo theme contain <strong>10 Home pages</strong>, If you installed you don’t need to select or change the Home Page,
+        <ul>
+          <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+          <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+          <li>Choose any homepage as you want... from the dropdown for Front page</li>
+          <li>Click <strong>Save Changes</strong></li>
+        </ul>
+        <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+
+</section>
+
+<section id="one-click-installation">
+   <h5><span class="step">One Click Installation</span></h5>
+      <p><strong>Step 1</strong> - After theme installation you need to import demo data to have starting point for website creation. With our themes it is very easy to do, just one Click. Go to<strong>Appearance > Import Demo Data</strong></p>
+      <p><strong>Step 2</strong> - Choose the demo you want to install using <strong>LearnPress or Tutor LMS</strong> plugin and click on the (Import Demo ) button​ below.</p>
+      <p><strong>Step 3</strong> - Now, you need to click on <strong>Continue & Import button</strong> to import all the demo content. It might take up to 5-10 minutes depending on your internet speed and hosting service to import all the demo content.</p>
+      <p><img class="img-center img-mid" src="images/wp_import_demo7.jpg" alt="import demo"></p>
+
+
+      <p>Nori demo theme contain <strong>10 Home pages</strong>, If you installed you don’t need to select or change the Home Page,
+      <ul>
+        <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+        <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+        <li>Choose any homepage as you want... from the dropdown for Front page</li>
+        <li>Click <strong>Save Changes</strong></li>
+      </ul>
+      <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+</section>
+
+<section id="update-theme">
+   <h5><span class="step">Update Nori Theme</span></h5>
+      <p>You can download the latest version of the Nori.zip at your downloads page, after downloading there are 2 ways of updating the theme manually: </p>
+      <br>
+      <p><strong>Updating via WordPress</strong> </p>
+      <p><strong> Step 1: </strong> Navigate to <strong>Appearance > Themes</strong></p>
+      <p><strong> Step 2: </strong> Deactivate <strong>Nori theme</strong> by activating a default WordPress theme, such as; Twenty Fifteen, Twenty Seventeen. The reason for this action is to enable the deleting functionality - WordPress does not allow to delete the active theme. </p>
+      <p> <strong>Step 3: </strong> Now you will be able to <strong>delete the Nori theme</strong>, by selecting the Theme Details and then clicking on Delete (Right Bottom Corner). This won't remove the previous theme options, so the information will not alter once you install the newest version.</p>
+      <p><strong> Step 4: </strong> Press Add New on this same page, then select <strong>Upload Theme</strong>, find the “nori.zip” file on your computer and click Install Now button.</p>
+      <p><strong> Step 5: </strong> Deactivate <strong>nori_core plugin</strong> and remove it, Then Re-install from the appear notice on the top of the screen, click on begin installing plugins.</p>
+      <br>
+      <p><strong>Updating via FTP</strong> </p>
+      <p><strong> Step 1: </strong> Connect to your hosting via an FTP software</p>
+      <p><strong> Step 2: </strong> Unzip the Nori.zip file on your computer</p>
+      <p><strong> Step 3: </strong> Upload the extracted “nori.zip” folder to wp-content/themes/nori, the theme will be updated by overwriting all the files of the previous version.</p>
+      <p><strong> Step 4: </strong> Browse to wp-content/plugins/</p>
+      <p><strong> Step 5: </strong> Delete and override the “nori_core.zip” folder files with the new ones downloaded in folder plugins.</p>
+</section>
+
+<section id="use-page-builder">
+  <div class="content">
+    <h2>Page Builder</h2>
+    <p>Nori themes use <a href="https://elementor.com/" target="_blank" rel="noopener">The World's Leading WordPress Website Builder: Elementor</a>. If you're just getting started with Elementor, it's strongly recommended you go through their knowledgebase: <a href="https://elementor.com/getting-started/" target="_blank" rel="noopener">https://elementor.com/getting-started/</a></p>
+    <ul>
+      <li>once you start building your content in Elementor, you can't switch to another builder; while plain text will still be accessible, elements &amp; their corresponding styling will be lost when disabling Elementor</li>
+      <li>Nori themes are built for Elementor exclusively, so if you plan on using a different builder, this theme might not be suited for you</li>
+    </ul>
+    <h5><span class="step">Creat a New Page With Page Builder</h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel.</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Click the Add Title text to open the text box where you will add your title.</p>
+      <p><strong>Step 4</strong> - Click on (Edit with Elementor) button.</p>
+      <p><img class="img-center" src="images/wp_page_builder1.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="Config-row">
+  
+  <div class="content">
+     <h5><span class="step">Creating Section</h5>
+        <p>A section is the most basic element that you can work with. It’s the building block of every page. A section can be set as full width and spread all over the screen, or receive the content area width (by default).</p>
+        <p>After you create a section you can drag and drop a widget inside. You can also divide each section to few columns. Every page you create can contain as many sections as you want. You can drag a section above or under another one to relocate it.</p>
+        <p><strong>Add New Section:</strong> Click this button to create a new section or simply drag a widget from the panel and drop it in the content area.</p>
+        <p><strong>Select Yout Structure:</strong> Choose a structure for your section (Later, you can edit the exact width of every column).</p>
+        <p>You can edit, duplicate or delete a section. You can also save it as a template or add a new section above.</p>
+        <br>
+
+      <h5><span class="step">Inserting a Widget</h5>
+        <p><strong>Step 1</strong> - Choose an any widget, drag and drop it from the left area to the right panel.</p>
+        <p>Click the content to edit, duplicate or delete a widget. You can also save it as a Global Widget. Add Widget: Drag a widget from the left panel and drop it into a column.</p>
+        <p><img class="img-center" src="images/wp_page_builder2.jpg" alt="page builder"></p>
+        <p><strong>Step 2</strong> -To edit a widget, click the pencil icon.
+        <p><strong>Step 3</strong> -On the Panel header, you can choose to edit the widget’s content and style.Every widget has a different setting.
+        <p><strong>Step 4</strong> - You can save your current changes at any stage.When you have finished designing, click the ‘X’ button at the bottom panel and view the page.
+        <p><img class="img-center" src="images/wp_page_builder3.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="row-separator">
+  <div class="content">
+
+    <h5><span class="step">Section Options</h5>
+      <p><strong>margin & padding option</strong> - When you edit the section, you can edit the margin and padding section options.</p>
+      <p><img class="img-center" src="images/wp_page_builder4.jpg" alt="page builder"></p>
+      <br>
+    <h5><span class="step">Animation Options</h5>
+      <p>You can add column content animation for row. Simply open the column settings and go to Advanced tab, then animation section. You can adjust the settings as you like:</p>
+      <p><img class="img-center" src="images/wp_page_builder5.jpg" alt="page builder"></p>
+      <br>
+    <h5><span class="step">Separator Options</h5>
+      <p><strong>Step 1</strong> - Go to your page, Click on the Edit This Section (pencil icon)</p>
+      <p><strong>Step 2</strong> - Select layout tap</p>
+      <p><strong>Step 3</strong> - Select row style of this row, position separator (top - bottom - top and bottom), color separator then click Save changes</p>
+      <p><img class="img-center" src="images/wp_page_builder6.jpg" alt="page builder"></p>
+      <br>
+  </div>
+</section>
+
+<section id="background-section">
+  <div class="content">
+    <h5><span class="step">Color Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Section Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This section</p>
+      <p><strong>Step 4</strong> - Click on Style tab , then select Background color</p>
+      <p><img class="img-center" src="images/wp_page_builder7.jpg" alt="page builder"></p>
+      <br>
+
+      <p><strong>Background Mode</strong> If you add dark color to background section, and you want to change the content to fix this dark background, you can selct (Dark) from section option mod.
+      <p><img class="img-center" src="images/wp_page_builder9.jpg" alt="page builder"></p>
+      <br>
+
+    <h5><span class="step">Fixed Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page, and click Add section</p>
+      <p><strong>Step 2</strong> - Select the section Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This section</p>
+      <p><strong>Step 4</strong> - Add parallax type background for row (Note: If no image is specified, parallax will use background image from Design Options).</p>
+      <p><img class="img-center" src="images/wp_page_builder8.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Click on Style tab, then add a Background Image change the attachment option to Fixed and then Saves changes</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with Fixed background</p>
+    </div>
+  </section>
+
+  <section id="home-page">
+    <div class="document-content">
+      <h5><span class="step">Setting a static page as Home</span></h5>
+        <p>If you installed <strong>Nori Demo Data,</strong> you don’t need to create a new Home Page,
+          you just need to choose from the list Home Pages that were automatically created from the demo content, following these steps:</p>
+          <ul>
+			  <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+			  <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+			  <li>Choose any homepage as you want... from the dropdown for Front page</li>
+			  <li>Click <strong>Save Changes</strong></li>
+          </ul>
+          <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+          <p><strong>Save all your changes!</strong></p>
+    </div>
+  </section>
+  
+  <section id="menu-setting">
+    <div class="document-content">
+         <h5><span class="step">Creating your menu</span></h5>
+         <p><strong>Step 1</strong> - Login to the WordPress Dasrdoard.</p>
+         <p><strong>Step 2</strong> - From the 'Appearance' menu on the left-hand side of the Dasrdoard, select the 'Menus' option to bring up the Menu Editor.</p>
+         <p><img class="img-center" src="images/wp_mega_menu1.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select Create a new menu at the top of the page.</p>
+         <p><strong>Step 4</strong> - Enter a name for your new menu in the Menu Name box.</p>
+         <p><strong>Step 5</strong> - Click the Create Menu button.</p>
+         <p>Your menu is now defined, and you can now add pages to it (steps below).</p>
+
+         <h5><span class="step">Adding pages to your menu</span></h5>
+         <p>The Screen Options allow you to choose which items you can use to add to a menu. Certain items, like Posts are hidden by default. The Screen Options are located in the top right corner of your WordPress Dasrdoard.</p>
+         <p><strong>Step 1</strong> - Locate the pane entitled Pages.
+         <p><strong>Step 2</strong> - Within this pane, select the View All link to bring up a list of all the currently published Pages on your site.
+         <p><img class="img-center" src="images/wp_mega_menu2.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select the Pages that you want to add by clicking the checkbox next to each Page's title.
+         <p><strong>Step 4</strong> - Click the Add to Menu button located at the bottom of this pane to add your selection(s) to the menu that you created in the previous step.</p>
+         <p><strong>Step 5</strong> - Click the Save Menu button once you've added all the menu items you want.</p>
+         <p>Your custom menu has now been saved.</p>
+
+         <h5><span class="step">Assigning a Menu to a Location</span></h5>
+         <p>Once you've created a menu and filled it with items, it's time to assign it to one of the theme pre-defined locations.</p>
+         <p><strong>Step 1</strong> - Go to Appearance > Menus and click Manage Locations.</p>
+         <p><strong>Step 2</strong> - Assign each Theme Location with a menu. You can assign menus to multiple Theme Locations.</p>
+         <p><strong>Step 3</strong> - Click the Save Changes button.</p>
+         <p><img class="img-center" src="images/wp_mega_menu3.jpg" alt="mega menu"></p>
+         <h5><span class="step">Mega Menu</span></h5>
+         <p>Nori features Mega Menus. The mega menus are available only for top level navigations items only in "Main Menu" area.</p>
+         <p>Follow the steps below to create a mega menu:</p>
+         <p><strong>Step 1</strong> - Add a an item to the menu editor. This has to be a top level item!</p>
+         <p><strong>Step 2</strong> - Click on arrow icon in the top right-hand and exapnd.</p>
+         <p><strong>Step 3</strong> - Seclect the columns number you want to use (from 2 to 4) in Submenu Type.</p>
+         <p><img class="img-center" src="images/wp_mega_menu4.jpg" alt="mega menu"></p>
+         <p><strong>Step 4</strong> - Now, you need to add child menu items, which will represent columns in the mega menu.</p>
+         <p>First level of child items will represent Titles in each of 3 columns.</p>
+         <p>Add 3 sub child menu items, like on the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu5.jpg" alt="mega menu"></p>
+         <p><strong>Step 5</strong> - Now, add child items to each of those columns. This will represent your actual sub-menu pages. Take a look at the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu6.jpg" alt="mega menu"></p>
+         <p><strong>Step 6</strong> - If you want to Remove the Titles (First Column, Second Column Third Column) Go back to the Mega menu setting and check Hide Mega Menu heading.</p>
+
+         <h5><span class="step">Page Option Menu</span></h5>
+         <p> For each page you can change the Meun and header style. please go to Go to your page (ex:homepage) > scroll to (page option) section > (Header) tab > Select Menu.</p>
+         <p><img class="img-center" src="images/wp_mega_menu7.jpg" alt="mega menu"></p>
+    </div>
+  </section>
+  
+  <section id="one-page">
+    <div class="document-content">
+      <h5><span class="step">Building OnePage</span></h5>
+      <p>Home OnePage aims to focus the user's attention to the content that they want. When you choose an item on Main Menu of OnePage, it immediately navigates to the section that you've chosen</p>
+      <ul>
+        <li><b>OnePage</b> style was used for <a href="http://motivoweb.com/Nori">Home Version 01</a> Demo</li>
+      </ul>
+      <p>If you want to build your Home OnePage please consult our guide below:</p>
+      <p><strong>Step 1</strong> - You just have to create a Menu with Links as items.</p>
+      <p><img src="images/wp-one-page1.jpg"></p>
+      <p><strong>Step 2</strong> - Go to your homepage, anywhere you want the menu item to navigate to section, please edit row by Elementor Builder and type id on field: Row ID</p>
+      <p><img src="images/wp-one-page2.jpg"></p>
+    </div>
+  </section>
+
+<section id="sidebar-widget">
+  <div class="document-content">
+      <h5><span class="step">Sidebars and Widgets</span></h5>
+      <p>theme comes with Custom widget created specially for the theme.</p>
+      <p>To set the Widget go to Appearance > Widgets.</p>
+      <p><img src="images/wp-sidebar-widgets2.jpg"></p>
+  </div>
+</section>
+
+<section id="build-an-example">
+  <div class="content">
+    <h5>Elements area on page</h5>
+    <p><strong>This is guide on how to build home page manually for <a href="https://motivoweb.com/Nori/?page_id=109">Nori HOME PAGE 01</a></strong></p>
+    <p><img src="images/wp_page_builder28.jpg"></p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="content">
+      <h5><span class="step">Add Portfolio Items</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click the 'Portfolio' tab.</p>
+      <p><strong>Step 3</strong> - Click the 'Add New' sub-tab.</p>
+      <p><strong>Step 4</strong> - Start filling in the blanks: enter your portfolio title in the upper field, and enter your portfolio body content in the main post editing box below it.</p>
+      <p><strong>Step 5</strong> - Add categories to your item, the tags will be used as a filter on Portfolio Template pages.</p>
+      <p><strong>Step 6</strong> - Upload a featured image for your portfolio item then publish it.</p>
+      <p><strong>Step 7</strong> - Scroll down until you see the Portfolio Settings to Select thumbnail Link Type .</p>
+      <p><strong>Step 8</strong> - To create your portfolio content using Elementor, click on <strong>Edit with Elementor</strong> button.</p>
+      <p><img src="images/wp-portfolio.jpg"></p>
+
+      <h5><span class="step">Create Portfolio page</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Elementor Editor, click on <strong>Edit with Elementor</strong> button.( you need to have the Elementor Builder plugin activated )</p>
+      <p><strong>Step 4</strong> - Add Portfolio Widget</p>
+      <p><img src="images/wp-portfolio2.jpg"></p>
+      <p><strong>Step 6</strong> - The Portfolio Settings should appear. You can customize the Portfolio by modifying the settings</p>
+      <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="learnpress">
+  <div class="content">
+        <h5><span class="step">LearnPress</h5>
+        <p>Nori Theme provides complete support of popular LMS(Learning Management System) plugin <strong><a href="https://wordpress.org/plugins/learnpress/" target="_blank">LearnPress</a></strong>. If you want to know more about LearnPress then read the articles below.</p>
+        <ul>
+            <li><strong>LearnPress Main Documentation</strong> - <a href="https://docspress.thimpress.com/admin-learnpress-4-0/" target="_blank">Click Here</a></li>
+            <li><strong>LearnPress Installation Guide</strong> - <a href="https://docspress.thimpress.com/install-learnpress-4-0/" target="_blank">Click Here</a></li>
+            
+            <br>
+            <li><strong class="step">Courses and Lessonse</strong> - <a href="https://learnpresslms.com/docs/learnpress/admin-guide/courses/" target="_blank">Click Here</a></li>
+            <p>you can create, edit or add a new course or lesson from Course > Add New Course. There are many options in the “Course Settings” section for you to configure your course.</p>
+            <p><img src="images/lp-course.jpg"></p>
+            <iframe class="embed-responsive-item" width="560" height="315" src="https://www.youtube.com/embed/NYQV4zVWjOQ" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+            <br><br>
+            <li><strong class="step">Quizzes</strong> </li>
+            <p>In this setting you can see the list of all quizzes in the course. You can edit, delete, Add an new quiz from here. Follow the video below.</p>
+            <iframe class="embed-responsive-item" width="560" height="315" src="https://www.youtube.com/embed/XUMH8IzHo7A" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+            <br><br>
+            <li><strong class="step">Questions</strong> </li>
+            <p>In this setting you can see the list of all questions in the course. You can edit, delete, add an new Questions from here. You can find out which Questions is assigned with which course from LearnPress > Quizzes > New Quiz.</p>
+            <p><img src="images/lp-questions.jpg"></p>
+            
+            <br>
+            <li><strong class="step">Orders</strong> </li>
+            <p>From here you can see how many order you have. You can see that how many courses has been sold out from your site. And who is the buyer. And you can see the order status if they are completed or processing.</p>
+            <p><img src="images/lp-orders.jpg"></p>
+            <br>
+            <li><strong class="step">Categories</strong></li>
+            <p>In this section you can see the course categories list. You can add new categories or edit existing categories from here.</p>
+            <p><img src="images/lp-categories.jpg"></p>
+            <br>
+            <li><strong class="step">Tags</strong> </li>
+            <p>In this section you can see the course Tags list. You can add new Tags or edit existing Tags from here.</p>
+            <p><img src="images/lp-tags.jpg"></p>
+            <br>
+            <li><strong class="step">Statistics</strong> </li>
+            <p>From here you can see the statistics of your site. You can see how many people has visited on your site and you can also see course statistics, order statistics etc.</p>
+            <p><img src="images/lp-statistics.jpg"></p>
+            <br>
+            <li><strong class="step">Add-ons</strong> </li>
+            <p>From here you can install add-ons such as assignment add-ons etc. There are few add-ons that are for free. And most of them are paid for LearnPress LMS plugin.</p>
+            <p><img src="images/lp-addons.jpg"></p>
+            <br>
+            <li><strong class="step">Settings</strong> </li>
+            <p>In the general settings of the LMS you can set the pages like the checkout page, profile page, terms and condition page and many more from the page setup. See the screenshots below.</p>
+            <p><img src="images/lp-settings-page-setup.jpg"></p>
+            <p>You can also find currency settings in general section. You can select your currency, currency position, thousands separator, decimal separator and The number of decimals from here. See the screenshots below.</p>
+            <p><img src="images/lp-settings-currency.jpg"></p>
+            <br>
+            <p>If you wanted to know about more settings of LearnPress Setting follow the video below.</p>
+            <iframe class="embed-responsive-item" width="560" height="315" src="https://www.youtube.com/embed/qvS4Ln3pdoI" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            <br><br>
+            <li><strong class="step">Student Guide</strong> - <a href="https://docspress.thimpress.com/student-learnpress/" target="_blank">Click Here</a></li>
+            <li><strong class="step">Overall FAQ</strong> - <a href="https://docspress.thimpress.com/faqs/" target="_blank">Click Here</a></li>
+            <br>
+            <li><strong class="step">LearnPress Archive</strong></li>
+            <p>The archive settings learnpress course from Appearance > theme options > Course (learnPress) > Courses Archive.</p>
+            <p><img src="images/lp-archive.jpg"></p>
+            <br>
+            <li><strong class="step">LearnPress Course Single</strong></li>
+            <p>This Option panel change learnpress course single page settings from Appearance > theme options > Course (learnPress) > Course single.</p>
+            <p><img src="images/lp-single-page.jpg"></p>
+        </ul>
+  </div>
+</section>
+
+<section id="tutor">
+  <div class="content">
+    <h5><span class="step">Tutor</h5>  
+      <ul> 
+      <li><strong>Tutor Main Documentation</strong> - <a href="https://docs.themeum.com/tutor-lms/" target="_blank">Click Here</a></li>  
+      <br>
+      <p>In this setting you can show the list all courses of your education website. From here you can edit courses, delete courses, add new courses etc. You can edit course's name slag etc.</p>     
+      <p><img src="images/tb-courses.jpg"></p>
+      <br>
+      <li><strong class="step">Categories</strong></a></li>
+      <p>From here you can see all categories. You can also add, delete, edit categories from here.</p>
+      <p><img src="images/tb-categories.jpg"></p>
+      <br>
+      <li><strong class="step">Tags</strong></a></li>
+      <p>In this setting you can see the list of all tags. You can edit, delete, add new tags from here.</p>
+      <p><img src="images/tb-tags.jpg"></p>
+      <br><br>
+      <li><strong class="step">Students</strong></a></li>
+      <p>From here you can see how many students you have, and the students who have purchased.</p>
+      <p><img src="images/tb-students.jpg"></p>
+      <br>
+      <li><strong class="step">Announcements</strong></a></li>
+      <p>Using this setting you can make an announcement for the students. You can edit, delete, or add a new announcement from here.</p>
+      <p><img src="images/tb-announcements.jpg"></p>
+      <br>
+      <li><strong class="step">Quiz Attempts</strong></a></li>
+      <p>You can see how many Quiz attempts were happened on your education site.</p>
+      <p><img src="images/tb-quiz-attempts.jpg"></p>
+      <br>
+      <li><strong class="step">Q & A</strong></a></li>
+      <p>Using this Q & A setting you can see how many Q & A sessions have been done on your education site.</p>
+      <p><img src="images/tb-QA.jpg"></p>
+      <br>
+      <li><strong class="step">Add-ons</strong></a></li>
+      <p>From here you can use addon of tutor LMS. But you can only use these add-ons if you buy Tutor Pro LMS.</p>
+      <p><img src="images/tb-addon.jpg"></p>
+      <br>
+      <li><strong class="step">Tutor Archive</strong></li>
+      <p>The archive settings tutor course from Appearance > theme options > Course (Tutor) > Courses Archive.</p>
+      <p><img src="images/tb-archive.jpg"></p>
+      <br>
+      <li><strong class="step">Tutor Course Single</strong></li>
+      <p>This Option panel change tutor course single page settings from Appearance > theme options > Course (Tutor) > Course single.</p>
+      <p><img src="images/tb-single-page.jpg"></p>
+    </ul>
+  </div>
+</section>
+
+<section id="event">
+  <div class="content">
+     <h5><span class="step">WP Events Manager plugin</h5>
+     <p><strong>Step 1</strong> - Navigate to Events Manager > Events > Add New.</p>
+     <p><img src="images/event1-1.jpg"></p>
+     <p><strong>Step 2</strong> - Add the title of your event then setup all the details in Event Settings.</p>
+     <p><img src="images/event1-2.jpg"></p>
+     <p>Note: Go to Events Manager > Bookings to see the number of booking for each event (ID).</p>
+     <p><img src="images/event1-3.jpg"></p>
+     <p><strong>Step 3</strong> - setting of the event, go to Events Manager > Settings. Here you'll have 4 tabs: General, Pages, Emails, Checkout to setup your event.</p>
+     <p><img src="images/event1-4.jpg"></p>
+
+
+     <h5><span class="step"> The Events Calendar plugin</h5>
+      <p><strong>Step 1</strong> - Navigate to Events > Events > Add New.</p>
+     <p><strong>Step 2</strong> - Add the title of your event then setup all the details in Event Settings.</p>
+     <p><img src="images/event2-1.jpg"></p>
+     <p><strong>Step 3</strong> - add the events calendar setting (Time & Date, Location, Organizers, Event Website, Event Cost).</p>
+     <p><img src="images/event2-2.jpg"></p>
+  </div>
+</section>
+
+<section id="zoom">
+  <div class="content">
+    <h5><span class="step">Video Conferencing with Zoom plugin</h5>
+    <p>Nori Theme provides complete support <strong><a href="https://wordpress.org/plugins/video-conferencing-with-zoom-api/" target="_blank">Video Conferencing with Zoom</a></strong> plugin.</p>
+    <p><strong>Step 1</strong> -  First, you need to activate the plugin Video Conferencing with Zoom.</p>
+    <p><img src="images/zoom1.jpg"></p>
+
+    <p><strong>Step 2</strong> - Step 2: Navigate to Zoom Meeting > Settings, then you need to create a Zoom API Key. Click on <a href="https://deepenbajracharya.com.np/zoom-conference-wp-plugin-documentation/">this guide</a> and follow the instruction.</p>
+    <p><img src="images/zoom2.jpg"></p>
+
+    <p><strong>Step 3</strong> - After pasting the API Key and API Secret Key into the Zoom Meeting settings page, scroll down and click Save Changes, then click Check API connection, you should have API worked now.</p>
+    <p><strong>Step 4</strong> - In order to Add Meetings, follow the guide at the <a target="_blank" href="https://deepenbajracharya.com.np/zoom-conference-wp-plugin-documentation/"><strong>Zoom Conference Page</strong></a></p>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="content">
+    <h5><span class="step">Create Blog page</h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Click on <strong>Edit with Elementor</strong> button ( you need to have the Elementor Builder plugin activated )</p>
+      <p><strong>Step 4</strong> - Select the Blog Wigdet. </p>
+      <p><img src="images/wp_page_builder11.jpg"></p>
+      <p><strong>Step 5</strong> - After finishing, Publish the page.</p>
+      <br>
+
+    <h5><span class="step">Create a Blog Post</h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Posts > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then add Categories, Tags and Featured Image.</p>
+      <p><img src="images/wp_page_builder10.jpg"></p>
+      <p>It's recommended you only use <strong>Elementor</strong> for design-heavy blog posts. Once you create your content using Elementor, there's no coming back to the default editor.</p>
+      <p>To create your content using Elementor, edit the post and click on <strong>Edit with Elementor</strong> button.</p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <p>For each page you can change the title style, title background color, select to use a slider and much more! Check the screenshot and read the documentation to see how it works </p>
+
+    <h5><span class="step">General setting</h5>
+    <p><strong>Body Layout</strong> - Select body layout for page ( Boxed - Wide - Lines  ).</p>
+    <p><strong>Container Width	</strong> - Select container width layout for page ( 1170px - 1240px - 1440px).</p>
+    <p><strong>Mouse Cursor </strong> - Select mouse cursor for page ( Style1 - Style2 - Style3 - Style4).</p>	
+    <p><strong>Theme Color	</strong> - Select theme color for page (Blue - Purple - Orange - Rose - Green).</p>
+    <p><strong>Theme Primary Font </strong> - Select theme primary font for page (Roboto - Syne - Cabin - Inter ... ).</p>
+    <p><strong>Body Background	</strong> - Select body background for page.</p>
+    <p><img src="images/wp-page-options.jpg"></p>
+
+
+    <h5><span class="step">Header setting</h5>
+    <p><strong>Select Header</strong> - Select header layout for page.</p>
+    <p><strong>Logo</strong> - Select an image logo for page.</p>
+    <p><strong>Select Menu</strong> - Select menu for page.</p>
+    <p><strong>Select Position</strong> - Select position menu for page.</p>
+    <p><strong>Disable Stick Menu</strong> - Disable Stick Menu for page.</p>
+    <p><img src="images/wp-page-options1.jpg"></p>
+
+
+    <h5><span class="step">Title Bar setting</h5>
+    <p><strong>Background</strong> - Select Background title bar for page.</p>
+    <p><strong>Select page title</strong> - Select style title bar for page ( No page title - Page title V2 - Page title V3 - Page title V4 - Page title V5 ).</p>
+    <p><strong>Sup Title</strong> - Can add sup title for page.
+    <p><img src="images/wp-page-options2.jpg"></p>
+
+    <h5><span class="step">Footer setting</h5>
+    <p><strong>Select Footer</strong> - Select footer layout for page ( Footer V1 - Footer V2 - Footer V3 - Footer V4).</p>
+    <p><img src="images/wp-page-options3.jpg"></p>
+
+</div>
+</section>
+
+<section id="general-options">
+  <h2>Theme Options</h2>
+  <div class="document-content">
+    <p>The theme comes with an extensive Theme Options Panel. From the Theme options panel you will be able to set or change the color of the theme, layout, header style, social icons and a lot more. You should take the time to go through all of these options to ensure that you are getting the most out of the theme.</p>
+    <p>Click <strong> Appearance > Theme Options </strong>to access the Theme Options Panel.</p>
+
+    <h5><span class="step">General setting</span></h5>
+    <p><strong>Layout</strong> - Body layout with wide or boxed.</p>
+    <p><strong>Page Loader</strong> - Enable/Disable page loader.</p>
+    <p><img src="images/wp_theme_options.jpg"></p>
+    <br>
+    <p>- For each page you can change ( Body Layout - Container Width - Mouse Cursor ) from page > page option.</p>
+    <p><img src="images/wp-page-options.jpg"></p>
+  </div>
+</section>
+
+<section id="color-options">
+  <div class="document-content">
+    <h5><span class="step">Color setting</span></h5>
+    <p><strong>Theme Stylesheet</strong> - Set stylesheet to change colors.</p>
+    <p><strong>Body Background</strong> - Body background with image, color, etc.</p>
+    <p><strong>Primary Color</strong> - Set primary color.</p>
+    <p><strong>Secondary Color</strong> - Set secondary color.</p>
+    <p><img src="images/wp_theme_options2.jpg"></p>
+    <br>
+    <p>- For each page you can change theme color from page > page option > general teb > theme color option.</p>
+    <p><img src="images/wp-page-options4.jpg"></p>
+  </div>
+</section>
+
+<section id="typography-options">
+  <div class="document-content">
+    <h5><span class="step">Typography</span></h5>
+    <p><strong>Body Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>H1/H2/H3/H4/H5/H6 Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><img src="images/wp_theme_options3.jpg"></p>
+    <br>
+    <p>- For each page you can change theme primary font type from page > page option > general teb > Primary font & socondary font.</p>
+    <p><img src="images/wp-page-options5.jpg"></p>
+  </div>
+</section>
+
+<section id="logo-options">
+  <div class="document-content">
+    <h5><span class="step">Logo setting</span></h5>
+    <p><strong>Logo</strong> - Select an image file for your logo.</p>
+    <p><img src="images/wp_theme_options4.jpg"></p>
+
+    <p><strong>favicon</strong> - go to Appearance » Customize and click on the ‘Site Identity’ tab.</p>
+    <p><img src="images/wp_theme_optionsfav.jpg"></p>
+    <br>
+    <p>- For each page you can change logo from page > page option > header tab > logo.</p>
+    <p><img src="images/wp-page-options6.jpg"></p>
+
+    
+  </div>
+</section>
+
+<section id="header-options">
+  <div class="document-content">
+    <h5><span class="step">Header setting</span></h5>
+    <p><strong>Header Layout</strong> - Select header layout in your site.</p>
+    <p><img src="images/wp_theme_options5.jpg"></p>
+    <br>
+    <p>- For each page you can change header from page > page option > header tab.</p>
+    <p><img src="images/wp-page-options7.jpg"></p>
+  </div>
+</section>
+
+<section id="main-menu-options">
+  <div class="document-content">
+    <h5><span class="step">Main Menu setting</span></h5>
+    <p><strong>Fixed</strong> - Enable/Disable fixed menu.</p>
+    <p><strong>Stick</strong> - Enable/Disable stick menu.</p>
+    <p><strong>First Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Background</strong> - Seclect background for menu.</p>
+    <p><strong>Background Sub Level</strong> - Seclect background for dropdown menu.</p>
+    <p><img src="images/wp_theme_options6.jpg"></p>
+  </div>
+</section>
+
+<section id="footer-options">
+  <div class="document-content">
+    <h5><span class="step">Footer setting</span></h5>
+    <p> Nori Theme comes with different Footer Layout. We've also created <strong>Elementor Footer Builder</strong> Option. You can simply go to your Dashboard and navigate to Footers. Here you can create different types of Footer with Elementor. Here you'll find all the Nori default <strong>Footer layouts</strong> and all the Footer names which have been created with Elementor. All you need to select your preferred Footer Layout. You can also enable/disable Footer Scroll To <strong>Back Top Button</strong> option and <strong>fixed Footer</strong>.</p>
+    <p><img src="images/wp_theme_options7.jpg"></p>
+    <br>
+    <p>- For each page you can change Footer from page > page option > footer tab.</p>
+    <p><img src="images/wp-page-options3.jpg"></p>
+  </div>
+</section>
+
+<section id="title-bar-options">
+  <div class="document-content">
+    <h5><span class="step">Title Bar setting</span></h5>
+    <p><strong>Dimensions (Height) Option</strong> - Enter the value of Height for Title Bar.</p>
+    <p><strong>Padding</strong> - Enter the value of padding for Title Bar.</p>
+    <p><strong>Background</strong> - Seclect background for Title Bar.</p>
+    <p><strong>Canvas Style</strong> - Seclect canvas style for Title Bar ( Snow - Particles - Animator ).</p>
+    <p><strong>Title Bar Heading</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Title Bar Path</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Text</strong> - Enter sub text of Title Bar.</p>
+    <p><strong>Sub Text Format</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Delimiter</strong> - Enter Delimiter of page breadcrumb in Title Bar.</p>
+    <p><img src="images/wp_theme_options9.jpg"></p>
+
+    <p>- For each page you can change the title bar from page > page option > Title Bar tab.</p>
+    <p><img src="images/wp-page-options2.jpg"></p>
+  </div>
+</section>
+
+<section id="blog-options">
+  <div class="document-content">
+    <h5><span class="step">Blog setting</span></h5>
+    <p><strong>Select Layout</strong> - Select layout of blog.</p>
+    <p><strong>Content Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Sidebar Right Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Read More Text</strong> - Enter text of label button read more in blog.</p>
+    <p><strong>Show share</strong> - Show or not share on your single blog.</p>
+    <p><strong>Show Navigation</strong> - Show or not post navigation on your single blog.</p>
+    <p><strong>Show Author</strong> - Show or not post author on your single blog.</p>
+    <p><strong>Show Comment</strong> - Show or not post comment on your single blog.</p>
+    <p><img src="images/wp_theme_options10.jpg"></p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <h5><span class="step">Page setting</span></h5>
+    <p><strong>Show Page Comment</strong> - Show or not page comment on your page.</p>
+    <p><img src="images/wp_theme_options11.jpg"></p>
+  </div>
+</section>
+
+<section id="contact-form-settings">
+	<div class="document-content">
+   <h5><span class="step">Contact Forms Settings</span></h5>
+   <p>You can do step by step as image below to build contact form</p>
+   <iframe width="560" height="315" src="https://www.youtube.com/embed/eBn4Qjp4F3w" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" spellcheck="false"></iframe>
+   <p><img src="images/wp_contact_form1.jpg"></p>
+   <p><img src="images/wp_contact_form2.jpg"></p>
+   <p>You can visit <a href="https://wordpress.org/plugins/contact-form-7/" target="_blank">Contact Form 7 Plugin</a> to further details.</p>
+   <p>Or copy and paste content to <b>Form</b> field like this:</p>
+   <p>Example: Value Content for Contact form</p>
+   <p><textarea data-lang="html">
+   <div class="row">
+        <div class="col-sm-6 input">
+           [text* your-name class:input_field_line placeholder "Name *"]
+        </div>
+        <div class="col-sm-6 input">
+          [email* your-email class:input_field_line placeholder "Email *"]
+        </div>
+    </div>
+    
+    <div class="row">
+       <div class="col-sm-6 input">
+         [text your-subject class:input_field_line placeholder "Subject"] 
+      </div>
+       <div class="col-sm-6 input">
+           [text your-phone class:input_field_line placeholder "phone number"]
+        </div>
+    </div>
+
+    <div class="row">
+      <div class="col-sm-12 input">
+         [textarea your-message id:your-message x4 class:input_field_line placeholder "Message"]
+       </div>
+    </div>
+
+    <div class="row">
+       <div class="col-sm-12">
+         [submit class:button class:primary class:outline "SEND"]
+       </div>
+    </div> 
+   </textarea></p>
+</section>
+
+			<section id="mailchimp-setting">
+					<div class="document-content">
+          <h5><span class="step">Mail Chimp Settings</span></h5>
+					<p><strong>Step 1</strong> Go to <b>MailChimp for WP > MailChimp Settings</b></p>
+					<p><img src="images/wp_mailchimp1.png"></p>
+					<p><strong>Step 2</strong></p>
+					<p><img src="images/wp_mailchimp2.png"></p>
+					<p><strong>Step 3</strong></p>
+					<p><img src="images/wp_mailchimp3.png"></p>
+					<p><strong>Step 4</strong></p>
+					<p><img src="images/wp_mailchimp4.png"></p>
+					<p><strong>Step 5</strong></p>
+					<p><img src="images/wp_mailchimp5.png"></p>
+					<p><strong>Step 6</strong></p>
+					<p><img src="images/wp_mailchimp6.png"></p>
+			</section>
+
+      <section id="woocommerce">
+        <div class="document-content">
+         <h5><span class="step"> Set Up WooCommerce ( eShop )</span></h5>
+         <p>Nori themes is 100% compatible with the WooCommerce plugin for WordPress.
+          It includes full design integration of the WooCommerce pages, shortcodes and widgets.</p>
+         <p>If you want to use Woocommerce you will have to install the plugin, to do so go to <strong> Plugins > Add New , search for Woocommerce.
+          The Plugin you need to install is WooCommerce - excelling eCommerce by WooThemes</strong> </p>
+         <p><img src="images/woocommerce1.jpg"></p>
+         <p>For full documentation visit the following websites:</p>
+         <ul>
+  					<li> <a href="http://www.woothemes.com/woocommerce/">WooCommerce Plugin Page</a></li>
+  					<li> <a href="http://docs.woothemes.com/documentation/plugins/woocommerce/woocommerce-user-guide/getting-started/">WooCommerce Documentation</a></li>
+  					<li> <a href="http://wordpress.org/support/plugin/woocommerce">WooCommerce Community Forums</a></li>
+  					<li> <a href="http://docs.woothemes.com/document/woocommerce-shortcodes/">WooCommerce Builtin Shortcodes</a></li>
+  				</ul>
+      </section>
+
+      <section id="update-theme">
+				<div class="document-content">
+          <h5><span class="step">Theme Update via WordPress</span></h5>
+          <p>Updating the theme via WordPress is very similar to the install process via WordPress.</p>
+          <p>Follow the steps below to update your theme via WordPress:</p>
+          <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+          <p><strong>Step 2</strong> - Go to Appearance > Themes.</p>
+          <p><strong>Step 3</strong> - Deactivate the Nori Theme by simply activating a different theme. Once you activate a different theme, you can delete the Nori theme.</p>
+          <p><strong>Step 4</strong> - Delete the Nori Theme. Do not worry, your content will not be lost!</p>
+          <p><strong>Step 5</strong> - Then simply upload the new Nori.zip” file in the Appearance > Themes section. Click on the Install Themes tab at the top and choose to upload the zip file. You have this step explained in section: Theme Installation via WordPress.</p>
+
+          <h5><span class="step">Theme Update via FTP</span></h5>
+          <p>Updating the theme via FTP is very similar to the install process via FTP.</p>
+          <p>Follow the steps below to update your theme via FTP:</p>
+          <p><strong>Step 1</strong> - Go to .../wp-content > themes location on your server using a FTP client and backup your "Nori" theme folder by saving it to your computer, or you can choose to simply delete it. Your content will not be lost.</p>
+          <p><strong>Step 2</strong> - Download the new version of Nori theme from your Themeforest and retrieve Nori folder by unpacking the zip that you download from Themeforest and Nori_(version.number).zip.</p>
+          <p><strong>Step 3</strong> - Then simply drag and drop the new "Nori" theme folder into .../wp-content > themes location. Choose to “Replace” the current one if you did not delete it.</p>
+          <p><strong>Step 4</strong> - Log into your WordPress Dasrdoard, go to Appearance > Themes and activate the new Nori theme.
+
+          <h2>Thank you for purchasing our theme</h2>
+          <p>If you have any questions that are beyond the scope of this documentation or have any troubles configuring your website applications with the above settings you can contact the MotivoWeb Support Team by signing up and submit a new topic. MotivoWeb Support Team will be glad to assist you.</p>
+          Please Send Email: <a href="mailto:suport@motivoweb.com">suport@motivoweb.com</a></p>
+          <p><strong>Thanks so much for purchasing Nori!</strong></p>
+
+        </div>
+			</section>
+</div>
+  <script src="js/jquery.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="js/prism.js"></script>
+  <script src="js/jquery.easing.js"></script>
+  <script src="js/jquery.scrollTo.js"></script>
+  <script src="js/clipboard.min.js"></script>
+  <script src="js/perfectscroll.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

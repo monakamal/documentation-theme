@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<html>
+<head lang="en">
+<meta charset="UTF-8">
+<title>Teba - Documentions</title>
+<link rel="stylesheet" href="css/prism.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/jquery.easing.js"></script>
+<script src="js/jquery.scrollTo.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/clipboard.min.js"></script>
+<script src="js/perfectscroll.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<div class="wrapper-left">
+  <div class="logo"> <img src="images/logo.svg" alt=""/> </div>
+  <div class="nav-wrapper">
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li> <a href="#installation">Installation</a>
+          <ul>
+            <li><a href="#theme-installation">Theme Installation</a></li>
+            <li><a href="#plugin-installation">Plugins Installation</a></li>
+            <li><a href="#wordPress-importer">Demo Content</a></li>
+            <li><a href="#one-click-installation">One Click Installation</a></li>
+            <li><a href="#update-premium-plugins">Update Premium Plugins</a></li>
+            <li><a href="#update-theme"> Updating Theme </a></li>
+          </ul>
+        </li>
+
+        <li><a href="#home-page">Theme Setting Up</a>
+          <ul>
+            <li><a href="#home-page">Home Page</a></li>
+            <li><a href="#menu-setting">Menu Setup</a></li>
+            <li><a href="#one-page">Build OnePage</a></li>
+            <li><a href="#sidebar-widget">Sidebar & Widgets</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#use-page-builder">Pages Setting Up</a>
+          <ul>
+            <li><a href="#use-page-builder">Create Page</a></li>
+            <li><a href="#Config-row">Config Row</a></li>
+            <li><a href="#Config-column">Config Column</a></li>
+            <li><a href="#elements">Page Element</a></li>
+            <li><a href="#full-section">Create Full width Section</a></li>
+            <li><a href="#row-separator">Separator Section</a></li>
+            <li><a href="#background-section">Set Background Section</a></li>
+            <li><a href="#building-homepage">Build HomePage</a></li>
+            <li><a href="#build-an-example">Example HomePage</a></li>
+            <li><a href="#page-options">Page Options</a></li>
+          </ul>
+        </li>
+
+       <li><a href="#blog">Blog</a></li>
+       <li><a href="#portfolio">Portfolio</a></li>
+
+        <li><a href="#general-options">Theme Options</a>
+          <ul>
+            <li><a href="#general-options">General Options</a></li>
+            <li><a href="#color-options">Color Options</a></li>
+            <li><a href="#typography-options">Typography Options</a></li>
+            <li><a href="#logo-options">Logo Options</a></li>
+            <li><a href="#header-options">Header Options</a></li>
+            <li><a href="#main-menu-options">Main Menu Options</a></li>
+            <li><a href="#footer-options">Footer Options</a></li>
+            <li><a href="#title-bar-options">Title Bar Options</a></li>
+            <li><a href="#blog-options">Blog Options</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact-form-settings">Contact form 7</a></li>
+        <li><a href="#mailchimp-setting">MailChimp</a></li>
+        <li><a href="#woocommerce">WooCommerce</a></li>
+        <li><a href="#update-theme">Updates</a></li>
+      </ul>
+    </nav>
+  </div>
+  <footer> Copyright MOTIVOWEB 2018 </footer>
+</div>
+<div class="wrapper-right">
+<section id="introduction">
+  <h2>Teba - IT Solutions & Services WordPress Theme</h2>
+  <ul>
+    <p><strong>Teba</strong> is a Powerful & Modern IT Solutions , IT Business , Consulting , Software , Startup , Technology etc. WordPress theme created with latest design trends according to all your needs to create professional and hig performance website.</p>
+    <li>By: MOTIVOWEB</li>
+    <li><a href="https://themeforest.net/user/motivoweb">https://themeforest.net/user/motivoweb</a></li>
+    <li>Email: <a href="mailto:info@motivoweb.com">support@motivoweb.com</a></li>
+  </ul>
+  <p class="thank-you">Thank you for purchasing our theme. If you have any questions that are beyond the scope of this documentation, please feel free to contact us via email. Thanks so much!</p>
+
+  <h5><span class="step">Files Included</span></h5>
+  <div class="content">
+    <ul class="files-included">
+        <li>Teba WordPress Theme</li>
+        <li>Child Theme</li>
+        <li>Theme Documentation</li>
+        <li>Plugins (included Visual Composer and Revolution Slider plugins)</li>
+     </ul>
+  </div>
+
+  <h5><span class="step">Code navigation</span></h5>
+  <div class="content">
+    <p> Teba includes other folders. Please see explanation below for more details: </p>
+    <ul class="display-table">
+      <li><strong>assets</strong>: Store sass , js, resource default and another plugin for theme. Besides include file for demo data. </li>
+      <li><strong>framework</strong>: Store all functions</li>
+      <li><strong>languages</strong>: Store .pot for translate to another language</li>
+      <li><strong>vc_templates</strong>: Store template that override visual composer</li>
+    </ul>
+  </div>
+</section>
+<section id="theme-installation">
+	<h5><span class="step">Download Teba Theme</span></h5>
+  <div class="content">
+    <p>Get the <strong>teba</strong> Theme installation package from your account(after login on Themeforest.net) at <a href="http://themeforest.net/downloads">downloads page</a> and save it to your computer. </p>
+    <p><img src="images/wp_downloads.jpg" alt="dashboard" class="img-center"></p>
+  </div>
+  <div class="content">
+    <h5><span class="step">Installation via Wordpress</span></h5>
+    <p><strong>Step 1</strong> - Login to your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Go to Appearance > Themes. Click Add new button, located at the top of the screen or Add New theme ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Click on Upload button at the top of the screen.</p>
+    <p><strong>Step 4</strong> - Choose teba.zip.</p>
+    <p><strong>Step 5</strong> - Wait while the theme is uploaded and installed then activate the theme.</p>
+    <p><img src="images/wp_upload.jpg" alt="dashboard" class="img-center"></p>
+
+    <h5><span class="step">Installation via FTP</span></h5>
+    <p><strong>Step 1</strong> - Log into your Hosting server using an FTP client (like FileZilla ).</p>
+    <p><strong>Step 2</strong> - Locate <strong>teba.zip</strong> that you found in your ThemeForest Package and unzip it somewhere on your hard drive. Once it is unzipped it will look like a folder named teba with all theme files in it.</p>
+    <p><strong>Step 3</strong> - Locate your Wordpress installation and upload the theme directory teba (you unzipped in the previous step) into <i>../wp-content/themes/</i> in your Wordpress installation.</p>
+    <p><strong>Step 4</strong> - Click on the Activate button to activate teba. Congratulations, you have now activated teba successfully! You can now proceed with teba Plugin Installation.</p>
+    <p> You can watch the video about installation via FTP following this tutorial.</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/VN9Um5DMXjs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""> </iframe>
+  </div>
+</section>
+<section id="plugin-installation">
+  <h5><span class="step">Install Teba Required Plugins</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - After activating the theme a notice should appear on the top of the screen, click on begin installing plugins ( see screenshots below ).</p>
+    <p><strong>Step 2</strong> - Select all the plugin,change Bulk Actions drop to Install then click apply ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Congratulation you are ready to use teba, check the First Steps part of our documentation to see what you may want to do before starting to edit your WordPress Site.</p>
+    <p><img class="img-center" src="images/wp_install_plugins.jpg" alt="active all required plugins"></p>
+  </div>
+</section>
+<section id="wordPress-importer">
+  <h5><span class="step">WordPress Importer</span></h5>
+  <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+  <p><strong>Step 2</strong> - Go to Tools > Import. Then click on WordPress ( bottom of the list ).</p>
+  <p><strong>Step 3</strong> - A window should appear click the Install now button which is on bottom right. </p>
+  <p><strong>Step 4</strong> - Click Activate plugin & Run Importer. Then choose the <strong>content.xml</strong> file and click upload file and import Do not interrupt/cancel the import process!</p>
+  <p><strong>Step 5</strong> - Done! But you still need to set the Menu, Homepage.</p>
+  <p><img class="img-center" src="images/wp_import_demo.jpg" alt="import demo"></p>
+
+   <h5><span class="step">Theme Options Importer</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Import/Export and import theme options.</p>
+   <p><img class="img-center" src="images/wp_import_demo2.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Widget Importer</span></h5>
+    <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Install plugin Widget Importer & Exporter.</p>
+    <p><strong>Step 3</strong> - Go to Tools > Widget Importer/Exporter and import widget.</p>
+    <p><img class="img-center" src="images/wp_import_demo3.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Revolution Importer</span></h5>
+    <p><strong>Step 1</strong> - Go to "Revolution Slider"</p>
+    <p><strong>Step 2</strong> - Click "Import Slider" button</p>
+    <p><strong>Step 3</strong> - When a popup appear, click "Browse" and select one of zip sliders(these files include in main file downloaded) file.</p>
+    <p><strong>Step 4</strong> - Click "Import Slider" button to start import the selected slider</p>
+    <p>Repeat the steps to import all</p>
+    <p><img class="img-center" src="images/wp_import_demo4.jpg" alt="import demo"></p>
+</section>
+
+<section id="one-click-installation">
+   <h5><span class="step">One Click Installation</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Demo Importer</p>
+   <p><img class="img-center" src="images/wp_import_demo5.jpg" alt="import demo"></p>
+</section>
+
+<section id="update-premium-plugins">
+   <h5><span class="step">Premium plugins Update Process</span></h5>
+   <p>Please note that teba theme does include updates for our Premium Plugins (<a title="rev slider" href="https://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a>), however, this does not mean that you will receive an individual license for these Premium Plugins. Due to Envato’s licensing rules, we can only issue updates for these plugins when we issue a theme update. Please continue reading below for further information on the process of how these updates are given.</p>
+   
+   <p>When you purchase a theme that bundles <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a>, you get to use these Premium Sliders with the theme. However, your purchase of teba theme does not give you an <strong>individual license</strong> for the <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a> to use or download as you wish.</p>
+   
+   <p>Due to license rules, we can only issue new plugin updates when we issue new theme updates. So anytime teba theme are updated, the latest plugin for the <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380" target="_blank">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a> will be included. This is according to the licensing rules enforced by Envato, and is something out of our control and must abide by.</p>
+   
+   <p><strong>To update the plugins:</strong> </p>
+   <p><strong> Step 1: </strong> - Deactivate WP Bakery Page Builder & Revolution Slider and remove it:.</p>
+   <p><img class="img-center" src="images/wp_update_plugin1.jpg" alt="page builder"/></p>
+   <p><strong> Step 2: </strong> - Re-install WP Bakery Page Builder & Revolution Slider : </p>
+   <p><img class="img-center" src="images/wp_update_plugin2.jpg" alt="page builder"/></p>
+</section>
+
+<section id="update-theme">
+   <h5><span class="step">Update Teba Theme</span></h5>
+   <p>You can download the latest version of the Teba.zip at your downloads page, after downloading there are 2 ways of updating the theme manually: </p>
+   <br>
+   <p><strong>Updating via WordPress</strong> </p>
+   <p><strong> Step 1: </strong> Navigate to Appearance > Themes </p>
+   <p><strong> Step 2: </strong> Deactivate Ave by activating a default WordPress theme, such as; Twenty Fifteen, Twenty Seventeen. The reason for this action is to enable the deleting functionality - WordPress does not allow to delete the active theme. </p>
+   <p> <strong> Step 3: </strong> Now you will be able to delete the Teba theme, by selecting the Theme Details and then clicking on Delete (Right Bottom Corner). This won't remove the previous theme options, so the information will not alter once you install the newest version.</p>
+   <p><strong> Step 4: </strong> Press Add New on this same page, then select Upload Theme, find the Teba.zip file on your computer and click Install Now button.</p>
+	<br>
+   <p><strong>Updating via FTP</strong> </p>
+   <p><strong> Step 1: </strong> Connect to your hosting via an FTP software</p>
+   <p><strong> Step 2: </strong> Unzip the Teba.zip file on your computer</p>
+   <p><strong> Step 3: </strong> Upload the extracted Ave theme folder to wp-content/themes/teba, the theme will be updated by overwriting all the files of the previous version.</p>
+</section>
+
+<section id="use-page-builder">
+  <div class="content">
+    <h2>Use Page Builder</h2>
+    <h5><span class="step">Creat a new page with page builder</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel.</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Click on Backend Editor.</p>
+    <p><img class="img-center" src="images/wp_page_builder1.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Add and modify Row Layout</h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder2.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon) to Edit the Row element ( in our example we use row with 3 columns filled with text block ) </p>
+    <p><img class="img-center" src="images/wp_page_builder4.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - To change the Row layout ( number of columns ) you need to click the second Icon from the left then select a layout or custom to make your own </p>
+    <p><img class="img-center" src="images/wp_page_builder5.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Duplicate Element</span></h5>
+    <p><strong>Pages Icon</strong> - To Duplicate Row or Module you need to click the Pages icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder7.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Remove Element</span></h5>
+    <p><strong>Trash Box Icon</strong> - To Remove Row, Column or Module you need to click the Trash Box icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder8.jpg" alt="page builder"></p>
+
+    <h5><span class="step">About Row / Column / Custom heading / Text Block Design options</h5>
+    <p><strong>Design Options</strong> - When you edit row / column / custom heading / text block module, you can edit the design options.</p>
+    <p><img class="img-center" src="images/wp_page_builder9.jpg" alt="page builder"></p>
+    <p>Row / Custom Heading / Text Block element have a default Bottom Margin of 35 pixel, you may want to set it to 0 if you don't want to have bottom space.</p>
+    <p><img class="img-center" src="images/wp_page_builder10.jpg" alt="page builder"></p>
+    <p>Left and Right Margin should NEVER be modified, please left blank</p>
+    <p><img class="img-center" src="images/wp_page_builder12.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="Config-row">
+  <h5><span class="step">Configure row</span></h5>
+  <div class="content">
+    <p> Content management is a breeze with Fortuna and it requires absolutely no coding skills. Using a highly customized version of the Visual Composer plugin the theme offers a user friendly Drag'n'Drop interface for easy page creation and editing. Follow these simple steps to create a Page with teba: </p>
+    <p><strong>Step 1</strong> - Go to <b>Pages > Add new</b> in your Dashboard. Add a Title to your Page (top field).</p>
+    <p><strong>Step 2</strong> - Switch to <b>Backend Editor</b> if you are currently under Classic Mode (button below Title field).</p>
+    <p><strong>Step 3</strong> - Start adding page content by clicking on the Plus button or <b>Add Element</b>.</p>
+    <p><img src="images/wp_page_builder21.jpg" alt=""/></p>
+    <p><strong>Step 4</strong>The <b>Add Element</b> Popup appears, click on the first element in order to add a new <b>Row</b> to your page. A Row is a main building block of a page, you can split your Rows into Columns, place various elements into your rows, set Row Backgrounds, effects etc.</p>
+    <p><img src="images/wp_page_builder14.jpg" alt=""/></p>
+    <p><strong>Step 5</strong> - Once you have the new Row added to your page you can split that Row into Columns in order to organize elements nicely in it. Once you split your Row into column you can start adding different Page Elements into your columns. If you want to edit your Row/Column Settings click on the small Pen icon (top right corner of the Row/Column). You can also Duplicate your Row with the Icon (duplicate icon) next to it or Remove the Row/Column with the icon to the right (trash bin icon).</p>
+    <p><img src="images/wp_page_builder22.jpg" alt=""/></p>
+  </div>
+  
+  <h5><span class="step">Row Animation</span></h5>
+  <div class="content">
+  <p>You can add row content animation for row. Simply open the row settings and go to animation tab. You can adjust the settings as you like:</p>
+  <p><img src="images/wp_page_builder22_3.jpg" alt=""/></p>
+  </div>
+</section>
+
+<section id="Config-column">
+  <h5><span class="step">Columns on Mobile/Desktop</span></h5>
+  <div class="content">
+  <p> You can hide the columns on specific devices. Simply open the column settings and go to Responsive Options tab. You can adjust the settings as you like:</p>
+  <p><img src="images/wp_page_builder22_1.jpg" alt=""/></p>
+  </div>
+
+  <h5><span class="step">Columns Parallax Options</span></h5>
+  <div class="content">
+  <p>You can add Parallax animation for columns. Simply open the column settings and go to Columns Parallax tab. You can adjust the settings as you like:</p>
+  <p><img src="images/wp_page_builder22_2.jpg" alt=""/></p>
+  </div>
+</section>
+
+<section id="elements">
+  <h5><span class="step">Add / Edit Page Elements</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - Click on one of the Plus Icons within the column you want to add a new element to.</p>
+    <p><img src="images/wp_page_builder25.jpg" alt=""/></p>
+    <p><strong>Step 2</strong> - The Page Elements dialog will appear, click on the element you want to add to your Column/Row.</p>
+    <p><img src="images/wp_page_builder26.jpg" alt=""/></p>
+    <p><strong>Step 3</strong>- The Element Settings Dialog of the Element you are adding appears. Customize your element anyway you want, then click <b>Save</b>.</p>
+    <p><strong>Step 4</strong> - Your element is now in the Column you added it to. Once you hover your newly added element you will see a small popup that let's you manage it. You can do the following with your elements:</p>
+    <p><b>Move</b> - Drag your element via the Direction Icon to move it around within the Column,Row or Page.</p>
+    <p><b>Edit</b> - Click on the Pen Icon to edit your Element's properties.</p>
+    <p><b>Clone</b> - Click on the Copy Icon to duplicate your Element.</p>
+    <p><b>Delete</b> - Click on the Trash Bin Icon to remove your Element.</p>
+    <p><img src="images/wp_page_builder27.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="full-section">
+  <div class="content">
+    <h5><span class="step">Create Full width Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder13.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> -Click on the Edit This Row (pencil icon)</p>
+    <p><img class="img-center" src="images/wp_page_builder15.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - Change the Type setting to Full width content then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder16.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+
+<section id="row-separator">
+  <div class="content">
+    <h5><span class="step">Create Row Separator Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page, Click on the Edit This Row (pencil icon)</p>
+    <p><strong>Step 2</strong> - Select Custom options tap</p>
+    <p><strong>Step 3</strong> - Select row style of this row, position separator (top - bottom - top and bottom), color separator then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder_row.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="background-section">
+  <div class="content">
+      <h5><span class="step">Set Color Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Click on Design Options , select Background color and content text color</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+
+	  <h5><span class="step">Set Fixed Background Section</span></h5>
+      <p><strong>Step 4</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Update or Publish your page and you should now have a section with background fixed</p>
+
+      <h5><span class="step">Parallax Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Add parallax type background for row (Note: If no image is specified, parallax will use background image from Design Options).</p>
+      <p><img class="img-center" src="images/wp_page_builder19.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with parallax background</p>
+
+      <h5><span class="step">Video Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - If checked, video will be used as row background.</p>
+      <p><img class="img-center" src="images/wp_page_builder20.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - You can edit the Design options ( remove margin and add padding "optional" ) and then Saves Changes and Update / Publish your page. You should now have a Full width Section with Video</p>
+    </div>
+  </section>
+
+  <section id="home-page">
+    <div class="document-content">
+      <h5><span class="step">Setting a static page as Home</span></h5>
+        <p>If you installed <strong>teba Demo Data,</strong> you don’t need to create a new Home Page,
+          you just need to choose from the list Home Pages that were automatically created from the demo content, following these steps:</p>
+          <ul>
+			  <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+			  <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+			  <li>Choose any homepage as you want... from the dropdown for Front page</li>
+			  <li>Click <strong>Save Changes</strong></li>
+          </ul>
+          <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+          <p><strong>Save all your changes!</strong></p>
+    </div>
+  </section>
+  
+  <section id="menu-setting">
+    <div class="document-content">
+         <h5><span class="step">Creating your menu</span></h5>
+         <p><strong>Step 1</strong> - Login to the WordPress Dasrdoard.</p>
+         <p><strong>Step 2</strong> - From the 'Appearance' menu on the left-hand side of the Dasrdoard, select the 'Menus' option to bring up the Menu Editor.</p>
+         <p><img class="img-center" src="images/wp_mega_menu1.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select Create a new menu at the top of the page.</p>
+         <p><strong>Step 4</strong> - Enter a name for your new menu in the Menu Name box.</p>
+         <p><strong>Step 5</strong> - Click the Create Menu button.</p>
+         <p>Your menu is now defined, and you can now add pages to it (steps below).</p>
+
+         <h5><span class="step">Adding pages to your menu</span></h5>
+         <p>The Screen Options allow you to choose which items you can use to add to a menu. Certain items, like Posts are hidden by default. The Screen Options are located in the top right corner of your WordPress Dasrdoard.</p>
+         <p><strong>Step 1</strong> - Locate the pane entitled Pages.
+         <p><strong>Step 2</strong> - Within this pane, select the View All link to bring up a list of all the currently published Pages on your site.
+         <p><img class="img-center" src="images/wp_mega_menu2.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select the Pages that you want to add by clicking the checkbox next to each Page's title.
+         <p><strong>Step 4</strong> - Click the Add to Menu button located at the bottom of this pane to add your selection(s) to the menu that you created in the previous step.</p>
+         <p><strong>Step 5</strong> - Click the Save Menu button once you've added all the menu items you want.</p>
+         <p>Your custom menu has now been saved.</p>
+
+         <h5><span class="step">Assigning a Menu to a Location</span></h5>
+         <p>Once you've created a menu and filled it with items, it's time to assign it to one of the theme pre-defined locations.</p>
+         <p><strong>Step 1</strong> - Go to Appearance > Menus and click Manage Locations.</p>
+         <p><strong>Step 2</strong> - Assign each Theme Location with a menu. You can assign menus to multiple Theme Locations.</p>
+         <p><strong>Step 3</strong> - Click the Save Changes button.</p>
+         <p><img class="img-center" src="images/wp_mega_menu3.jpg" alt="mega menu"></p>
+         <h5><span class="step">Mega Menu</span></h5>
+         <p>teba features Mega Menus. The mega menus are available only for top level navigations items only in "Main Menu" area.</p>
+         <p>Follow the steps below to create a mega menu:</p>
+         <p><strong>Step 1</strong> - Add a an item to the menu editor. This has to be a top level item!</p>
+         <p><strong>Step 2</strong> - Click on arrow icon in the top right-hand and exapnd.</p>
+         <p><strong>Step 3</strong> - Seclect the columns number you want to use (from 2 to 4) in Submenu Type.</p>
+         <p><img class="img-center" src="images/wp_mega_menu4.jpg" alt="mega menu"></p>
+         <p><strong>Step 4</strong> - Now, you need to add child menu items, which will represent columns in the mega menu.</p>
+         <p>First level of child items will represent Titles in each of 3 columns.</p>
+         <p>Add 3 sub child menu items, like on the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu5.jpg" alt="mega menu"></p>
+         <p><strong>Step 5</strong> - Now, add child items to each of those columns. This will represent your actual sub-menu pages. Take a look at the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu6.jpg" alt="mega menu"></p>
+         <p><strong>Step 6</strong> - If you want to Remove the Titles (First Column, Second Column Third Column) Go back to the Mega menu setting and check Hide Mega Menu heading.</p>
+    </div>
+  </section>
+  
+  <section id="one-page">
+    <div class="document-content">
+      <h5><span class="step">Building OnePage</span></h5>
+      <p>Home OnePage aims to focus the user's attention to the content that they want. When you choose an item on Main Menu of OnePage, it immediately navigates to the section that you've chosen</p>
+      <ul>
+        <li><b>OnePage</b> style was used for <a href="http://motivoweb.com/teba">Home Version 01</a> Demo</li>
+      </ul>
+      <p>If you want to build your Home OnePage please consult our guide below:</p>
+      <p><strong>Step 1</strong> - You just have to create a Menu with Links as items.</p>
+      <p><img src="images/wp-one-page1.jpg"></p>
+      <p><strong>Step 2</strong> - Go to your homepage, anywhere you want the menu item to navigate to section, please edit row by Visual Composer and type id on field: Row ID</p>
+      <p><img src="images/wp-one-page2.jpg"></p>
+    </div>
+  </section>
+
+<section id="sidebar-widget">
+  <div class="document-content">
+      <h5><span class="step">Sidebars and Widgets</span></h5>
+      <p>theme comes with Custom widget created specially for the theme.</p>
+      <p>To set the Widget go to Appearance > Widgets.</p>
+      <p><img src="images/wp-sidebar-widgets1.jpg"></p>
+      <p><img src="images/wp-sidebar-widgets2.jpg"></p>
+  </div>
+</section>
+
+<section id="building-homepage">
+<h5><span class="step">Building Hompage</span></h5>
+<div class="document-content">
+<p>Now you can start fiddling with <strong>Visual Composer</strong> to build your home page with any design that you like.</p>
+<p>In case you don't have time for experience with it, you can switch to <strong>Classic Mode</strong> and use one of the shortcode sets provided below to build your frontshop based on one of the pre-made home page we offer.</p>
+<p>To create a page similar to Homepage in our the demo, choose the <b>Classic Mode</b> and switch to the <b>Text</b> tab, then paste this code into the content of your page:</p>
+<ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home1">Home page 1</a></li>
+  <li><a data-toggle="tab" href="#home2">Home page 2</a></li>
+  <li><a data-toggle="tab" href="#home3">Home page 3</a></li>
+  <li><a data-toggle="tab" href="#home4">Home page 4</a></li>
+  <li><a data-toggle="tab" href="#home5">Home page 5</a></li>
+  <li><a data-toggle="tab" href="#home6">Home page 6</a></li> 
+</ul>
+<div class="tab-content">
+
+<div id="home1" class="tab-pane fade in active">
+  <h7><strong><a href="http://motivoweb.com/teba/">Home page 1</a></strong></h7>
+  <p>
+    <textarea data-lang="html">[vc_row row_separator="round" color_separator="svg_white"][vc_column][rev_slider_vc alias="corporate-1"][/vc_column][/vc_row][vc_row][vc_column css=".vc_custom_1565278673466{margin-top: -120px !important;}"][vc_row_innexr][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style8" icon="animated" icon_animated="animated-basic_gear" animation="yes" hover_animation="yes" title="Data Analytics" link="|||"]We’re full service which means we’ve got you covered on design and digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style8" icon="animated" icon_animated="animated-basic_anticlockwise" animation="yes" hover_animation="yes" title="IT Design"]We’re full service which means we’ve got you covered on design and digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style8" icon="animated" icon_animated="animated-basic_lock" animation="yes" hover_animation="yes" title="Data Security"]We’re full service which means we’ve got you covered on design and content.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1591905916966{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][vc_row_inner][vc_column_inner][title_box teba_template="title-box-style1" title="Offer The Latest Software And Solutions To Our customers!" subtitle="15 YEARS OF EXPERIENCE" content_box="We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives."][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1591837493286{padding-top: 30px !important;}"][vc_column_inner width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="41" translate_to_y="-97" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style5" image="249" icon="pe7stroke" icon_pe7stroke="pe-7s-medal" title_box="Improve and Innovate with the Teba Trends"][/vc_column_inner][vc_column_inner width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" css=".vc_custom_1598651153294{padding-top: 30px !important;}" translate_from_y="58" translate_to_y="-122" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style5" image="250" icon="pe7stroke" icon_pe7stroke="pe-7s-config" title_box="Experience the culture that make us stand out."][/vc_column_inner][vc_column_inner width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="45" translate_to_y="-80" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style5" image="251" icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title_box="we provide truly prominent IT solutions"][/vc_column_inner][vc_column_inner width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" css=".vc_custom_1598651137205{padding-top: 30px !important;}" translate_from_y="52" translate_to_y="-126" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style5" image="252" icon="pe7stroke" icon_pe7stroke="pe-7s-tools" title_box="Reliable Multi-function Technology"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1591844909261{padding-top: 150px !important;padding-bottom: 100px !important;background-color: #fcf5ee !important;}" mo_init_translate_y="90" mo_init_translate_z="59" mo_init_rotate_x="-41"][vc_column][title_box teba_template="title-box-style1" title="Preparing for your success, we provide truly prominent IT solutions." subtitle="MANAGED IT SERVICES" content_box="We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise we design and code clean websites and app!" position="text-left"][vc_row_inner css=".vc_custom_1591843775655{padding-top: 30px !important;}"][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][process_box teba_template="process-box-style1" number_step="01" title="Tracking Operations" link="#"]We’re full service which means we’ve got you covered on design and digital.[/process_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][process_box teba_template="process-box-style1" number_step="02" title="Inventory Management" link="#"]We’re full service which means we’ve got you covered on design and digital.[/process_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][process_box teba_template="process-box-style1" number_step="03" title="Card processing" link="#"]We’re full service which means we’ve got you covered on design and digital.[/process_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][process_box teba_template="process-box-style1" number_step="04" title="Developing a strategy" link="#"]We’re full service which means we’ve got you covered on design and digital.[/process_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white" content_bg_color="bg-dark" content_color="white_txt" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1591836385611{padding-top: 150px !important;padding-bottom: 150px !important;}" mo_duration="1500" mo_init_translate_y="80" mo_init_translate_z="15" mo_init_rotate_y="1" mo_init_rotate_x="-20"][vc_column][vc_row_inner][vc_column_inner width="1/2"][title_box teba_template="title-box-style1" title="We listen and work together to create a truly unique experience" subtitle="Perfect IT Support" position="text-left"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]Smart &amp; productive help desk software that helps in tracking issues. Now troubleshoot your problems easily with our smart App. Our help desk system offers client support. We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise, we design and code clean websites and apps!
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row][vc_column css=".vc_custom_1591838318516{margin-top: -100px !important;}"][vc_row_inner][vc_column_inner width="1/3" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="-1" translate_to_y="-19" offset="vc_col-lg-4 vc_col-md-4"][image_box teba_template="image-box-style4" image="172" icon="animated" icon_animated="animated-basic_download" animation="yes" hover_animation="yes" title_box="Driving customer outcomes using new technology perspectives" link_box="url:%23|||"][/vc_column_inner][vc_column_inner width="1/3" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="0" translate_to_y="-122" offset="vc_col-lg-4 vc_col-md-4"][image_box teba_template="image-box-style4" image="170" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title_box="Questions every business owner must be able to answer correctly" link_box="url:%23|||"][/vc_column_inner][vc_column_inner width="1/3" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_to_y="37" offset="vc_col-lg-4 vc_col-md-4"][image_box teba_template="image-box-style4" image="171" icon="animated" icon_animated="animated-basic_headset" animation="yes" hover_animation="yes" title_box="Driving customer outcomes using new technology perspectives"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row canvas="particles1" css=".vc_custom_1598235937497{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style1" title="Improve Efficiency &amp; Provide Better Experience By Our IT Solutions!" subtitle="Our philosophy" content_box="We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives."][vc_row_inner css=".vc_custom_1591828225133{padding-right: 10% !important;padding-left: 10% !important;}"][vc_column_inner width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="86" translate_to_y="-75"][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_anticlockwise" animation="yes" hover_animation="yes" title="IT helpdesk support" link="|||"]We’re full service which means we’ve got you covered on design and digital.[/icon_box][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title="Business Planning" link="|||"]We’re full service which means we’ve got you covered on design and digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" css=".vc_custom_1598651845013{padding-top: 30px !important;}" translate_from_y="58" translate_to_y="-122"][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_gear" animation="yes" hover_animation="yes" title="Analytic Solutions" link="|||"]We’re full service which means we’ve got you covered on design and digital.[/icon_box][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_clockwise" animation="yes" hover_animation="yes" title="IT &amp; Software Solutions" link="|||"]We’re full service which means we’ve got you covered on design and digital.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1591818535964{padding-top: 100px !important;padding-bottom: 100px !important;background-color: #fcf5ee !important;}"][vc_column][title_box teba_template="title-box-style1" title="Get the latest insights" subtitle="BLOGS &amp; NEWS" content_box="Stay updated with the latest trends and digital news by reading our articles written by specialists in their industry."][vc_row_inner][vc_column_inner][vc_empty_space height="30px"][blog tpl="grid3" columns="3" posts_per_page="3" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1591846040751{padding-top: 100px !important;padding-bottom: 130px !important;}" mo_init_translate_y="60" mo_init_translate_z="32" mo_init_rotate_x="-29"][vc_column][vc_row_inner][vc_column_inner][title_box teba_template="title-box-style1" title="Team Of Experts" subtitle="OUR TEAM" content_box="We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives."][/vc_column_inner][/vc_row_inner][vc_row_inner el_class="tablet_column_full" css=".vc_custom_1591845522640{padding-top: 30px !important;}"][vc_column_inner width="1/5"][team image="148" name="MO zaghloul" position="CEO founder" facebook_link="#" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/5" css=".vc_custom_1591845907926{padding-top: 30px !important;}"][team image="149" name="mona zaghloul" position="Web Developer" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/5"][team image="150" name="Mai Mohamed" position="Product Designer" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/5" css=".vc_custom_1591845921125{padding-top: 30px !important;}"][team image="152" name="Shoruq Ali" position="IT Specialist" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/5"][team image="151" name="Amir Reba" position="Web Designer" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1591818551935{padding-top: 100px !important;padding-bottom: 200px !important;background-color: #fcf5ee !important;}"][vc_column][title_box teba_template="title-box-style1" title="Featured clients success stories" subtitle="Latest news" content_box="We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise we design and code clean websites and app!"][/vc_column][/vc_row][vc_row full_width="stretch_row" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1591825027856{margin-top: -200px !important;}"][vc_column][testimonial tpl="tpl4" col_lg="4" col_md="2" loop="true" autoplay="true" nav="true"][single_testimonial image="156" author="mona kamal" position="CEO founder" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Qualified Employees"][single_testimonial image="159" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Years Of Experience"][single_testimonial image="157" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Performance Delivered"][single_testimonial image="158" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Satisfied Clients"][single_testimonial image="160" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Support and Maintenance"][/testimonial][/vc_column][/vc_row][vc_row css=".vc_custom_1591915461250{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column width="1/2" offset="vc_col-lg-6 vc_col-md-12"][title_box teba_template="title-box-style1" title="Keep Your Business Safe &amp; Ensure High Availability." subtitle="KNOW OUR BUSINESS" content_box="We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives." position="text-left"][vc_row_inner css=".vc_custom_1591917371518{padding-top: 30px !important;}"][vc_column_inner width="5/6"][accordion accordion="%5B%7B%22accordion_item%22%3A%22futuristic%20IT%20solutions%22%2C%22accordion_description%22%3A%22Our%20focus%20is%20on%20delivering%20you%20the%20absolute%20best%20support%2C%20guiding%20you%20through%20training%2C%20and%20providing%20forward-thinking%20industry%20solutions.%5Cn%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Digital%20solution%20for%20your%20startup%20agency%22%2C%22accordion_description%22%3A%22Our%20focus%20is%20on%20delivering%20you%20the%20absolute%20best%20support%2C%20guiding%20you%20through%20training%2C%20and%20providing%20forward-thinking%20industry%20solutions.%5Cn%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Outsourced%20IT%20Services%20For%20Small%20Business%22%2C%22accordion_description%22%3A%22Our%20focus%20is%20on%20delivering%20you%20the%20absolute%20best%20support%2C%20guiding%20you%20through%20training%2C%20and%20providing%20forward-thinking%20industry%20solutions.%5Cn%5Cn%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" offset="vc_col-lg-6 vc_col-md-12"][single_fancy_image enable_shadow="yes" enable_roudness="yes" enable_reveal="yes" reveal_direction="bt" parallax="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" image="253" translate_from_y="46" translate_to_y="-53" reveal_color="#14133b"][vc_row_inner][vc_column_inner css=".vc_custom_1591914321435{margin-top: -38% !important;}"][video_button video_link="#"][/vc_column_inner][/vc_row_inner][vc_column_text]
+<p style="text-align: center; padding-top: 15px;"><strong>Learn more about our Success Stories <span style="color: #141733;"><a style="color: #141733;" href="#"><span style="text-decoration: underline;">Video Showcase</span></a></span></strong></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row css=".vc_custom_1591915430127{padding-top: 100px !important;padding-bottom: 100px !important;background-color: #fcf5ee !important;}"][vc_column width="1/2" offset="vc_col-lg-6 vc_col-xs-12"][title_box teba_template="title-box-style1" title="To make requests for further information, contact us." subtitle="Contact us" content_box="We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise we design and code clean websites and app!" position="text-left"][vc_row_inner css=".vc_custom_1591928298279{padding-top: 15px !important;padding-right: 10% !important;}"][vc_column_inner width="1/2"][icon_box teba_template="icon-box-style2" icon="animated" icon_animated="animated-basic_headset" animation="yes" hover_animation="yes" title="Quick Contact" link="|||"]Call Us 24/7
++2 (057) 456 789 12[/icon_box][icon_box teba_template="icon-box-style2" icon="animated" icon_animated="animated-basic_clock" animation="yes" hover_animation="yes" title="Opening Hours" link="|||"]From Monday – Friday
+8 am to 7 pm[/icon_box][/vc_column_inner][vc_column_inner width="1/2"][icon_box teba_template="icon-box-style2" icon="animated" icon_animated="animated-basic_accelerator" animation="yes" hover_animation="yes" title="Business Phone" link="|||"]Email: contact@motivo.com
+Phone: + (057) 123 456 769[/icon_box][icon_box teba_template="icon-box-style2" icon="animated" icon_animated="animated-basic_geolocalize-05" animation="yes" hover_animation="yes" title="Postal Address" link="|||"]PO Box 16122 Collins Street West, Victoria 8007 Australia[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" css=".vc_custom_1598652413950{padding-top: 50px !important;}" offset="vc_col-lg-6 vc_col-xs-12"][contact-form-7 id="59"][/vc_column][/vc_row] 
+</textarea>
+  </p>
+</div>
+
+<div id="home2" class="tab-pane fade">
+  <h7><strong><a href="https://motivoweb.com/teba/home/home-page-2/">Home page 2</a></strong></h7>
+  <p>
+    <textarea data-lang="html">[vc_row canvas="particles2" css=".vc_custom_1597434004928{background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-section1.jpg?id=163) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column width="2/3" css=".vc_custom_1592785166166{padding-top: 10% !important;}"][vc_row_inner css=".vc_custom_1595889474173{padding-right: 15% !important;}"][vc_column_inner css=".vc_custom_1572034525037{padding-right: 0px !important;padding-left: 0px !important;}"][vc_empty_space height="150px"][vc_column_text css=".vc_custom_1596067165869{margin-bottom: 0px !important;}"]
+      <p class="white_txt" style="background: rgba(225,225, 255,0.2); float: left; padding: 0px 10px; border-radius: 50px; margin-bottom: 15px; font-size: 13px; font-weight: 600;">EMPOWER YOUR BUSINESS</p>
+      [/vc_column_text][fancy_heading font_weight="600" split_type="chars, words" easing="easeOutQuad" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="Excellent IT services for your success" font_size="65px" line_height="75px" ca_init_translate_y="64" color="#ffffff"][vc_column_text css=".vc_custom_1596067199122{margin-bottom: 0px !important;padding-right: 15% !important;}"]
+      <p class="white_txt" style="font-size: 17px; font-weight: 500;">Teba is a multi-purpose WordPress theme for big and small-sized businesses working in creative and original industries.</p>
+      [/vc_column_text][vc_empty_space height="30px"][button style="btn-solid" text="Discover More" hr_style="roll" hr_bg_color="bg_hr_dark" position="text-left"][button style="btn-solid" text="Contact us" hr_style="roll" bg_color="bg_light" hr_bg_color="bg_hr_dark" color="dark" position="text-left"][vc_empty_space height="250px"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/3" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="128" translate_from_z="-2" translate_to_y="-35" css=".vc_custom_1589670909231{padding-right: 100px !important;}"][/vc_column][/vc_row][vc_row css=".vc_custom_1589673249757{padding-top: 50px !important;padding-bottom: 50px !important;}" el_class="tablet_column_full"][vc_column css=".vc_custom_1591115503552{margin-top: -100px !important;}"][vc_row_inner el_class="box-shadow radius5" css=".vc_custom_1592786676397{padding-top: 15px !important;padding-bottom: 15px !important;background-color: #ffffff !important;}"][vc_column_inner css=".vc_custom_1591069004930{padding-top: 0px !important;}"][image_carousel images="125,124,123,122,118,119,121" col_lg="7" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1592851078656{padding-top: 50px !important;padding-bottom: 50px !important;}" el_class="tablet_column_full"][vc_column width="1/12" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][vc_empty_space height="50px"][title_box teba_template="title-box-style6" title="More than 25+ years we provide IT solutions &amp; Software Innovation" subtitle="About company" position="text-left"][vc_column_text css=".vc_custom_1593212530699{margin-bottom: 20px !important;padding-top: 15px !important;padding-right: 10% !important;}"]Each demo built with Teba will look different. You can customize almost anything in the appearance of your website with only a few clicks. Each demo built with Teba will look different.[/vc_column_text][vc_row_inner][vc_column_inner width="5/6"][accordion accordion_style="accordion-style4" accordion="%5B%7B%22accordion_item%22%3A%22Inspirational%20App%20Design%22%2C%22accordion_description%22%3A%22Start%20to%20work%20on%20the%20design%20taking%20with%20collected%20data%2C%20we're%20responsible%20for%20our%20process%20and%20results.%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Technologically%20Sound%20Apps%22%2C%22accordion_description%22%3A%22Start%20to%20work%20on%20the%20design%20taking%20with%20collected%20data%2C%20we're%20responsible%20for%20our%20process%20and%20results.%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Apps%20for%20Social%20Interaction%22%2C%22accordion_description%22%3A%22Start%20to%20work%20on%20the%20design%20taking%20with%20collected%20data%2C%20we're%20responsible%20for%20our%20process%20and%20results.%5Cn%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="113" translate_to_y="-111" offset="vc_col-lg-3"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-headphones" title="IT support &amp; helpdesk"]
+      
+      We’re full service which means we’ve got you covered on design and content right.
+      
+      [/icon_box][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-medal" title="Analytic Solutions" icon_color="color_purple"]We’re full service which means we’ve got you covered on design and content right.[/icon_box][vc_empty_space height="50px"][/vc_column][vc_column width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="37" translate_from_z="1" translate_to_y="-93" offset="vc_col-lg-3"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="User Experience" icon_color="color_blue"]We’re full service which means we’ve got you covered on design and content right.[/icon_box][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-config" title="Business Planning" icon_color="color_dark"]We’re full service which means we’ve got you covered on design and content right.[/icon_box][vc_empty_space height="50px"][/vc_column][/vc_row][vc_row content_bg_color="bg-dark-grey" ca_easing="easeOutExpo" ca_init_scale_x="1" ca_init_scale_y="1.25" ca_init_scale_z="1" ca_init_opacity="1" ca_an_scale_x="1" ca_an_scale_y="4.75" ca_an_scale_z="1" ca_an_opacity="1" enable_content_animation="yes" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1596925310175{padding-top: 100px !important;padding-bottom: 50px !important;}" ca_duration="12" ca_start_delay="20" ca_delay="300" ca_init_translate_y="13" ca_an_translate_y="8" ca_init_values="" ca_animations_values="" el_class="tablet_column_full"][vc_column css_animation="none" width="1/2"][single_fancy_image enable_shadow="yes" enable_roudness="yes" enable_reveal="yes" reveal_direction="bt" image="173" reveal_color="#14133b"][vc_row_inner][vc_column_inner css=".vc_custom_1592955226723{margin-top: -38% !important;}"][video_button video_link="#"][/vc_column_inner][/vc_row_inner][vc_empty_space height="50px"][/vc_column][vc_column width="1/2" css=".vc_custom_1593040798840{padding-left: 50px !important;}"][title_box teba_template="title-box-style6" title="Eliminate the IT challenges your business is facing" subtitle="our Services" position="text-left"][vc_empty_space height="15px"][list list="%5B%7B%22list_item%22%3A%22Inspirational%20App%20Design%22%2C%22list_description%22%3A%22Smartly%20designed%20%26%20flawlessly%20created%20mobile%20business%20Apps%20for%20the%20new%20industries.%5Cn%5Cn%5Cn%22%7D%2C%7B%22list_item%22%3A%22Technologically%20Sound%20Apps%22%2C%22list_description%22%3A%22Smartly%20designed%20%26%20flawlessly%20created%20mobile%20business%20Apps%20for%20the%20new%20industries.%5Cn%5Cn%5Cn%22%7D%5D"][/vc_column][/vc_row][vc_row content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" ca_easing="easeOutExpo" ca_init_scale_x="1" ca_init_scale_y="1.25" ca_init_scale_z="1" ca_init_opacity="1" ca_an_scale_x="1" ca_an_scale_y="4.75" ca_an_scale_z="1" ca_an_opacity="1" enable_content_animation="yes" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1593216181548{padding-top: 100px !important;padding-bottom: 100px !important;}" ca_duration="12" ca_start_delay="20" ca_delay="300" ca_init_translate_y="13" ca_an_translate_y="8" ca_init_values="" ca_animations_values="" el_class="tablet_column_full" mo_init_translate_y="90" mo_init_translate_z="53" mo_init_rotate_x="-35"][vc_column css_animation="none"][title_box teba_template="title-box-style6" title="Custom IT Solutions for You Business, keep your business safe." subtitle="WHAT WE DO" content_box="As the premier mobile Apps design company, we bring to you a world of versatile applications that are dynamic in nature."][vc_row_inner css=".vc_custom_1593208510468{padding-top: 30px !important;}"][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="Analytic Solutions" link="|||"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-hammer" title="Risk Management" link="|||" icon_color="color_blue"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-helm" title="Product Design" link="|||" icon_color="color_purple"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-rocket" title="IT Services" link="|||" icon_color="color_dark"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-cloud-upload" title="Data security" link="|||" icon_color="color_dark"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-volume" title="Time Saving" link="|||" icon_color="color_orange"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-tools" title="Finest Quality" link="|||" icon_color="color_blue"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-config" title="Cloud Services" link="|||" icon_color="color_purple"]Build dynamic request templates with associated workflows, and tasks.[/icon_box][/vc_column_inner][/vc_row_inner][vc_column_text]
+      <p style="text-align: center; padding-top: 15px;">Our Managed IT services will help you succeed. <span style="color: #141733;"><a style="color: #141733;" href="#"><span style="text-decoration: underline;"> Let’s get started</span></a></span></p>
+      [/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" canvas="particles2" content_bg_color="bg-dark-grey" css=".vc_custom_1593124881306{padding-top: 100px !important;padding-bottom: 280px !important;}"][vc_column][title_box teba_template="title-box-style6" title="Together we focus on your business needs and provide the best" subtitle="Our Work"][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1592866220476{margin-top: -250px !important;}"][vc_column][vc_row_inner][vc_column_inner][portfolio_carousel tpl="tpl4" col_lg="5" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1593275268792{padding-top: 70px !important;padding-bottom: 100px !important;}"][vc_column el_class="container-border"][title_box teba_template="title-box-style6" title="We will help you to optimize the running costs of your IT department" subtitle="Case Study" content_box="Our IT services converge business and technology experts to help to manage business processes of all categories."][vc_row_inner css=".vc_custom_1593387775837{padding-top: 30px !important;padding-right: 10% !important;padding-left: 10% !important;}" el_class="tablet_no_padding"][vc_column_inner width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="0" translate_to_y="-96"][icon_box teba_template="icon-box-style8" icon="pe7stroke" icon_pe7stroke="pe-7s-helm" title="Managed IT services" link="|||"]All aspects of your software assets including purchasing, deployment &amp; maintenance.[/icon_box][icon_box teba_template="icon-box-style8" icon="pe7stroke" icon_pe7stroke="pe-7s-tools" title="IT support &amp; helpdesk" link="|||" icon_color="color_green"]All aspects of your software assets including purchasing, deployment &amp; maintenance.[/icon_box][/vc_column_inner][vc_column_inner width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" css=".vc_custom_1563925668161{padding-top: 30px !important;}" translate_from_y="17" translate_to_y="-114"][icon_box teba_template="icon-box-style8" icon="pe7stroke" icon_pe7stroke="pe-7s-cup" title="Cloud Services" link="|||" icon_color="color_blue"]All aspects of your software assets including purchasing, deployment &amp; maintenance.[/icon_box][icon_box teba_template="icon-box-style8" icon="pe7stroke" icon_pe7stroke="pe-7s-cloud" title="Custom Software" link="|||" icon_color="color_purple"]All aspects of your software assets including purchasing, deployment &amp; maintenance.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" content_color="white_txt" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1597439834740{padding-top: 200px !important;padding-bottom: 200px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-section2.jpg?id=164) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" mo_init_translate_y="77" mo_init_translate_z="-102" mo_init_rotate_x="-35"][vc_column el_class="container-border"][fancy_heading alignment="center" split_type="chars, words" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="Explore Creative Projects" color="#ffffff" font_size="50px" line_height="58px" ca_init_translate_y="59" ca_init_translate_z="-124"][fancy_heading alignment="center" split_type="chars, words" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="based on the business security" color="#ffffff" font_size="50px" line_height="58px" ca_init_translate_y="59" ca_init_translate_z="-124"][vc_empty_space height="30px"][button style="btn-solid" text="Work With Us" hr_style="roll" hr_bg_color="bg_hr_light" hr_color="hr_dark"][/vc_column][/vc_row][vc_row content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1593274515342{padding-top: 100px !important;padding-bottom: 100px !important;}" mo_init_translate_y="82" mo_init_translate_z="-84" mo_init_rotate_x="-38"][vc_column][title_box teba_template="title-box-style6" title="Digital marketing services that help you grow up your IT business." subtitle="What We Do"][vc_row_inner el_class="tablet_column_full" css=".vc_custom_1593300348435{padding-top: 30px !important;}"][vc_column_inner width="1/3"][image_box teba_template="image-box-style7" image="172" icon="pe7stroke" icon_pe7stroke="pe-7s-cloud-download" title_box="Generating increased revenue" content_box="There are many is variations of passages of rm Ipsum available but the majority." link_box="url:%23|||" box_bg_color="color_blue" sup_title_box="Why choose us"][/vc_column_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style7" image="170" icon="pe7stroke" icon_pe7stroke="pe-7s-paint-bucket" title_box="Scientific website optimization" content_box="There are many is variations of passages of rm Ipsum available but the majority." link_box="url:%23|||" box_bg_color="color_purple" sup_title_box="Why choose us"][/vc_column_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style7" image="171" icon="pe7stroke" icon_pe7stroke="pe-7s-light" title_box="Privileged Access Management" content_box="There are many is variations of passages of rm Ipsum available but the majority." link_box="url:%23|||" box_bg_color="color_dark" sup_title_box="Why choose us"][/vc_column_inner][/vc_row_inner][vc_empty_space height="30px"][vc_column_text]
+      <p style="text-align: center;">Learn more about how we work <span style="color: #141733;"><a style="color: #141733;" href="#"><span style="text-decoration: underline;"> Let’s get started</span></a></span></p>
+      [/vc_column_text][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1593219961280{padding-top: 100px !important;padding-bottom: 100px !important;}" mo_init_translate_y="82" mo_init_translate_z="-84" mo_init_rotate_x="-38"][vc_column][title_box teba_template="title-box-style6" title="Meet our awesome team" subtitle="team members" content_box="Teba partners with businesses across every major industry to make amazing products and connect the dots between people, products."][vc_row_inner el_class="tablet_column_full" css=".vc_custom_1593386955568{padding-top: 30px !important;}"][vc_column_inner width="1/4"][team tpl="tpl3" image="148" name="Mohamed zaghloul" position="Product Designer" facebook_link="#" twitter_link="#" linkedin_link="#" extra_link="#"][/vc_column_inner][vc_column_inner width="1/4"][team tpl="tpl3" image="150" name="mona zaghloul" position="CEO &amp; Founder" facebook_link="#" twitter_link="#" linkedin_link="#" extra_link="#"][/vc_column_inner][vc_column_inner width="1/4"][team tpl="tpl3" image="152" name="Mai Mohamed" position="IT Specialist" facebook_link="#" twitter_link="#" linkedin_link="#" extra_link="#"][/vc_column_inner][vc_column_inner width="1/4"][team tpl="tpl3" image="151" name="Mahmoud Mo" position="Web Developer" facebook_link="#" twitter_link="#" linkedin_link="#" extra_link="#"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-dark-grey" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" ca_easing="easeInQuint" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_content_animation="yes" row_separator_color="grey" css=".vc_custom_1593291327608{padding-top: 100px !important;padding-bottom: 100px !important;}" ca_start_delay="1700" ca_delay="200" ca_init_translate_y="17" ca_an_translate_y="12" mo_init_translate_y="49" mo_init_translate_z="-128" mo_init_rotate_x="-67"][vc_column el_class="container-border"][vc_row_inner enable_content_animation="yes"][vc_column_inner width="2/3" css=".vc_custom_1549621425901{padding-right: 20% !important;}"][title_box teba_template="title-box-style6" title="Trusted by more than 4,000 clients around the world, What they say!" subtitle="Testimonials" position="text-left"][vc_column_text]Know what you’re looking for? Select the IT service category below to find out more information! If you are looking for answers that you can’t find below.
+      <h6>Call to ask any question <span class="color-main">057-315-1323</span> or <span class="color-main">057-876-1985</span></h6>
+      [/vc_column_text][vc_empty_space height="30px"][/vc_column_inner][vc_column_inner width="1/3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row][vc_column el_class="container-border" css=".vc_custom_1593291335845{margin-top: -150px !important;}"][testimonial tpl="tpl4" col_lg="3" loop="true" autoplay="true"][single_testimonial author="Sara el said" position="CEO founder" details="IT service is not an easy path to follow. But these guys can make it to the top with premium services and dedicated customer support." image="156" title="Wonderful experience!"][single_testimonial author="Amir Ahmed" position="CEO founder" details="IT service is not an easy path to follow. But these guys can make it to the top with premium services and dedicated customer support." image="157" title="capability is global"][single_testimonial image="158" author="mona kamal" position="CEO founder" details="IT service is not an easy path to follow. But these guys can make it to the top with premium services and dedicated customer support." title="Committed to quality"][single_testimonial image="159" author="Nehal MO" position="CEO founder" details="IT service is not an easy path to follow. But these guys can make it to the top with premium services and dedicated customer support." title="Committed to quality"][single_testimonial image="160" author="Shimaa Mohemed" position="CEO founder" details="IT service is not an easy path to follow. But these guys can make it to the top with premium services and dedicated customer support." title="Committed to quality"][/testimonial][/vc_column][/vc_row][vc_row css=".vc_custom_1566760458764{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style6" title="Get the latest insights" subtitle="Latest news" content_box="Explore our blog for insightful articles, personal reflections and ideas that inspire action on the topics you care about."][vc_empty_space height="30px"][blog tpl="grid2" columns="3" posts_per_page="3"][/vc_column][/vc_row][vc_row content_bg_color="bg-dark-grey" ca_easing="easeOutExpo" ca_init_scale_x="1" ca_init_scale_y="1.25" ca_init_scale_z="1" ca_init_opacity="1" ca_an_scale_x="1" ca_an_scale_y="4.75" ca_an_scale_z="1" ca_an_opacity="1" enable_content_animation="yes" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1596074131918{padding-top: 100px !important;padding-bottom: 100px !important;}" ca_duration="12" ca_start_delay="20" ca_delay="300" ca_init_translate_y="13" ca_an_translate_y="8" ca_init_values="" ca_animations_values=""][vc_column css_animation="none" width="1/2" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][title_box teba_template="title-box-style6" title="Are you ready for a better, more productive business?" subtitle="Get in touch" position="text-left"][vc_column_text]We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise, we design and code clean websites and apps!
+      [/vc_column_text][vc_row_inner][vc_column_inner width="1/2"][icon_box teba_template="icon-box-style2" icon="pe7stroke" icon_pe7stroke="pe-7s-coffee" title="Work Hours" link="|||"]Mon -Fri: 8.00 – 20.00
+      St – Sun: 9.00 – 16.00[/icon_box][icon_box teba_template="icon-box-style2" icon="pe7stroke" icon_pe7stroke="pe-7s-map-marker" title="Office Address" link="|||"]PO Box 16122 Collins Street West Victoria 8007 Australia[/icon_box][/vc_column_inner][vc_column_inner width="1/2"][icon_box teba_template="icon-box-style2" icon="pe7stroke" icon_pe7stroke="pe-7s-mail" title="Email Address" link="|||"]info@motivoweb.com / Sales@motivoweb.com[/icon_box][icon_box teba_template="icon-box-style2" icon="pe7stroke" icon_pe7stroke="pe-7s-call" title="Call Us Free" link="|||"]Call Us 24/7
+      +2 (057) 456 789 12[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" css=".vc_custom_1598654939470{padding-top: 100px !important;}" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][contact-form-7 id="60"][/vc_column][/vc_row]
+     </textarea>
+  </p>
+</div>
+
+<div id="home3" class="tab-pane fade">
+  <h7><strong><a href="https://motivoweb.com/teba/home/home-page-3/">Home page 3</a></strong></h7>
+  <p>
+    <textarea data-lang="html"> 
+      [vc_row canvas="particles1" el_class="tablet_column_full" css=".vc_custom_1597456218501{margin-top: 100px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-section3.png?id=257) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column width="1/2" css=".vc_custom_1591233487965{padding-top: 10% !important;}"][vc_row_inner][vc_column_inner css=".vc_custom_1572034525037{padding-right: 0px !important;padding-left: 0px !important;}"][vc_empty_space height="150px"][vc_column_text css=".vc_custom_1591226717368{margin-bottom: 0px !important;}"]
+<p class="color-main" style="font-size: 13px; font-weight: bold;"> EMPOWER YOUR BUSINESS</p>
+[/vc_column_text][fancy_heading font_weight="600" split_type="chars, words" easing="easeOutQuad" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="Online Strategy &amp; Consulting Services" font_size="65px" line_height="75px" ca_init_translate_y="64"][vc_column_text css=".vc_custom_1596066686468{margin-bottom: 0px !important;}"]
+<p style="font-size: 17px; font-weight: 500;">Teba is a multi-purpose WordPress theme for big and small-sized businesses working in creative and original industries.</p>
+[/vc_column_text][vc_empty_space height="30px"][button style="btn-solid" text="Discover More" hr_style="roll" hr_bg_color="bg_hr_dark" position="text-left"][button style="btn-solid" text="Contact us" hr_style="roll" bg_color="bg_dark" position="text-left"][vc_empty_space height="250px"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="128" translate_from_z="-2" translate_to_y="-35" css=".vc_custom_1589670909231{padding-right: 100px !important;}"][/vc_column][/vc_row][vc_row css=".vc_custom_1593809736380{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style1" title="Preparing for your success, we provide truly prominent IT solutions." subtitle="SERVICES WE DELIVER" style_title="title-section_sec"][vc_row_inner css=".vc_custom_1593736972353{padding-top: 30px !important;}"][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style6" icon="animated" icon_animated="animated-basic_laptop" animation="yes" hover_animation="yes" title="Web Development" link="url:%23|||"]We provide all kinds of IT management services of in the according to on their organization priorities.[/icon_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style6" icon="animated" icon_animated="animated-basic_cloud" animation="yes" hover_animation="yes" title="Cloud Services" link="url:%23|||" icon_color="color_blue"]We provide all kinds of IT management services of in the according to on their organization priorities.[/icon_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style6" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title="Branding Services" link="url:%23|||" icon_color="color_purple"]We provide all kinds of IT management services of in the according to on their organization priorities.[/icon_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style6" icon="animated" icon_animated="animated-basic_flag2" animation="yes" hover_animation="yes" title="Digital Marketing" link="url:%23|||" icon_color="color_dark"]We provide all kinds of IT management services of in the according to their organization prioritise.
+
+[/icon_box][/vc_column_inner][/vc_row_inner][vc_column_text]
+<p style="text-align: center; padding-top: 15px;">Stop wasting time and money on technology. <a href="#"><span style="text-decoration: underline;">Let’s get started</span></a></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row][vc_column width="1/2" offset="vc_col-lg-6 vc_col-xs-12"][vc_row_inner css=".vc_custom_1593816923031{padding-right: 50px !important;}"][vc_column_inner][single_fancy_image parallax="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" image="259"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1593812404388{padding-right: 50px !important;}"][vc_column_inner css=".vc_custom_1593899754569{margin-top: -50% !important;}"][video_button video_link="#"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" offset="vc_col-lg-6 vc_col-xs-12 vc_hidden-xs"][vc_empty_space height="70px"][title_box teba_template="title-box-style1" title="Preparing for your success, we provide truly IT solutions." subtitle="ABOUT US" position="text-left" style_title="title-section_sec"][vc_column_text css=".vc_custom_1593809176459{padding-top: 15px !important;}"]<strong>We help our clients succeed by creating brand identities, digital experience, and print materials that communicate</strong>
+
+We help our clients succeed by creating brand identities, digital experiences, and print materials that communicate clearly, achieve marketing goals, and look fantastic. We provide high quality and software development services.[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][vc_single_image image="155" img_size="full"][/vc_column_inner][vc_column_inner width="2/3"][vc_column_text]
+<h6 style="margin-bottom: 0;">Mona M.kamal</h6>
+CEO &amp; Founder[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="5420" css=".vc_custom_1593902997867{padding-bottom: 100px !important;}"][vc_column css=".vc_custom_1524266122973{background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_separator][image_carousel images="125,124,123,122,118,119,120,121" loop="true" autoplay="true"][/vc_column][/vc_row][vc_row css=".vc_custom_1593900464339{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][vc_row_inner][vc_column_inner][title_box teba_template="title-box-style1" title="Offer the latest software and solutions to our customers!" subtitle="INDUSTRIES WE SERVE" style_title="title-section_sec"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1593907487768{padding-top: 30px !important;padding-bottom: 30px !important;}"][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="138" title_box="IT Helpdesk and Support" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_blue"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="140" title_box="Enterprise Service Management" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_purple"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="141" title_box="Privileged Access Management" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_orange"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="142" title_box="Software Asset Management" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_dark"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1593996577770{padding-bottom: 30px !important;}"][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="143" title_box="Cyber security services" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_yellow"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="144" title_box="Software License Management" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_green"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="139" title_box="IT helpdesk Services" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_pink"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="145" title_box="Hosting and cloud services" content_box="Manipulating core business growth indices via robust IT." link_box="url:%23|||" txt_link_box="View more" box_bg_color="color_blue"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner][vc_column_text]
+<p style="text-align: center; padding-top: 15px;">Find out how companies succeed with us. <a href="#"><span style="text-decoration: underline;"> Read our case studies</span></a></p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1593649650995{padding-top: 100px !important;padding-bottom: 100px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box teba_template="title-box-style1" title="Design the concept of your business idea Now in IT services." subtitle="OUR SERVICES" style_title="title-section_sec"][vc_row_inner css=".vc_custom_1596917051092{padding-top: 15px !important;padding-right: 10% !important;padding-left: 10% !important;}" el_class="sm_no_padding"][vc_column_inner width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="42" translate_to_y="-88"][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title="Market Analysis" link="|||"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/icon_box][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_gear" animation="yes" hover_animation="yes" title="IT Research" link="|||" icon_color="color_green"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/icon_box][/vc_column_inner][vc_column_inner width="1/2" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="57" translate_to_y="-119"][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_lock" animation="yes" hover_animation="yes" title="Cyber security" link="|||" icon_color="color_blue"]Protect your business from malware, hackers, viruses, and the most common security.[/icon_box][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_archive_full" animation="yes" hover_animation="yes" title="Backup and recovery" link="|||" icon_color="color_purple"]Protect your business from malware, hackers, viruses, and the most common security.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1593649662165{padding-top: 100px !important;padding-bottom: 100px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1596060065475{padding-right: 15% !important;}"][title_box teba_template="title-box-style1" title="Managed IT services customized for your industry" subtitle="INDUSTRIES WE SERVE" position="text-left" style_title="title-section_sec"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text css=".vc_custom_1593902888035{padding-top: 25px !important;padding-right: 10% !important;}"]We can understand and support all areas of your IT systems from back-end infrastructure to front-end personal productivity. Our goal is create innovative IT solutions that enable your business to be more agile and competitive.[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1593907487768{padding-top: 30px !important;padding-bottom: 30px !important;}"][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-md-4 vc_col-xs-12"][image_box teba_template="image-box-style8" image="172" icon="pe7stroke" icon_pe7stroke="pe-7s-config" title_box="IT Helpdesk and Support" content_box="Manipulating core business growth indices via robust IT technology." link_box="url:%23|||" txt_link_box="View case study" box_bg_color="color_blue"][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-md-4 vc_col-xs-12"][image_box teba_template="image-box-style8" image="170" icon="pe7stroke" icon_pe7stroke="pe-7s-light" title_box="Business Growth Analysis" content_box="Manipulating core business growth indices via robust IT technology." link_box="url:%23|||" txt_link_box="View case study" box_bg_color="color_purple"][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-md-4 vc_col-xs-12"][image_box teba_template="image-box-style8" image="260" icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title_box="Startup Business Planning" content_box="Manipulating core business growth indices via robust IT technology." link_box="url:%23|||" txt_link_box="View case study" box_bg_color="color_dark"][/vc_column_inner][/vc_row_inner][vc_column_text]
+<p style="text-align: center; padding-top: 15px;">Find out how companies succeed with us. <a href="#"><span style="text-decoration: underline;"> Read our case studies</span></a></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row css=".vc_custom_1597456436580{padding-top: 100px !important;padding-bottom: 100px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-section4.png?id=258) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][testimonial tpl="tpl2" loop="true" autoplay="true" dots="true"][single_testimonial author="mona kamal" position="CEO founder" details="“ People who build their own home tend to be very courageous. These people are curious about life. They're thinking about what it means to live in a house.”" title="Customer Case Study"][single_testimonial author="mona kamal" position="CEO founder" details="“ People who build their own homes tend to be very courageous. These people are curious about life. They're thinking about what it means to live in a house.”" title="Design quality and Usability"][single_testimonial author="mona kamal" position="CEO founder" details="“ People who build their own homes tend to be very courageous. These people are curious about life. They're thinking about what it means to live in a house.”" title="Exquisite design"][/testimonial][/vc_column][/vc_row][vc_row css=".vc_custom_1596065474647{padding-top: 100px !important;padding-bottom: 70px !important;}"][vc_column][title_box teba_template="title-box-style1" title="Our latest news" subtitle="Recent Articles" content_box="Explore our blog for insightful articles, personal reflections and ideas that inspire action on the topics you care about." style_title="title-section_sec"][vc_row_inner css=".vc_custom_1566146232120{padding-top: 30px !important;padding-bottom: 30px !important;}"][vc_column_inner][blog columns="3" posts_per_page="3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1593649688175{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column width="1/2" css=".vc_custom_1598656497930{padding-right: 50px !important;}" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][title_box teba_template="title-box-style1" title="Contact Us To Get Started Winning With IT Today!" subtitle="Get In Touch" position="text-left" style_title="title-section_sec"][vc_column_text]<strong>If you have any questions, feel free to contact us (002) 0100456789</strong>
+
+If your business is looking to partner with a local IT support company that will learn the intimate details of your business technology and process.while also having the experience to manage.[/vc_column_text][list list="%5B%7B%22list_item%22%3A%22%20Provided%20by%20experts%20to%20help%20challenge%20activities%22%7D%2C%7B%22list_item%22%3A%22%20Complemented%20with%20peer%20perspectives%20and%20advice%22%7D%2C%7B%22list_item%22%3A%22%20More%20than%20450%2C000%20client%E2%80%99s%20interactions%22%7D%5D" el_class="sm-title-list"][/vc_column][vc_column width="1/2" css=".vc_custom_1598656507891{padding-top: 30px !important;}" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][contact-form-7 id="59"][/vc_column][/vc_row]
+    </textarea>
+  </p>
+</div>
+
+<div id="home4" class="tab-pane fade">
+  <h7><strong><a href="https://motivoweb.com/teba/home/home-page-4/">Home page 4</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+      [vc_row full_width="stretch_row_content" el_class=".box-shadow2"][vc_column][rev_slider slidertitle="Home page 4" alias="business-1"][/vc_column][/vc_row][vc_row content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1595904033098{padding-top: 100px !important;}" mo_init_translate_y="85" mo_init_translate_z="-178" mo_init_rotate_x="-67"][vc_column][vc_row_inner][vc_column_inner][title_box teba_template="title-box-style3" title="Preparing for your success, we provide truly prominent IT solutions." subtitle="IT Security &amp; Computing"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title="Analytic Solutions" link="|||"]Dedicated to providing personal attention to all our clients.[/icon_box][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_gear" animation="yes" hover_animation="yes" title="Risk Management" link="|||"]We’re full service which means we’ve got you covered on content.[/icon_box][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_life_buoy" animation="yes" hover_animation="yes" title="Business Planning" link="|||"]We offer a comprehensive range of managed IT support packages.[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_clessidre" animation="yes" hover_animation="yes" title="Time Saving" link="|||"]It can be challenging for a business to set up IT systems technology.[/icon_box][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_flag2" animation="yes" hover_animation="yes" title="Finest Quality" link="|||"]Our purpose is to deliver excellence in service and execution[/icon_box][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_lock" animation="yes" hover_animation="yes" title="Company Accounting" link="|||"]Digital solutions with a different practical experience.[/icon_box][/vc_column_inner][/vc_row_inner][vc_separator css=".vc_custom_1591385353921{margin-top: 50px !important;margin-bottom: 50px !important;}"][/vc_column][/vc_row][vc_row css=".vc_custom_1595904525867{padding-bottom: 100px !important;}"][vc_column width="1/2" css=".vc_custom_1596849462088{padding-right: 15% !important;}" offset="vc_col-xs-12"][title_box teba_template="title-box-style3" title="Preparing for your success trusted source in IT services." subtitle="It Support For Business" content_box="Trusted by the world’s best organizations, for 15 years and running, it has been delivering smiles to hundreds of IT advisors, developers, users, and business owners. Easy solutions for all difficult IT problems to ensure availability." position="text-left"][vc_empty_space height="15px"][button style="btn-solid" text="Get In Touch" hr_style="roll" hr_bg_color="bg_hr_dark" position="text-left"][/vc_column][vc_column width="1/2" css=".vc_custom_1596849469211{padding-top: 50px !important;padding-bottom: 50px !important;}" offset="vc_col-xs-12"][vc_row_inner css=".vc_custom_1563224262200{padding-top: 30px !important;}"][vc_column_inner width="1/2"][counter_up style="style2" icon="pe7stroke" icon_pe7stroke="pe-7s-box2" title="Launched companies" number="60" symbol="+" content_box="Our purpose is to build solutions that remove the barriers preventing people from doing."][/vc_column_inner][vc_column_inner width="1/2"][counter_up style="style2" icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="Success rate" number="99" symbol="%" content_box="Our purpose is to build solutions that remove the barriers preventing people from doing."][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="with-padding-mobile" css=".vc_custom_1591412354716{padding-top: 100px !important;padding-bottom: 100px !important;background-color: #ecf4fe !important;}"][vc_column width="1/2" el_class="tablet_no_column_padding" offset="vc_col-xs-12"][vc_row_inner content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" mo_init_translate_y="77" mo_init_translate_z="-119" mo_init_rotate_x="-32"][vc_column_inner css=".vc_custom_1595899581899{padding-right: 15% !important;}"][title_box teba_template="title-box-style3" title="What we promise high quality IT Agency Services" subtitle="Provide Better Experiences!" content_box="Provide users with appropriate view and access permissions to requests, problems, changes, contracts, solutions." position="text-left"][list list="%5B%7B%22list_item%22%3A%22Custom%20shortcodes%22%2C%22list_description%22%3A%22Over%20two%20decades%20of%20rich%20experience%20in%20the%20wind%20energy%20sector.%20Over%2017%2C900%20MW%20capacity.%5Cn%5Cn%22%7D%2C%7B%22list_item%22%3A%22Template%20blocks%22%2C%22list_description%22%3A%22Lorem%20lean%20startup%20product%20market%20fit%20customer%20development%20acquihire%20technical.%5Cn%5Cn%22%7D%5D"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" offset="vc_col-xs-12"][vc_empty_space height="50px"][single_fancy_image enable_shadow="yes" enable_roudness="yes" enable_reveal="yes" reveal_direction="rl" image="170" reveal_color="#041026"][vc_row_inner][vc_column_inner css=".vc_custom_1565986439088{margin-top: -37% !important;}"][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient"][/vc_column_inner][/vc_row_inner][vc_column_text]
+<p style="text-align: center; padding-top: 15px;"><strong>Learn more about our Success Stories <span style="color: #141733;"><a style="color: #141733;" href="#"><span style="text-decoration: underline;">Video Showcase</span></a></span></strong></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" content_color="white_txt" css=".vc_custom_1592172759318{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style3" title="We have more than about 23+ years experience IT solutions." subtitle="Our Team"][vc_empty_space height="15px"][team_carousel col_lg="4" item_space="30" loop="true" autoplay="true" nav="true" dots_nav_color="light"][single_team_carousel image="148" name="Mahmoud MO" position="Product Designer" facebook_link="#" twitter_link="#" linkedin_link="#" instagram_link="#"][single_team_carousel image="150" name="mona zaghloul" position="CEO &amp; Founder" facebook_link="#" twitter_link="#" linkedin_link="#" instagram_link="#"][single_team_carousel image="154" name="mai zaghloul" position="IT Specialist" facebook_link="#" twitter_link="#" linkedin_link="#" instagram_link="#"][single_team_carousel image="151" name="Sara El saeid" position="Web Developer" facebook_link="#" twitter_link="#" linkedin_link="#" instagram_link="#"][/team_carousel][/vc_column][/vc_row][vc_row canvas="particles2" css=".vc_custom_1591577315774{padding-top: 100px !important;}"][vc_column][title_box teba_template="title-box-style3" title="Effective &amp; flexible pricing that adapts your needs!" subtitle="Pricing plans"][vc_empty_space height="50px"][vc_row_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][Package_box style="style3" image="134" title="Economy" price="$99" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+</ul>
+"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][Package_box style="style3" image="135" title="Ultimate" price="$199" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+</ul>
+"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][Package_box style="style3" image="136" title="Professional" price="$299" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+</ul>
+" pricing_best="depth active" pricing_best_label="POPULAR"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][Package_box style="style3" image="137" title="Enterprise" price="$399" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+</ul>
+"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1597524970187{padding-top: 240px !important;padding-bottom: 240px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-section5.jpg?id=265) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" css=".vc_custom_1595897985812{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column width="1/3"][title_box teba_template="title-box-style3" title="Provide Better Experience By Our IT Solutions!" position="text-left"][/vc_column][vc_column width="1/3"][vc_empty_space height="30px"][vc_column_text]All software &amp; IT majors benefit from our core solutions. We cater to the needs of diverse industries across verticals. We are a team of devoted souls in the area of technologies.[/vc_column_text][vc_empty_space height="100px" el_class="hide_mobile"][/vc_column][vc_column width="1/3"][vc_empty_space height="30px"][vc_column_text]We partner with brands to help them improve their Software and IT services. Ready to start your next project? Drop us a line or two at: <a style="color: #fff;" href="#"><span style="text-decoration: underline;"> info@motivoweb.com</span></a>[/vc_column_text][vc_empty_space height="100px"][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true"][vc_column css=".vc_custom_1591406001072{margin-top: -150px !important;}"][vc_row_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][image_box teba_template="image-box-style3" image="172" icon="etline" icon_etline="icon-trophy" title_box="Expert IT solutions for Your business" box_bg_color="color_blue"][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][image_box teba_template="image-box-style3" image="170" icon="etline" icon_etline="icon-trophy" title_box="Rewamping Systems in Modern Healthcare" box_bg_color="color_blue"][/vc_column_inner][vc_column_inner width="1/3" offset="vc_col-lg-4 vc_col-xs-12"][image_box teba_template="image-box-style3" image="171" icon="etline" icon_etline="icon-trophy" title_box="Ideas for high returns on investment" box_bg_color="color_blue"][/vc_column_inner][/vc_row_inner][vc_column_text]
+<p style="text-align: center; padding-top: 30px;"><strong>Perfect Solutions That Your Business Demands. <span style="color: #141733;"><a style="color: #141733;" href="#"><span style="text-decoration: underline;">Find your solution</span></a></span></strong></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row ca_easing="easeOutExpo" ca_init_scale_x="1" ca_init_scale_y="1.25" ca_init_scale_z="1" ca_init_opacity="1" ca_an_scale_x="1" ca_an_scale_y="4.75" ca_an_scale_z="1" ca_an_opacity="1" enable_content_animation="yes" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1591554834388{padding-bottom: 100px !important;}" ca_duration="12" ca_start_delay="20" ca_delay="300" ca_init_translate_y="13" ca_an_translate_y="8" ca_init_values="" ca_animations_values="" el_class="tablet_column_full"][vc_column css_animation="none" width="2/4"][vc_row_inner css=".vc_custom_1566738931939{padding-top: 30px !important;padding-right: 15% !important;}"][vc_column_inner][vc_empty_space height="50px"][title_box teba_template="title-box-style3" title="Consultative Approach On Emerging Technology!" subtitle="Improve Efficiency" position="text-left"][accordion accordion_style="accordion-style3" accordion="%5B%7B%22accordion_item%22%3A%22Common%20PayPal%20and%20credit%20card%20issues%22%2C%22accordion_description%22%3A%22Know%20what%20you%E2%80%99re%20looking%20for%3F%20Select%20the%20IT%20service%20category%20below%20to%20find%20out%20more%20information!%20If%20you%20are%20looking%20for%20answers%20that%20you%20can%E2%80%99t%20find%20below%2C%20feel%20free%20to%20contact%20us!%5Cn%5Cn%5Cn%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Why%20choose%20our%20services%20for%20your%20business%3F%22%2C%22accordion_description%22%3A%22Know%20what%20you%E2%80%99re%20looking%20for%3F%20Select%20the%20IT%20service%20category%20below%20to%20find%20out%20more%20information!%20If%20you%20are%20looking%20for%20answers%20that%20you%20can%E2%80%99t%20find%20below%2C%20feel%20free%20to%20contact%20us!%5Cn%5Cn%5Cn%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Do%20I%20need%20to%20make%20a%20payment%3F%22%2C%22accordion_description%22%3A%22Know%20what%20you%E2%80%99re%20looking%20for%3F%20Select%20the%20IT%20service%20category%20below%20to%20find%20out%20more%20information!%20If%20you%20are%20looking%20for%20answers%20that%20you%20can%E2%80%99t%20find%20below%2C%20feel%20free%20to%20contact%20us!%5Cn%5Cn%22%7D%5D"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="107" translate_to_y="-146"][icon_box teba_template="icon-box-style6" icon="etline" icon_etline="icon-tools" title="Great Design" link="url:%23|||"]All software &amp; IT majors benefit from our solutions.[/icon_box][icon_box teba_template="icon-box-style6" icon="etline" icon_etline="icon-trophy" title="IT Services" link="url:%23|||"]All software &amp; IT majors benefit from our solutions.[/icon_box][/vc_column][vc_column width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_from_y="49" translate_to_y="-93"][icon_box teba_template="icon-box-style6" icon="etline" icon_etline="icon-key" title="Analytic Solutions" link="url:%23|||"]All software &amp; IT majors benefit from our solutions.[/icon_box][icon_box teba_template="icon-box-style6" icon="pe7stroke" icon_pe7stroke="pe-7s-global" title="IT Research" link="url:%23|||"]All software &amp; IT majors benefit from our solutions.[/icon_box][/vc_column][/vc_row][vc_row canvas="particles2" css=".vc_custom_1591551789104{padding-top: 100px !important;padding-bottom: 50px !important;background-color: #ecf4fe !important;}"][vc_column][testimonial tpl="tpl2" loop="true" nav="true"][single_testimonial author="mona kamal" position="CEO founder" details="“ If you’re looking for a rewarding career and a chance to make an impact, you’ve come to the right place. We will transform your business through our techniques! ”" title="Exquisite design" image="156"][single_testimonial author="mona kamal" position="CEO founder" details="“ If you’re looking for a rewarding career and a chance to make an impact, you’ve come to the right place. We will transform your business through our techniques! ”" image="158" title="Customer Case Study"][/testimonial][vc_separator color="custom" css=".vc_custom_1593391160040{margin-bottom: 50px !important;}" accent_color="rgba(0,0,0,0.1)"][image_carousel images="125,124,118,119,120,121,123,122" image_size="full" col_lg="7" loop="true" autoplay="true"][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1591554550388{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style3" title="Recent Articles" subtitle="Success Stories"][blog columns="3" posts_per_page="3" excerpt_lenght="0" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1597525490549{padding-top: 100px !important;padding-bottom: 100px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-section6.png?id=266) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: contain !important;}"][vc_column][vc_row_inner el_class="tablet_column_full sm_no_padding"][vc_column_inner width="1/2" css=".vc_custom_1591584226816{padding-right: 50px !important;}"][title_box teba_template="title-box-style3" title="Let's get in touch" subtitle="CONTACT US TODAY" content_box="Our deep pool of certified engineers and IT staff are ready to help you to keep your IT business safe &amp; ensure high availability." position="text-left"][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_headset" animation="yes" hover_animation="yes" title="Business Phone"]Email: contact@motivo.com
+Phone: + (057) 123 456 769[/icon_box][icon_box teba_template="icon-box-style1" icon="animated" icon_animated="animated-basic_geolocalize-01" animation="yes" hover_animation="yes" title="Postal Address"]PO Box 16122 Collins Street West Victoria 8007 Australia[/icon_box][/vc_column_inner][vc_column_inner width="1/2"][vc_empty_space height="100px" el_class="hide_mobile"][contact-form-7 id="60"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+    </textarea>
+  </p>
+</div>
+
+<div id="home5" class="tab-pane fade">
+  <h7><strong><a href="https://motivoweb.com/teba/home/home-page-5">Home page 5</a></strong></h7>
+  <p>
+    <textarea data-lang="html"> 
+      [vc_row full_width="stretch_row_content" color_separator="svg_white" el_id="home" css=".vc_custom_1592587852520{margin-top: 70px !important;}"][vc_column][rev_slider slidertitle="Home page 5" alias="agency-1"][/vc_column][/vc_row][vc_row content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1592312496390{padding-top: 100px !important;padding-bottom: 100px !important;}" mo_init_translate_y="63" mo_init_translate_z="-85" mo_init_rotate_x="-58"][vc_column][vc_row_inner][vc_column_inner width="1/3"][title_box teba_template="title-box-style6" title="Digital marketing services that help you." subtitle="WHAT WE DO" position="text-left"][/vc_column_inner][vc_column_inner width="2/3" css=".vc_custom_1592264120694{padding-top: 30px !important;}"][vc_column_text]Teba is a custom software development company with a local presence in Egypt that has a strong industry focus on Insurance, FinTech, and Location-Based Services. Besides being England’s top IT employer, we have been featured in the 2001 Global Teba List and recognized.
+      <h6>Call to ask any question <strong>(+01) 0100 333 77</strong></h6>
+      [/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner el_class="tablet_column_2" css=".vc_custom_1576960580995{padding-top: 50px !important;}"][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style5" icon="animated" icon_animated="animated-basic_laptop" animation="yes" hover_animation="yes" title="IT management"]You can help customers in real-time across all of your channels from email.[/icon_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style5" icon="animated" icon_animated="animated-basic_anticlockwise" animation="yes" hover_animation="yes" title="Product Design"]You can help customers in real-time across all of your channels from email.[/icon_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style5" icon="animated" icon_animated="animated-basic_lock" animation="yes" hover_animation="yes" title="Data security"]You can help customers in real-time across all of your channels from email.[/icon_box][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style5" icon="animated" icon_animated="animated-basic_folder_multiple" animation="yes" hover_animation="yes" title="Data Analytics"]You can help customers in real-time across all of your channels from email.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row bt_bg_fixed="true" css=".vc_custom_1596932989620{padding-bottom: 100px !important;}"][vc_column width="2/5" offset="vc_col-md-6 vc_col-xs-12"][title_box teba_template="title-box-style6" title="Preparing for your success, we provide IT solutions." subtitle="OUR SERVICES" position="text-left"][vc_column_text]Now you can see your results online. Just sign up and wonderful serenity has taken possession of my entire.
+      
+      [/vc_column_text][list list_style="list-style2" list="%5B%7B%22list_item%22%3A%22Cloud%20based%20services%20%26%2040%20GB%20free%20space%22%2C%22list_description%22%3A%22We%E2%80%99re%20full%20service%20which%20means%20we%E2%80%99ve%20got%20you%20covered%20on%20design%20and%20content%20right.%5Cn%5Cn%22%7D%2C%7B%22list_item%22%3A%22Responsive%20%26%20Mobile%20friendly%20design%22%2C%22list_description%22%3A%22We%E2%80%99re%20full%20service%20which%20means%20we%E2%80%99ve%20got%20you%20covered%20on%20design%20and%20content%20right.%5Cn%5Cn%22%7D%5D" list_fontsize="17"][/vc_column][vc_column width="3/5" offset="vc_col-md-6 vc_col-xs-12" el_class="hide_mobile"][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1564342794237{margin-top: 30px !important;margin-left: 120px !important;}"][single_fancy_image enable_shadow="yes" enable_roudness="yes" enable_reveal="yes" parallax="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" image="272" reveal_color="#041026" translate_from_y="140" translate_to_y="-161"][/vc_column_inner][vc_column_inner width="1/2"][single_fancy_image enable_shadow="yes" enable_roudness="yes" enable_reveal="yes" parallax="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" image="273" reveal_color="#041026" translate_from_y="90" translate_to_y="-156"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row canvas="particles2" css=".vc_custom_1592616473737{padding-top: 100px !important;background-color: #f4f9fc !important;}" el_class="tablet_column_full"][vc_column][title_box teba_template="title-box-style6" title="27,000+ of the world’s most successful companies with trust" subtitle="WHY CHOOSE US"][vc_row_inner][vc_column_inner width="1/5"][/vc_column_inner][vc_column_inner width="3/5" css=".vc_custom_1564925138698{padding-right: 5% !important;padding-left: 5% !important;}"][vc_column_text]
+      <p style="text-align: center;">We craft unique digital experiences. With more than ten years of knowledge and expertise, we design and code clean websites!</p>
+      [/vc_column_text][/vc_column_inner][vc_column_inner width="1/5"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style2" image="172" icon="ionicons" icon_ionicons="ion-locked" title_box="Technology trends" content_box="We’re full service which means we’ve got you covered on design." link_box="url:http%3A%2F%2F127.0.0.1%2Fteba%2F%3Fpage_id%3D7196|title:Blog%20Simple||" box_bg_color="color_dark"][/vc_column_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style2" image="170" icon="ionicons" icon_ionicons="ion-upload" title_box="Visually Interactive" content_box="We’re full service which means we’ve got you covered on design." link_box="url:%23|||" box_bg_color="color_dark"][/vc_column_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style2" image="171" icon="ionicons" icon_ionicons="ion-speakerphone" title_box="Product Lifecycle" content_box="We’re full service which means we’ve got you covered on design." link_box="url:%23|||" box_bg_color="color_dark"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1592440748421{padding-top: 70px !important;padding-bottom: 35px !important;}"][vc_column_inner][vc_separator css=".vc_custom_1592440588859{margin-bottom: 30px !important;}"][image_carousel images="125,118,119,120,121,122,123,124" col_lg="7" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" content_color="white_txt" content_animation="yes" mo_easing="easeOutQuart" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" bt_bg_fixed="true" css=".vc_custom_1592315657979{padding-top: 100px !important;padding-bottom: 100px !important;}" el_class="bg-grey" mo_init_translate_y="61" mo_init_translate_z="162" mo_init_rotate_x="-30"][vc_column][title_box teba_template="title-box-style6" title="We enable constant enterprise transformation at speed and scale." subtitle="Departments"][vc_row_inner][vc_column_inner width="1/5"][/vc_column_inner][vc_column_inner width="3/5" css=".vc_custom_1564925138698{padding-right: 5% !important;padding-left: 5% !important;}"][vc_column_text]
+      <p style="text-align: center;">We craft unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites!</p>
+      [/vc_column_text][/vc_column_inner][vc_column_inner width="1/5"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1569979069244{padding-top: 30px !important;padding-bottom: 30px !important;}" el_class="tablet_column_full"][vc_column_inner width="1/3"][image_box teba_template="image-box-style8" image="171" icon="animated" icon_animated="animated-basic_gear" animation="yes" hover_animation="yes" title_box="Driving customer outcomes using new technology" link_box="url:%23|||" box_bg_color="color_dark"][/vc_column_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style8" image="170" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title_box="Questions every business owner must be able to answer" link_box="url:%23|||" box_bg_color="color_dark"][/vc_column_inner][vc_column_inner width="1/3"][image_box teba_template="image-box-style8" image="172" icon="animated" icon_animated="animated-basic_lock" animation="yes" hover_animation="yes" title_box="Subscription licensing unlocks spike in IT orders" link_box="url:%23|||" box_bg_color="color_dark"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row canvas="particles2" css=".vc_custom_1592616390605{padding-top: 100px !important;padding-bottom: 100px !important;background-color: #f4f9fc !important;}"][vc_column width="1/2" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][vc_row_inner][vc_column_inner css=".vc_custom_1592620705917{padding-top: 15px !important;padding-right: 50px !important;}"][title_box teba_template="title-box-style6" title="We run all kinds of services in form of Technologies" subtitle="KNOW OUR BUSINESS" content_box="We love what we do and we do it with passion. We value the experimentation, and the smart incentives." position="text-left"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="5/6"][accordion accordion_style="accordion-style4" accordion="%5B%7B%22accordion_item%22%3A%22futuristic%20IT%20solutions%22%2C%22accordion_description%22%3A%22Our%20focus%20is%20on%20delivering%20you%20the%20absolute%20best%20support%2C%20guiding%20you%20through%20training%2C%20and%20providing%20forward-thinking%20industry%20solutions.%5Cn%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Digital%20solution%20for%20your%20startup%20agency%22%2C%22accordion_description%22%3A%22Our%20focus%20is%20on%20delivering%20you%20the%20absolute%20best%20support%2C%20guiding%20you%20through%20training%2C%20and%20providing%20forward-thinking%20industry%20solutions.%5Cn%5Cn%22%7D%2C%7B%22accordion_item%22%3A%22Outsourced%20IT%20Services%20For%20Small%20Business%22%2C%22accordion_description%22%3A%22Our%20focus%20is%20on%20delivering%20you%20the%20absolute%20best%20support%2C%20guiding%20you%20through%20training%2C%20and%20providing%20forward-thinking%20industry%20solutions.%5Cn%5Cn%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_cards_hearts" animation="yes" hover_animation="yes" title="Account Manager" el_class="margin-r-50"]Never write an advertisement which you wouldn’t want your family to read wouldn’t[/icon_box][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title="Marketing Plan" el_class="margin-l-50"]Never write an advertisement which you wouldn’t want your family to read wouldn’t[/icon_box][icon_box teba_template="icon-box-style7" icon="animated" icon_animated="animated-basic_alarm" animation="yes" hover_animation="yes" title="Agency Training" el_class="margin-r-50"]Never write an advertisement which you wouldn’t want your family to read wouldn’t[/icon_box][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1592006131479{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style6" title="Eliminate the IT challenges, keep your business high availability." subtitle="Our Work"][vc_row_inner][vc_column_inner width="1/5"][/vc_column_inner][vc_column_inner width="3/5" css=".vc_custom_1564925138698{padding-right: 5% !important;padding-left: 5% !important;}"][vc_column_text]
+      <p style="text-align: center;">We do live art, illustration, web design, App design and everything more than that we offer integral communication services &amp; we’re responsible for our results.</p>
+      [/vc_column_text][/vc_column_inner][vc_column_inner width="1/5"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1572013263707{margin-right: -20px !important;margin-left: -20px !important;}"][vc_column_inner][portfolio_grid tpl="grid3" posts_per_page="6" margin="15"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row canvas="particles2" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1592698349839{padding-top: 100px !important;padding-bottom: 100px !important;background-color: #f4f9fc !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/3"][title_box teba_template="title-box-style6" title="Our Outstanding expert Team Members" subtitle="OUR TEAM" position="text-left"][/vc_column_inner][vc_column_inner width="2/3" css=".vc_custom_1592264120694{padding-top: 30px !important;}"][vc_column_text css=".vc_custom_1596075792457{margin-bottom: 0px !important;}"]Having obtained the official &amp; formal training in IT technology and technical fields, our staffs know more than what they show. Our service offerings to enhance the customer experience throughout the product lifecycle includes test and repair, service management.[/vc_column_text][button style="btn-txt" text="Join us now" link="url:%23|||" btn_txt_style="btn-txt-arrow" color="dark" hr_color="hr_primary" position="text-left"][/vc_column_inner][/vc_row_inner][vc_row_inner el_class="tablet_column_full"][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][team tpl="tpl2" image="148" name="Mahmoud Zaghloul" position="Web Developer" facebook_link="#" twitter_link="#" pinterest_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][team tpl="tpl2" image="149" name="Mai Kamal" position="Design Director" facebook_link="#" pinterest_link="#" instagram_link="#" behance_link="#"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][team tpl="tpl2" image="152" name="Mona Mohamed" position="Web Developer" facebook_link="#" twitter_link="#" linkedin_link="#" flickr_link="#"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][team tpl="tpl2" image="151" name="Sara Ahmed" position="Cloud Manager" facebook_link="#" twitter_link="#" linkedin_link="#" skype_link="#"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" content_color="white_txt" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1592699958711{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style6" title="What Our Customers Have To Say!" subtitle="TESTIMONIALS" content_box="Know what our esteemed clients/customers have to say about us in the area of POS management, systems, software, &amp; customized tools."][vc_empty_space height="30px"][testimonial tpl="tpl3" col_lg="3" loop="true" autoplay="true" nav="true" dots_nav_color="light"][single_testimonial rating="true" author="mona kamal" position="CEO founder" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Qualified Employees"][single_testimonial rating="true" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Years Of Experience"][single_testimonial rating="true" star_rating="four" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Performance Delivered"][single_testimonial rating="true" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Satisfied Clients"][single_testimonial rating="true" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Support &amp; Maintenance"][/testimonial][vc_empty_space height="30px"][/vc_column][/vc_row][vc_row css=".vc_custom_1592417294769{padding-top: 100px !important;padding-bottom: 100px !important;}" el_id="blog"][vc_column][title_box teba_template="title-box-style6" title="Our Latest Insights" subtitle="Latest Posts"][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]
+      <p style="text-align: center;">We provide high quality and cost-effective offshore web and software development services. Look at our projects. We presented just a part of works.</p>
+      [/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][blog columns="3" posts_per_page="3" excerpt_lenght="0" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="271" content_bg_color="bg-dark" content_color="white_txt" css=".vc_custom_1597535304962{padding-top: 150px !important;padding-bottom: 130px !important;}"][vc_column width="3/4" css=".vc_custom_1531867832922{padding-right: 50px !important;}"][fancy_heading alignment="left" split_type="chars, words" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="LET’S WORK TOGETHER" color="#ffffff" start_delay="35" ca_init_translate_x="5" ca_init_translate_y="15" ca_init_translate_z="2"][vc_row_inner][vc_column_inner el_class="hide_mobile"][fancy_heading alignment="left" font_weight="400" split_type="chars, words" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="Like Nothing You've Seen. Purchase Today &amp; Experience Teba" color="#ffffff" font_size="16px" ca_init_translate_x="5" ca_init_translate_y="14"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/4"][button style="btn-solid" text="Learn More" hr_style="roll" bg_color="bg_light" color="dark" position="text-left"][vc_row_inner el_class="hide_mobile"][vc_column_inner][fancy_heading alignment="left" font_weight="400" split_type="chars, words" ca_init_scale_x="1" ca_init_scale_y="1" ca_init_scale_z="1" ca_init_opacity="0" ca_an_scale_x="1" ca_an_scale_y="1" ca_an_scale_z="1" ca_an_opacity="1" enable_split="true" title="Try Teba today! Download Now." color="#ffffff" font_size="14px" ca_init_translate_x="5" ca_init_translate_y="14"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+    </textarea>
+  </p>
+</div>
+
+<div id="home6" class="tab-pane fade">
+  <h7><strong><a href="https://motivoweb.com/teba/home/home-page-6/">Home page 6</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+[vc_row row_separator="lg_triangle"][vc_column][rev_slider slidertitle="Home page 6" alias="home-page-6-1"][/vc_column][/vc_row][vc_row color_separator="svg_white"][vc_column][vc_row_inner css=".vc_custom_1594338235858{margin-top: -100px !important;background-color: #ffffff !important;}" el_class="box-shadow radius5"][vc_column_inner css=".vc_custom_1594338498853{padding-top: 25px !important;padding-right: 15px !important;padding-bottom: 25px !important;padding-left: 15px !important;}"][image_carousel images="125,124,123,122,121,120,119,118" col_lg="7" item_space="0" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1594594205732{padding-top: 100px !important;}" mo_init_translate_y="82" mo_init_translate_z="-84" mo_init_rotate_x="-38"][vc_column][title_box teba_template="title-box-style2" title="Delivering Business Solutions" subtitle="Our Growth Business" content_box="Our IT services converge business and technology experts to help to manage business processes of all categories."][vc_row_inner el_class="tablet_column_full" css=".vc_custom_1594496476478{padding-top: 30px !important;}"][vc_column_inner width="1/4" parallax_animation="yes" scale_from_x="1" scale_from_y="1" scale_from_z="1" from_opacity="1" scale_to_x="1" scale_to_y="1" scale_to_z="1" to_opacity="1" translate_to_y="-44" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="138" title_box="Generating increased revenue" content_box="All aspects of your software assets including purchasing, deployment &amp; maintenance." link_box="url:%23|||" sup_title_box="Why choose us"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="140" title_box="Scientific website optimization" content_box="All aspects of your software assets including purchasing, deployment &amp; maintenance." link_box="url:%23|||" box_bg_color="color_blue" sup_title_box="Why choose us"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="142" title_box="Scientific website optimization" content_box="All aspects of your software assets including purchasing, deployment &amp; maintenance." link_box="url:%23|||" box_bg_color="color_green" sup_title_box="Why choose us"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-lg-3 vc_col-md-3 vc_col-xs-12"][image_box teba_template="image-box-style10" image="139" title_box="Scientific website optimization" content_box="All aspects of your software assets including purchasing, deployment &amp; maintenance." link_box="url:%23|||" box_bg_color="color_red" sup_title_box="Why choose us"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row canvas="particles2" bt_bg_fixed="true" css=".vc_custom_1597538634692{padding-top: 100px !important;padding-bottom: 100px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-shapes1.png?id=278) !important;}" el_class="tablet_column_full"][vc_column width="1/2"][title_box teba_template="title-box-style2" title="Preparing for your success, we provide truly IT solutions." subtitle="OUR SERVICES" position="text-left"][list list_style="list-style2" list="%5B%7B%22list_item%22%3A%22Cloud%20based%20services%20%26%2040%20GB%20free%20space%22%2C%22list_description%22%3A%22We%E2%80%99re%20full%20service%20which%20means%20we%E2%80%99ve%20got%20you%20covered%20on%20design%20and%20content%20right.%5Cn%5Cn%22%7D%2C%7B%22list_item%22%3A%22Responsive%20%26%20Mobile%20friendly%20design%22%2C%22list_description%22%3A%22We%E2%80%99re%20full%20service%20which%20means%20we%E2%80%99ve%20got%20you%20covered%20on%20design%20and%20content%20right.%5Cn%5Cn%22%7D%5D" list_fontsize="17"][button style="btn-solid" text="All Products" link="url:%23|||" hr_style="roll" hr_bg_color="bg_hr_dark" position="text-left"][vc_empty_space height="100px"][vc_single_image image="281" img_size="full" css=".vc_custom_1597538703892{margin-top: 100px !important;margin-bottom: 0px !important;}"][/vc_column][vc_column width="1/2"][vc_empty_space height="50px"][vc_single_image image="280" img_size="full"][vc_row_inner][vc_column_inner css=".vc_custom_1594600683977{padding-top: 50px !important;padding-left: 50px !important;}"][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_cards_hearts" animation="yes" hover_animation="yes" title="Account Manager" el_class="margin-r-50"]Never write an advertisement which you wouldn’t want your family to read wouldn’t[/icon_box][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_lightbulb" animation="yes" hover_animation="yes" title="Marketing Plan" icon_color="color_blue" el_class="margin-l-50"]Never write an advertisement which you wouldn’t want your family to read wouldn’t[/icon_box][icon_box teba_template="icon-box-style4" icon="animated" icon_animated="animated-basic_alarm" animation="yes" hover_animation="yes" title="Agency Training" icon_color="color_dark" el_class="margin-r-50"]Never write an advertisement which you wouldn’t want your family to read wouldn’t[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="lg_triangle" content_bg_color="bg-dark" content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" ca_easing="easeOutExpo" ca_init_scale_x="1" ca_init_scale_y="1.25" ca_init_scale_z="1" ca_init_opacity="1" ca_an_scale_x="1" ca_an_scale_y="4.75" ca_an_scale_z="1" ca_an_opacity="1" enable_content_animation="yes" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1594688797590{padding-top: 100px !important;padding-bottom: 200px !important;}" ca_duration="12" ca_start_delay="20" ca_delay="300" ca_init_translate_y="13" ca_an_translate_y="8" ca_init_values="" ca_animations_values="" el_class="tablet_column_full" mo_init_translate_y="90" mo_init_translate_z="53" mo_init_rotate_x="-35"][vc_column css_animation="none"][vc_row_inner][vc_column_inner width="1/2"][title_box teba_template="title-box-style2" title="Easy solutions for all difficult IT problems, keep your business safe &amp; ensure high availability." subtitle="WHAT WE DO" position="text-left"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text css=".vc_custom_1594682216459{padding-top: 60px !important;padding-left: 30px !important;}"]Our vertical solutions expertise allows your business to streamline workflow, and increase productivity. No matter the business, Teba has you covered with industry compliant solutions, customized to your company’s specific needs.[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/5" offset="vc_col-lg-1/5 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-hammer" title="Consultancy" link="url:%23|||"]Let us show you how our experience.[/icon_box][/vc_column_inner][vc_column_inner width="1/5" offset="vc_col-lg-1/5 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-helm" title="Cyber security" link="url:%23|||" icon_color="color_green"]We offer expertise across industries.[/icon_box][/vc_column_inner][vc_column_inner width="1/5" offset="vc_col-lg-1/5 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-lock" title="IT Services" link="url:%23|||" icon_color="color_blue"]We offer expertise across industries.[/icon_box][/vc_column_inner][vc_column_inner width="1/5" offset="vc_col-lg-1/5 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-stopwatch" title="Finest Quality" link="url:%23|||" icon_color="color_purple"]We offer expertise across industries.[/icon_box][/vc_column_inner][vc_column_inner width="1/5" offset="vc_col-lg-1/5 vc_col-md-3 vc_col-xs-12"][icon_box teba_template="icon-box-style9" icon="pe7stroke" icon_pe7stroke="pe-7s-cloud" title="Time Saving" link="url:%23|||" icon_color="color_pink"]We offer expertise across industries.[/icon_box][/vc_column_inner][/vc_row_inner][vc_column_text]
+<p style="text-align: center; padding-top: 15px;">Our Managed IT services will help you succeed. <span style="color: #141733;"><a style="color: #fff;" href="#"><span style="text-decoration: underline;"> Let’s get started</span></a></span></p>
+[/vc_column_text][/vc_column][/vc_row][vc_row css=".vc_custom_1594512833434{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][vc_row_inner el_class="box-shadow radius5" css=".vc_custom_1594770260563{margin-top: -250px !important;padding-top: 10px !important;padding-right: 40px !important;padding-left: 40px !important;background-color: #ffffff !important;}"][vc_column_inner width="1/2"][title_box teba_template="title-box-style2" title="Request A Quote" subtitle="Contact us" position="text-left"][vc_column_text css=".vc_custom_1595905411516{margin-bottom: 15px !important;padding-right: 25px !important;}"]At Teba Technology Solutions, we leverage IT security and automation to help you: If you have any questions or need help, feel free to contact our team, or call<strong class="color-main"> (002) 010349845 </strong>[/vc_column_text][vc_single_image image="283" img_size="full" css=".vc_custom_1597538719965{margin-top: -20px !important;margin-bottom: 0px !important;}"][/vc_column_inner][vc_column_inner width="1/2"][vc_empty_space height="25px"][contact-form-7 id="61"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_animation="yes" mo_init_scale_x="1" mo_init_scale_y="1" mo_init_scale_z="1" mo_init_opacity="0" mo_an_scale_x="1" mo_an_scale_y="1" mo_an_scale_z="1" mo_an_opacity="1" css=".vc_custom_1597538801857{padding-bottom: 100px !important;background-image: url(https://motivoweb.com/teba/wp-content/uploads/2020/08/bg-shapes2.png?id=279) !important;}" mo_init_translate_y="60" mo_init_translate_z="32" mo_init_rotate_x="-29"][vc_column][vc_row_inner][vc_column_inner][title_box teba_template="title-box-style2" title="Team Of Experts" subtitle="OUR TEAM" content_box="We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives."][/vc_column_inner][/vc_row_inner][vc_row_inner el_class="tablet_column_full" css=".vc_custom_1591845522640{padding-top: 30px !important;}"][vc_column_inner width="1/4"][team tpl="tpl3" image="148" name="Mahmoud MO" position="CEO founder" facebook_link="#" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1591845907926{padding-top: 30px !important;}"][team tpl="tpl3" image="150" name="mona zaghloul" position="IT Specialist" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/4"][team tpl="tpl3" image="152" name="mai kamal" position="CEO &amp; Founder" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1591845921125{padding-top: 30px !important;}"][team tpl="tpl3" image="151" name="Mostafa Ali" position="Product Designer" twitter_link="#" linkedin_link="#" instagram_link="#"][/vc_column_inner][/vc_row_inner][vc_empty_space height="100px"][vc_row_inner][vc_column_inner width="1/2" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][title_box teba_template="title-box-style2" title="Preparing for your success, we provide truly IT solutions." subtitle="MANAGED IT SERVICES" content_box="Trusted by the world’s best organizations, it has been delivering smiles to hundreds of IT advisors, developers, users, and business owners. Easy solutions for all difficult IT problems to ensure high availability." position="text-left"][counter_up style="style2" el_class="counter-float" title="Customer Satisfaction" number="275" symbol="+" content_box="Preparing for your success, we provide truly IT solutions."][counter_up style="style2" el_class="counter-float" title="Projects Completed" number="345" symbol="+" content_box="Years Of Experience In The IT &amp; Software Industry"][/vc_column_inner][vc_column_inner width="1/2" offset="vc_col-lg-6 vc_col-md-6 vc_col-xs-12"][vc_empty_space height="50px"][vc_single_image image="282" img_size="full"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-dark" content_color="white_txt" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1594685198425{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box teba_template="title-box-style2" title="What Our Customers Have To Say!" subtitle="TESTIMONIALS" content_box="Know what our esteemed clients/customers have to say about us in the area of POS management, systems, software, &amp; customized tools."][vc_empty_space height="30px"][testimonial tpl="tpl3" col_lg="3" loop="true" autoplay="true" nav="true" dots_nav_color="light"][single_testimonial rating="true" author="mona kamal" position="CEO founder" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Qualified Employees"][single_testimonial rating="true" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Years Of Experience"][single_testimonial rating="true" star_rating="four" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Performance Delivered"][single_testimonial rating="true" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Satisfied Clients"][single_testimonial rating="true" author="mai kamal" position="Designer" details="We have chosen to work extensively with Motivoweb agency because of their quality services, including their On-the-Job Training design." title="Support &amp; Maintenance"][/testimonial][/vc_column][/vc_row][vc_row css=".vc_custom_1594687935620{padding-top: 100px !important;padding-bottom: 100px !important;}" el_id="blog"][vc_column][title_box teba_template="title-box-style2" title="Our Latest Insights" subtitle="Latest Posts"][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1564925138698{padding-right: 5% !important;padding-left: 5% !important;}"][vc_column_text]
+<p style="text-align: center;">We provide high quality and cost-effective offshore web and software development services. Look at our projects.</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][blog columns="3" posts_per_page="3" excerpt_lenght="0" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+<section id="build-an-example">
+  <div class="content">
+    <h5>Elements area on page</h5>
+    <p><strong>THIS IS GUIDE ON HOW TO BUILD HOME PAGE MANUALLY FOR <a href="http://www.motivoweb.com/teba/demo">teba HOME PAGE 01</a></strong></p>
+    <p><img src="images/wp_page_builder28.jpg"></p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="content">
+      <h5><span class="step">Add Portfolio Items</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click the 'Portfolio' tab.</p>
+      <p><strong>Step 3</strong> - Click the 'Add New Portfolio Item' sub-tab.</p>
+      <p><strong>Step 4</strong> - Start filling in the blanks: enter your portfolio title in the upper field, and enter your portfolio body content in the main post editing box below it.</p>
+      <p><strong>Step 5</strong> - Add categories to your item, the tags will be used as a filter on Portfolio Template pages.</p>
+      <p><strong>Step 6</strong> - Upload a featured image for your portfolio item then publish it.</p>
+      <p><strong>Step 7</strong> - Scroll down until you see the Portfolio Settings to Select thumbnail Link Type .</p>
+      <p><img src="images/wp-portfolio.jpg"></p>
+
+      <h5><span class="step">Create Portfolio page</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+      <p><strong>Step 4</strong> - Click on the Add Element button</p>
+      <p><strong>Step 5</strong> - Select the Portfolio module.</p>
+      <p><img src="images/wp-portfolio2.jpg"></p>
+      <p><strong>Step 6</strong> - The Portfolio Settings should appear. You can customize the Portfolio by modifying the settings</p>
+      <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="content">
+    <h5><span class="step">Create Blog page</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button. </p>
+    <p><img src="images/wp_page_builder13.jpg"></p>
+    <p><strong>Step 5</strong> - Select the Blog module. </p>
+    <p><img src="images/wp-blog.jpg"></p>
+    <p><strong>Step 6</strong> - The Blog Settings should appear. You can customize the Blog by modifying the settings.</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <p>For each page you can change the title style, title background color, select to use a slider and much more! Check the screenshot and read the documentation to see how it works </p>
+    <p><img src="images/wp-page-options.jpg"></p>
+
+    <h5><span class="step">General setting</h5>
+    <p><strong>Body Layout</strong> - Select body layout for page ( Boxed - Wide - Lines - Shapes ).</p>
+    <p><strong>Container Width	</strong> - Select container width layout for page ( 1170px - 1240px - 1440px).</p>
+    <p><strong>Mouse Cursor </strong> - Select mouse cursor for page ( Style1 - Style2 - Style3).</p>	
+    <p><strong>Theme Color	</strong> - Select theme color for page (Blue - Dark Blue - Purple - Rose - Red - Orange - Gold ).</p>
+    <p><strong>Theme Primary Font </strong> - Select theme primary font for page (Poppins - Nunito - Muli - Hind - Cookie - Lato - Oswald... ).</p>
+    <p><strong>Body Background	</strong> - Select body background for page.</p>
+    <h5><span class="step">Header setting</h5>
+    <p><strong>Select Header</strong> - Select header layout for page.</p>
+    <p><strong>Logo</strong> - Select an image logo for page.</p>
+    <p><strong>Select Menu</strong> - Select menu for page.</p>
+    <p><strong>Select Position</strong> - Select position menu for page.</p>
+    <p><strong>Disable Stick Menu</strong> - Disable Stick Menu for page.</p>
+
+    <h5><span class="step">Title Bar setting</h5>
+    <p><strong>Background</strong> - Select Background title bar for page.</p>
+    <p><strong>Select title bar style</strong> - Select style title bar for page ( Snow - Particles - Animator ).</p>
+
+    <h5><span class="step">Footer setting</h5>
+    <p><strong>Select Footer</strong> - Select footer layout for page ( Footer V1 - Footer V2 - Footer V3 ).</p>
+</div>
+</section>
+
+<section id="general-options">
+  <h2>Theme Options</h2>
+  <div class="document-content">
+    <p>The theme comes with an extensive Theme Options Panel. From the Theme options panel you will be able to set or change the color of the theme, layout, header style, social icons and a lot more. You should take the time to go through all of these options to ensure that you are getting the most out of the theme.</p>
+    <p>Click <strong> Appearance > Theme Options </strong>to access the Theme Options Panel.</p>
+
+    <h5><span class="step">General setting</span></h5>
+    <p><strong>Layout</strong> - Body layout with wide or boxed.</p>
+    <p><strong>Page Loader</strong> - Enable/Disable page loader.</p>
+    <p><img src="images/wp_theme_options.jpg"></p>
+    <br>
+    <p>- For each page you can change ( Body Layout - Container Width - Mouse Cursor ) from page > page option.</p>
+    <p><img src="images/wp-page-options1.jpg"></p>
+  </div>
+</section>
+
+<section id="color-options">
+  <div class="document-content">
+    <h5><span class="step">Color setting</span></h5>
+    <p><strong>Theme Stylesheet</strong> - Set stylesheet to change colors.</p>
+    <p><strong>Body Background</strong> - Body background with image, color, etc.</p>
+    <p><strong>Primary Color</strong> - Set primary color.</p>
+    <p><strong>Secondary Color</strong> - Set secondary color.</p>
+    <p><img src="images/wp_theme_options2.jpg"></p>
+    <br>
+    <p>- For each page you can change theme color from page > page option.</p>
+    <p><img src="images/wp-page-options2.jpg"></p>
+  </div>
+</section>
+
+<section id="typography-options">
+  <div class="document-content">
+    <h5><span class="step">Typography</span></h5>
+    <p><strong>Body Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>H1/H2/H3/H4/H5/H6 Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><img src="images/wp_theme_options3.jpg"></p>
+    <br>
+    <p>- For each page you can change theme primary font type from page > page option.</p>
+    <p><img src="images/wp-page-options3.jpg"></p>
+  </div>
+</section>
+
+<section id="logo-options">
+  <div class="document-content">
+    <h5><span class="step">Logo setting</span></h5>
+    <p><strong>Logo</strong> - Select an image file for your logo.</p>
+    <p><strong>favicon</strong> - go to Appearance » Customize and click on the ‘Site Identity’ tab.</p>
+    <p><img src="images/wp_theme_options4.jpg"></p>
+    <br>
+    <p>- For each page you can change logo from page > page option.</p>
+    <p><img src="images/wp-page-options4.jpg"></p>
+  </div>
+</section>
+
+<section id="header-options">
+  <div class="document-content">
+    <h5><span class="step">Header setting</span></h5>
+    <p><strong>Header Layout</strong> - Select header layout in your site.</p>
+    <p><img src="images/wp_theme_options5.jpg"></p>
+    <br>
+    <p>- For each page you can change header from page > page option.</p>
+    <p><img src="images/wp-page-options5.jpg"></p>
+  </div>
+</section>
+
+<section id="main-menu-options">
+  <div class="document-content">
+    <h5><span class="step">Main Menu setting</span></h5>
+    <p><strong>Fixed</strong> - Enable/Disable fixed menu.</p>
+    <p><strong>Stick</strong> - Enable/Disable stick menu.</p>
+    <p><strong>First Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Background</strong> - Seclect background for menu.</p>
+    <p><strong>Background Sub Level</strong> - Seclect background for dropdown menu.</p>
+    <p><img src="images/wp_theme_options6.jpg"></p>
+  </div>
+</section>
+
+<section id="footer-options">
+  <div class="document-content">
+    <h5><span class="step">Footer setting</span></h5>
+    <p><strong>Footer Layout</strong> - Select footer layout in your site.</p>
+    <p><strong>Footer Top Margin</strong> - Enter the value of margin for Footer Top.</p>
+    <p><strong>Footer Top Padding</strong> - Enter the value of padding for Footer Top.</p>
+    <p><strong>Footer Background</strong> - Seclect background for Footer .</p>
+    <p><strong>Font Options title</strong> - Set value of Font Family, Font Subsets, etc. for Footer Title.</p>
+    <p><strong>Font Options</strong> - Set value of Font Family, Font Subsets, etc. for Footer Font.</p>
+    <p><img src="images/wp_theme_options7.jpg"></p>
+    <p><img src="images/wp_theme_options8.jpg"></p>
+    <br>
+    <p>- For each page you can change Footer from page > page option.</p>
+    <p><img src="images/wp-page-options7.jpg"></p>
+  </div>
+</section>
+
+<section id="title-bar-options">
+  <div class="document-content">
+    <h5><span class="step">Title Bar setting</span></h5>
+    <p><strong>Dimensions (Height) Option</strong> - Enter the value of Height for Title Bar.</p>
+    <p><strong>Padding</strong> - Enter the value of padding for Title Bar.</p>
+    <p><strong>Background</strong> - Seclect background for Title Bar.</p>
+    <p><strong>Canvas Style</strong> - Seclect canvas style for Title Bar ( Snow - Particles - Animator ).</p>
+    <p><strong>Title Bar Heading</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Title Bar Path</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Text</strong> - Enter sub text of Title Bar.</p>
+    <p><strong>Sub Text Format</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Delimiter</strong> - Enter Delimiter of page breadcrumb in Title Bar.</p>
+    <p><img src="images/wp_theme_options9.jpg"></p>
+  </div>
+</section>
+
+<section id="blog-options">
+  <div class="document-content">
+    <h5><span class="step">Blog setting</span></h5>
+    <p><strong>Select Layout</strong> - Select layout of blog.</p>
+    <p><strong>Content Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Sidebar Right Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Read More Text</strong> - Enter text of label button read more in blog.</p>
+    <p><strong>Show share</strong> - Show or not share on your single blog.</p>
+    <p><strong>Show Navigation</strong> - Show or not post navigation on your single blog.</p>
+    <p><strong>Show Author</strong> - Show or not post author on your single blog.</p>
+    <p><strong>Show Comment</strong> - Show or not post comment on your single blog.</p>
+    <p><img src="images/wp_theme_options10.jpg"></p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <h5><span class="step">Page setting</span></h5>
+    <p><strong>Show Page Comment</strong> - Show or not page comment on your page.</p>
+    <p><img src="images/wp_theme_options11.jpg"></p>
+  </div>
+</section>
+
+<section id="contact-form-settings">
+	<div class="document-content">
+   <h5><span class="step">Contact Forms Settings</span></h5>
+   <p>You can do step by step as image below to build contact form</p>
+   <p><img src="images/wp_contact_form1.jpg"></p>
+   <p><img src="images/wp_contact_form2.jpg"></p>
+   <p>You can visit <a href="https://wordpress.org/plugins/contact-form-7/" target="_blank">Contact Form 7 Plugin</a> to further details.</p>
+   <p>Or copy and paste content to <b>Form</b> field like this:</p>
+   <p>Example: Value Content for Contact form</p>
+   <p><textarea data-lang="html">
+   <div class="row">
+        <div class="col-sm-6 input">
+           [text* your-name class:input_field_line placeholder "Name *"]
+        </div>
+        <div class="col-sm-6 input">
+          [email* your-email class:input_field_line placeholder "Email *"]
+        </div>
+    </div>
+    
+    <div class="row">
+       <div class="col-sm-6 input">
+         [text your-subject class:input_field_line placeholder "Subject"] 
+      </div>
+       <div class="col-sm-6 input">
+           [text your-phone class:input_field_line placeholder "phone number"]
+        </div>
+    </div>
+
+    <div class="row">
+      <div class="col-sm-12 input">
+         [textarea your-message id:your-message x4 class:input_field_line placeholder "Message"]
+       </div>
+    </div>
+
+    <div class="row">
+       <div class="col-sm-12">
+         [submit class:button class:primary class:outline "SEND"]
+       </div>
+    </div> 
+   </textarea></p>
+</section>
+
+			<section id="mailchimp-setting">
+					<div class="document-content">
+          <h5><span class="step">Mail Chimp Settings</span></h5>
+					<p><strong>Step 1</strong> Go to <b>MailChimp for WP > MailChimp Settings</b></p>
+					<p><img src="images/wp_mailchimp1.png"></p>
+					<p><strong>Step 2</strong></p>
+					<p><img src="images/wp_mailchimp2.png"></p>
+					<p><strong>Step 3</strong></p>
+					<p><img src="images/wp_mailchimp3.png"></p>
+					<p><strong>Step 4</strong></p>
+					<p><img src="images/wp_mailchimp4.png"></p>
+					<p><strong>Step 5</strong></p>
+					<p><img src="images/wp_mailchimp5.png"></p>
+					<p><strong>Step 6</strong></p>
+					<p><img src="images/wp_mailchimp6.png"></p>
+			</section>
+
+      <section id="woocommerce">
+        <div class="document-content">
+         <h5><span class="step"> Set Up WooCommerce ( eShop )</span></h5>
+         <p>teba themes is 100% compatible with the WooCommerce plugin for WordPress.
+          It includes full design integration of the WooCommerce pages, shortcodes and widgets.</p>
+         <p>If you want to use Woocommerce you will have to install the plugin, to do so go to <strong> Plugins > Add New , search for Woocommerce.
+          The Plugin you need to install is WooCommerce - excelling eCommerce by WooThemes</strong> </p>
+         <p><img src="images/woocommerce1.jpg"></p>
+         <p>For full documentation visit the following websites:</p>
+         <ul>
+  					<li> <a href="http://www.woothemes.com/woocommerce/">WooCommerce Plugin Page</a></li>
+  					<li> <a href="http://docs.woothemes.com/documentation/plugins/woocommerce/woocommerce-user-guide/getting-started/">WooCommerce Documentation</a></li>
+  					<li> <a href="http://wordpress.org/support/plugin/woocommerce">WooCommerce Community Forums</a></li>
+  					<li> <a href="http://docs.woothemes.com/document/woocommerce-shortcodes/">WooCommerce Builtin Shortcodes</a></li>
+  				</ul>
+      </section>
+
+      <section id="update-theme">
+				<div class="document-content">
+          <h5><span class="step">Theme Update via WordPress</span></h5>
+          <p>Updating the theme via WordPress is very similar to the install process via WordPress.</p>
+          <p>Follow the steps below to update your theme via WordPress:</p>
+          <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+          <p><strong>Step 2</strong> - Go to Appearance > Themes.</p>
+          <p><strong>Step 3</strong> - Deactivate the Teba Theme by simply activating a different theme. Once you activate a different theme, you can delete the Teba theme.</p>
+          <p><strong>Step 4</strong> - Delete the Teba Theme. Do not worry, your content will not be lost!</p>
+          <p><strong>Step 5</strong> - Then simply upload the new teba.zip” file in the Appearance > Themes section. Click on the Install Themes tab at the top and choose to upload the zip file. You have this step explained in section: Theme Installation via WordPress.</p>
+
+          <h5><span class="step">Theme Update via FTP</span></h5>
+          <p>Updating the theme via FTP is very similar to the install process via FTP.</p>
+          <p>Follow the steps below to update your theme via FTP:</p>
+          <p><strong>Step 1</strong> - Go to .../wp-content > themes location on your server using a FTP client and backup your "Teba" theme folder by saving it to your computer, or you can choose to simply delete it. Your content will not be lost.</p>
+          <p><strong>Step 2</strong> - Download the new version of Teba theme from your Themeforest and retrieve Teba folder by unpacking the zip that you download from Themeforest and Teba_(version.number).zip.</p>
+          <p><strong>Step 3</strong> - Then simply drag and drop the new "Teba" theme folder into .../wp-content > themes location. Choose to “Replace” the current one if you did not delete it.</p>
+          <p><strong>Step 4</strong> - Log into your WordPress Dasrdoard, go to Appearance > Themes and activate the new Teba theme.
+
+          <h2>Thank you for purchasing our theme</h2>
+          <p>If you have any questions that are beyond the scope of this documentation or have any troubles configuring your website applications with the above settings you can contact the MotivoWeb Support Team by signing up and submit a new topic. MotivoWeb Support Team will be glad to assist you.</p>
+          Please Send Email: <a href="mailto:suport@motivoweb.com">suport@motivoweb.com</a></p>
+          <p><strong>Thanks so much for purchasing Teba!</strong></p>
+
+        </div>
+			</section>
+</body>
+</html>

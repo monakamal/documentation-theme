@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<html>
+<head lang="en">
+<meta charset="UTF-8">
+<title>PIXI - DOCUMENTATIONS</title>
+<link rel="stylesheet" href="css/prism.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/jquery.easing.js"></script>
+<script src="js/jquery.scrollTo.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/clipboard.min.js"></script>
+<script src="js/perfectscroll.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<div class="wrapper-left">
+  <div class="logo"> <img src="images/logo.svg" alt=""/> </div>
+  <div class="nav-wrapper">
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li> <a href="#installation">Installation</a>
+          <ul>
+            <li><a href="#theme-installation">Theme Installation</a></li>
+            <li><a href="#plugin-installation">Plugins Installation</a></li>
+            <li><a href="#wordPress-importer">Demo Content</a></li>
+            <li><a href="#one-click-installation">One Click Installation</a></li>
+            <li><a href="#update-premium-plugins">Update Premium Plugins</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#home-page">Theme Setting Up</a>
+          <ul>
+            <li><a href="#home-page">Home Page</a></li>
+            <li><a href="#menu-setting">Menu Setup</a></li>
+            <li><a href="#one-page">Build OnePage</a></li>
+            <li><a href="#sidebar-widget">Sidebar & Widgets</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#use-page-builder">Pages Setting Up</a>
+          <ul>
+            <li><a href="#use-page-builder">Create Page</a></li>
+            <li><a href="#row-column">Config Row and Column</a></li>
+            <li><a href="#elements">Page Element</a></li>
+            <li><a href="#full-section">Create Full width Section</a></li>
+            <li><a href="#row-separator">Separator Section</a></li>
+            <li><a href="#background-section">Set Background Section</a></li>
+            <li><a href="#building-homepage">Build HomePage</a></li>
+            <li><a href="#build-an-example">Example HomePage</a></li>
+            <li><a href="#page-options">Page Options</a></li>
+          </ul>
+        </li>
+
+       <li><a href="#blog">Blog</a></li>
+       <li><a href="#portfolio">Portfolio</a></li>
+       <li><a href="#team">Team</a></li>
+
+        <li><a href="#general-options">Theme Options</a>
+          <ul>
+            <li><a href="#general-options">General Options</a></li>
+            <li><a href="#color-options">Color Options</a></li>
+            <li><a href="#typography-options">Typography Options</a></li>
+            <li><a href="#logo-options">Logo Options</a></li>
+            <li><a href="#header-options">Header Options</a></li>
+            <li><a href="#main-menu-options">Main Menu Options</a></li>
+            <li><a href="#footer-options">Footer Options</a></li>
+            <li><a href="#title-bar-options">Title Bar Options</a></li>
+            <li><a href="#blog-options">Blog Options</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact-form-settings">Contact form 7</a></li>
+        <li><a href="#mailchimp-setting">MailChimp</a></li>
+        <li><a href="#woocommerce">WooCommerce</a></li>
+        <li><a href="#update-theme">Updates</a></li>
+      </ul>
+    </nav>
+  </div>
+  <footer> Copyright MOTIVOWEB 2018 </footer>
+</div>
+<div class="wrapper-right">
+<section id="introduction">
+  <h2>Pixi - Multi-Purpose WordPress Theme</h2>
+  <ul>
+    <h5><span class="step">WORDPRESS VERSION</span></h5>
+    <p><strong>Pixi</strong> is a creative wordPress theme , creative and professional, readily responsive WordPress multipurpose website theme.
+         Whoever you are, whatever business you are doing, Pixi is the right one for you!</p>
+    <li>By: MOTIVOWEB</li>
+    <li><a href="https://themeforest.net/user/motivoweb">https://themeforest.net/user/motivoweb</a></li>
+    <li>Email: <a href="mailto:info@motivoweb.com">support@motivoweb.com</a></li>
+  </ul>
+  <p class="thank-you">Thank you for purchasing our theme. If you have any questions that are beyond the scope of this documentation, please feel free to contact us via email. Thanks so much!</p>
+
+  <h5><span class="step">Files Included</span></h5>
+  <div class="content">
+    <ul class="files-included">
+        <li>Pixi WordPress Theme</li>
+        <li>Child Theme</li>
+        <li>Theme Documentation</li>
+        <li>Plugins (included Visual Composer and Revolution Slider plugins)</li>
+     </ul>
+  </div>
+
+  <h5><span class="step">Code navigation</span></h5>
+  <div class="content">
+    <p> Pixi includes other folders. Please see explanation below for more details: </p>
+    <ul class="display-table">
+      <li><strong>assets</strong>: Store sass , js, resource default and another plugin for theme. Besides include file for demo data. </li>
+      <li><strong>framework</strong>: Store all functions</li>
+      <li><strong>languages</strong>: Store .pot for translate to another language</li>
+      <li><strong>vc_templates</strong>: Store template that override visual composer</li>
+    </ul>
+  </div>
+</section>
+<section id="theme-installation">
+	<h5><span class="step">Download Pixi Theme</span></h5>
+  <div class="content">
+    <p>Get the <strong>Pixi</strong> Theme installation package from your account(after login on Themeforest.net) at <a href="http://themeforest.net/downloads">downloads page</a> and save it to your computer. </p>
+    <p><img src="images/wp_downloads.png" alt="dashboard" class="img-center"></p>
+  </div>
+  <div class="content">
+    <h5><span class="step">Installation via Wordpress</span></h5>
+    <p><strong>Step 1</strong> - Login to your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Go to Appearance > Themes. Click Add new button, located at the top of the screen or Add New theme ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Click on Upload button at the top of the screen.</p>
+    <p><strong>Step 4</strong> - Choose pixi.zip.</p>
+    <p><strong>Step 5</strong> - Wait while the theme is uploaded and installed then activate the theme.</p>
+    <p><img src="images/wp_upload.jpg" alt="dashboard" class="img-center"></p>
+
+    <h5><span class="step">Installation via FTP</span></h5>
+    <p><strong>Step 1</strong> - Log into your Hosting server using an FTP client (like FileZilla or WinSCP).</p>
+    <p><strong>Step 2</strong> - Locate <strong>pixi.zip</strong> that you found in your ThemeForest Package and unzip it somewhere on your hard drive. Once it is unzipped it will look like a folder named Pixi with all theme files in it.</p>
+    <p><strong>Step 3</strong> - Locate your Wordpress installation and upload the theme directory Pixi (you unzipped in the previous step) into <i>../wp-content/themes/</i> in your Wordpress installation.</p>
+    <p><strong>Step 4</strong> - Click on the Activate button to activate Pixi. Congratulations, you have now activated Pixi successfully! You can now proceed with Pixi Plugin Installation.</p>
+  </div>
+</section>
+<section id="plugin-installation">
+  <h5><span class="step">Install Pixi Required Plugins</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - After activating the theme a notice should appear on the top of the screen, click on begin installing plugins ( see screenshots below ).</p>
+    <p><strong>Step 2</strong> - Select all the plugin,change Bulk Actions drop to Install then click apply ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Congratulation you are ready to use Pixi, check the First Steps part of our documentation to see what you may want to do before starting to edit your WordPress Site.</p>
+    <p><img class="img-center" src="images/wp_install_plugins.jpg" alt="active all required plugins"></p>
+  </div>
+</section>
+<section id="wordPress-importer">
+  <h5><span class="step">WordPress Importer</span></h5>
+  <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+  <p><strong>Step 2</strong> - Go to Tools > Import. Then click on WordPress ( bottom of the list ).</p>
+  <p><strong>Step 3</strong> - A window should appear click the Install now button which is on bottom right. </p>
+  <p><strong>Step 4</strong> - Click Activate plugin & Run Importer. Then choose the <strong>content.xml</strong> file and click upload file and import Do not interrupt/cancel the import process!</p>
+  <p><strong>Step 5</strong> - Done! But you still need to set the Menu, Homepage.</p>
+  <p><img class="img-center" src="images/wp_import_demo.jpg" alt="import demo"></p>
+
+   <h5><span class="step">Theme Options Importer</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Import/Export and import theme options.</p>
+   <p><img class="img-center" src="images/wp_import_demo2.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Widget Importer</span></h5>
+    <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Install plugin Widget Importer & Exporter.</p>
+    <p><strong>Step 3</strong> - Go to Tools > Widget Importer/Exporter and import widget.</p>
+    <p><img class="img-center" src="images/wp_import_demo3.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Revolution Importer</span></h5>
+    <p><strong>Step 1</strong> - Go to "Revolution Slider"</p>
+    <p><strong>Step 2</strong> - Click "Import Slider" button</p>
+    <p><strong>Step 3</strong> - When a popup appear, click "Browse" and select one of zip sliders(these files include in main file downloaded) file.</p>
+    <p><strong>Step 4</strong> - Click "Import Slider" button to start import the selected slider</p>
+    <p>Repeat the steps to import all</p>
+    <p><img class="img-center" src="images/wp_import_demo4.jpg" alt="import demo"></p>
+</section>
+
+<section id="one-click-installation">
+   <h5><span class="step">One Click Installation</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Demo Importer</p>
+   <p><img class="img-center" src="images/wp_import_demo5.jpg" alt="import demo"></p>
+</section>
+
+<section id="update-premium-plugins">
+   <h5><span class="step">Premium plugins Update Process</span></h5>
+   <p>Please note that Pixi theme does include updates for our Premium Plugins (<a title="rev slider" href="https://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a>), however, this does not mean that you will receive an individual license for these Premium Plugins. Due to Envato’s licensing rules, we can only issue updates for these plugins when we issue a theme update. Please continue reading below for further information on the process of how these updates are given.</p>
+   
+   <p>When you purchase a theme that bundles <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a>, you get to use these Premium Sliders with the theme. However, your purchase of Pixi theme does not give you an <strong>individual license</strong> for the <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a> to use or download as you wish.</p>
+   
+   <p>Due to license rules, we can only issue new plugin updates when we issue new theme updates. So anytime Pixi theme are updated, the latest plugin for the <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380" target="_blank">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">Visual Composer</a> will be included. This is according to the licensing rules enforced by Envato, and is something out of our control and must abide by.</p>
+   
+   <p><strong>To update the plugins:</strong> </p>
+   <p>A ) From your favorite FTP program, delete the folders/files in the following directory:</p>
+   <p><strong>&nbsp; &nbsp; &nbsp; wp-content/plugins/revslider/ &nbsp;</strong><em>( For&nbsp;Revolution Slider&nbsp;)</em></p>
+   <p><strong>&nbsp; &nbsp; &nbsp; wp-content/plugins/js_composer/ </strong><em>( For Visual Composer )</em></p>
+   <p>B ) Then replace them with the folders/files located inside the “revslider” &nbsp;<em>( For&nbsp;Revolution Slider&nbsp;) “js_composer” &nbsp;( For Visual Composer ) and&nbsp;</em>folder that can be found inside the zip file you obtained from “<strong>plugins folder > js_composer.zip / revslider.zip</strong>“.</p>
+   
+   
+</section>
+
+
+<section id="use-page-builder">
+  <div class="content">
+    <h2>Use Page Builder</h2>
+    <h5><span class="step">Creat a new page with page builder</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel.</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Click on Backend Editor.</p>
+    <p><img class="img-center" src="images/wp_page_builder1.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Add and modify Row Layout</h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder2.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder3.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon) to Edit the Row element ( in our example we use row with 3 columns filled with text block ) </p>
+    <p><img class="img-center" src="images/wp_page_builder4.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - To change the Row layout ( number of columns ) you need to click the second Icon from the left then select a layout or custom to make your own </p>
+    <p><img class="img-center" src="images/wp_page_builder5.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Edit Element</span></h5>
+    <p><strong>Pencil Icon</strong> - To Edit Row, Column or Module you need to click the Pencil icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder6.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Duplicate Element</span></h5>
+    <p><strong>Pages Icon</strong> - To Duplicate Row or Module you need to click the Pages icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder7.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Remove Element</span></h5>
+    <p><strong>Trash Box Icon</strong> - To Remove Row, Column or Module you need to click the Trash Box icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder8.jpg" alt="page builder"></p>
+
+    <h5><span class="step">About Row / Column / Custom heading / Text Block Design options</h5>
+    <p><strong>Design Options</strong> - When you edit row / column / custom heading / text block module, you can edit the design options.</p>
+    <p><img class="img-center" src="images/wp_page_builder9.jpg" alt="page builder"></p>
+    <p>Row / Custom Heading / Text Block element have a default Bottom Margin of 35 pixel, you may want to set it to 0 if you don't want to have bottom space.</p>
+    <p><img class="img-center" src="images/wp_page_builder10.jpg" alt="page builder"></p>
+    <p>It is Good to add bottom Padding to your Column, so they will looks good on mobile</p>
+    <p><img class="img-center" src="images/wp_page_builder11.jpg" alt="page builder"></p>
+    <p>Left and Right Margin should NEVER be modified, please left blank</p>
+    <p><img class="img-center" src="images/wp_page_builder12.jpg" alt="page builder"></p>
+  </div>
+</section>
+<section id="row-column">
+  <h5><span class="step">Configure row / column</span></h5>
+  <div class="content">
+    <p> Content management is a breeze with Fortuna and it requires absolutely no coding skills. Using a highly customized version of the Visual Composer plugin the theme offers a user friendly Drag'n'Drop interface for easy page creation and editing. Follow these simple steps to create a Page with Pixi: </p>
+    <p><strong>Step 1</strong> - Go to <b>Pages > Add new</b> in your Dashboard. Add a Title to your Page (top field).</p>
+    <p><strong>Step 2</strong> - Switch to <b>Backend Editor</b> if you are currently under Classic Mode (button below Title field).</p>
+    <p><strong>Step 3</strong> - Start adding page content by clicking on the Plus button or <b>Add Element</b>.</p>
+    <p><img src="images/wp_page_builder21.jpg" alt=""/></p>
+    <p><strong>Step 4</strong>The <b>Add Element</b> Popup appears, click on the first element in order to add a new <b>Row</b> to your page. A Row is a main building block of a page, you can split your Rows into Columns, place various elements into your rows, set Row Backgrounds, effects etc.</p>
+    <p><img src="images/wp_page_builder14.jpg" alt=""/></p>
+    <p><strong>Step 5</strong> - Once you have the new Row added to your page you can split that Row into Columns in order to organize elements nicely in it. Once you split your Row into column you can start adding different Page Elements into your columns. If you want to edit your Row/Column Settings click on the small Pen icon (top right corner of the Row/Column). You can also Duplicate your Row with the Icon (duplicate icon) next to it or Remove the Row/Column with the icon to the right (trash bin icon).</p>
+    <p><img src="images/wp_page_builder22.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="elements">
+  <h5><span class="step">Add / Edit Page Elements</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - Click on one of the Plus Icons within the column you want to add a new element to.</p>
+    <p><img src="images/wp_page_builder25.jpg" alt=""/></p>
+    <p><strong>Step 2</strong> - The Page Elements dialog will appear, click on the element you want to add to your Column/Row.</p>
+    <p><img src="images/wp_page_builder26.jpg" alt=""/></p>
+    <p><strong>Step 3</strong>- The Element Settings Dialog of the Element you are adding appears. Customize your element anyway you want, then click <b>Save</b>.</p>
+    <p><strong>Step 4</strong> - Your element is now in the Column you added it to. Once you hover your newly added element you will see a small popup that let's you manage it. You can do the following with your elements:</p>
+    <p><b>Move</b> - Drag your element via the Direction Icon to move it around within the Column,Row or Page.</p>
+    <p><b>Edit</b> - Click on the Pen Icon to edit your Element's properties.</p>
+    <p><b>Clone</b> - Click on the Copy Icon to duplicate your Element.</p>
+    <p><b>Delete</b> - Click on the Trash Bin Icon to remove your Element.</p>
+    <p><img src="images/wp_page_builder27.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="full-section">
+  <div class="content">
+    <h5><span class="step">Create Full width Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder13.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> -Click on the Edit This Row (pencil icon)</p>
+    <p><img class="img-center" src="images/wp_page_builder15.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - Change the Type setting to Full width content then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder16.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+
+<section id="row-separator">
+  <div class="content">
+    <h5><span class="step">Create Row Separator Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page, Click on the Edit This Row (pencil icon)</p>
+    <p><strong>Step 2</strong> - Select Custom options tap</p>
+    <p><strong>Step 3</strong> - Select row style of this row, position separator (top - bottom - top and bottom), color separator then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder_row.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - Select canvas style of this row then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder_canvas.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="background-section">
+  <div class="content">
+      <h5><span class="step">Set Color Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Click on Design Options , select Background color and content text color</p>
+      <p><img class="img-center" src="images/wp_page_builder17.png" alt="page builder"></p>
+
+	  <h5><span class="step">Set Fixed Background Section</span></h5>
+      <p><strong>Step 4</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Update or Publish your page and you should now have a section with background fixed</p>
+
+      <h5><span class="step">Parallax Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Add parallax type background for row (Note: If no image is specified, parallax will use background image from Design Options).</p>
+      <p><img class="img-center" src="images/wp_page_builder19.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with parallax background</p>
+
+      <h5><span class="step">Video Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - If checked, video will be used as row background.</p>
+      <p><img class="img-center" src="images/wp_page_builder20.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - You can edit the Design options ( remove margin and add padding "optional" ) and then Saves Changes and Update / Publish your page. You should now have a Full width Section with Video</p>
+    </div>
+  </section>
+
+  <section id="home-page">
+    <div class="document-content">
+      <h5><span class="step">Setting a static page as Home</span></h5>
+        <p>If you installed <strong>Pixi Demo Data,</strong> you don’t need to create a new Home Page,
+          you just need to choose from the list Home Pages that were automatically created from the demo content, following these steps:</p>
+          <ul>
+			  <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+			  <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+			  <li>Choose any homepage as you want... from the dropdown for Front page</li>
+			  <li>Click <strong>Save Changes</strong></li>
+          </ul>
+          <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+          <p><strong>Save all your changes!</strong></p>
+    </div>
+  </section>
+  
+  <section id="menu-setting">
+    <div class="document-content">
+         <h5><span class="step">Creating your menu</span></h5>
+         <p><strong>Step 1</strong> - Login to the WordPress Dasrdoard.</p>
+         <p><strong>Step 2</strong> - From the 'Appearance' menu on the left-hand side of the Dasrdoard, select the 'Menus' option to bring up the Menu Editor.</p>
+         <p><img class="img-center" src="images/wp_mega_menu1.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select Create a new menu at the top of the page.</p>
+         <p><strong>Step 4</strong> - Enter a name for your new menu in the Menu Name box.</p>
+         <p><strong>Step 5</strong> - Click the Create Menu button.</p>
+         <p>Your menu is now defined, and you can now add pages to it (steps below).</p>
+
+         <h5><span class="step">Adding pages to your menu</span></h5>
+         <p>The Screen Options allow you to choose which items you can use to add to a menu. Certain items, like Posts are hidden by default. The Screen Options are located in the top right corner of your WordPress Dasrdoard.</p>
+         <p><strong>Step 1</strong> - Locate the pane entitled Pages.
+         <p><strong>Step 2</strong> - Within this pane, select the View All link to bring up a list of all the currently published Pages on your site.
+         <p><img class="img-center" src="images/wp_mega_menu2.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select the Pages that you want to add by clicking the checkbox next to each Page's title.
+         <p><strong>Step 4</strong> - Click the Add to Menu button located at the bottom of this pane to add your selection(s) to the menu that you created in the previous step.</p>
+         <p><strong>Step 5</strong> - Click the Save Menu button once you've added all the menu items you want.</p>
+         <p>Your custom menu has now been saved.</p>
+
+         <h5><span class="step">Assigning a Menu to a Location</span></h5>
+         <p>Once you've created a menu and filled it with items, it's time to assign it to one of the theme pre-defined locations.</p>
+         <p><strong>Step 1</strong> - Go to Appearance > Menus and click Manage Locations.</p>
+         <p><strong>Step 2</strong> - Assign each Theme Location with a menu. You can assign menus to multiple Theme Locations.</p>
+         <p><strong>Step 3</strong> - Click the Save Changes button.</p>
+         <p><img class="img-center" src="images/wp_mega_menu3.jpg" alt="mega menu"></p>
+         <h5><span class="step">Mega Menu</span></h5>
+         <p>Pixi features Mega Menus. The mega menus are available only for top level navigations items only in "Main Menu" area.</p>
+         <p>Follow the steps below to create a mega menu:</p>
+         <p><strong>Step 1</strong> - Add a an item to the menu editor. This has to be a top level item!</p>
+         <p><strong>Step 2</strong> - Click on arrow icon in the top right-hand and exapnd.</p>
+         <p><strong>Step 3</strong> - Seclect the columns number you want to use (from 2 to 4) in Submenu Type.</p>
+         <p><img class="img-center" src="images/wp_mega_menu4.jpg" alt="mega menu"></p>
+         <p><strong>Step 4</strong> - Now, you need to add child menu items, which will represent columns in the mega menu.</p>
+         <p>First level of child items will represent Titles in each of 3 columns.</p>
+         <p>Add 3 sub child menu items, like on the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu5.jpg" alt="mega menu"></p>
+         <p><strong>Step 5</strong> - Now, add child items to each of those columns. This will represent your actual sub-menu pages. Take a look at the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu6.jpg" alt="mega menu"></p>
+         <p>The menu dropdown should now look something like this :</p>
+         <p><img class="img-center" src="images/wp_mega_menu7.jpg" alt="mega menu"></p>
+         <p><strong>Step 6</strong> - If you want to Remove the Titles (First Column, Second Column Third Column) Go back to the Mega menu setting and check Hide Mega Menu heading.</p>
+         <p><strong>Step 7</strong> - Enter class icon FontAwesome for icon input. Ex: fa fa-heart.</p>
+         <p><img class="img-center" src="images/wp_mega_menu8.jpg" alt="mega menu"></p>
+         <p><strong>Step 8</strong> - DropDown menu align with Dropdown Type select(Alignleft, Alignright, Aligncenter, Fullwith).</p>
+         <p><img class="img-center" src="images/wp_mega_menu9.jpg" alt="mega menu"></p>
+		 <p><strong>Step 9</strong> - Choose image for DropDown menu Background Image.</p>
+         <p><img class="img-center" src="images/wp_mega_menu10.jpg" alt="mega menu"></p>
+    </div>
+  </section>
+  
+  
+  <section id="one-page">
+    <div class="document-content">
+      <h5><span class="step">Building OnePage</span></h5>
+      <p>Home OnePage aims to focus the user's attention to the content that they want. When you choose an item on Main Menu of OnePage, it immediately navigates to the section that you've chosen</p>
+      <ul>
+        <li><b>OnePage</b> style was used for <a href="http://motivoweb.com/Pixi">Home Version 01</a> Demo</li>
+      </ul>
+      <p>If you want to build your Home OnePage please consult our guide below:</p>
+      <p><strong>Step 1</strong> - You just have to create a Menu with Links as items.</p>
+      <p><img src="images/wp-one-page1.jpg"></p>
+      <p><strong>Step 2</strong> - Go to your homepage, anywhere you want the menu item to navigate to section, please edit row by Visual Composer and type id on field: Row ID</p>
+      <p><img src="images/wp-one-page2.jpg"></p>
+    </div>
+  </section>
+
+<section id="sidebar-widget">
+  <div class="document-content">
+      <h5><span class="step">Sidebars and Widgets</span></h5>
+      <p>theme comes with Custom widget created specially for the theme.</p>
+      <p>To set the Widget go to Appearance > Widgets.</p>
+      <p><img src="images/wp-sidebar-widgets1.jpg"></p>
+      <p><img src="images/wp-sidebar-widgets2.jpg"></p>
+  </div>
+</section>
+
+<section id="building-homepage">
+<h5><span class="step">Building Hompage</span></h5>
+<div class="document-content">
+<p>Now you can start fiddling with <strong>Visual Composer</strong> to build your home page with any design that you like.</p>
+<p>In case you don't have time for experience with it, you can switch to <strong>Classic Mode</strong> and use one of the shortcode sets provided below to build your frontshop based on one of the pre-made home page we offer.</p>
+<p>To create a page similar to Homepage in our the demo, choose the <b>Classic Mode</b> and switch to the <b>Text</b> tab, then paste this code into the content of your page:</p>
+<ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home1">Classic Agence</a></li>
+  <li><a data-toggle="tab" href="#home2">Consulting, Business</a></li>
+  <li><a data-toggle="tab" href="#home3">Corporate Modern</a></li>
+  <li><a data-toggle="tab" href="#home4">Business Modern</a></li>
+  <li><a data-toggle="tab" href="#home5">App Presentation</a></li>
+  <li><a data-toggle="tab" href="#home6">Crypto Currency</a></li>
+  <li><a data-toggle="tab" href="#home7">Design Studio</a></li>
+  <li><a data-toggle="tab" href="#home8">Digital Agency</a></li>
+  <li><a data-toggle="tab" href="#home10">Freelancer</a></li>
+  <li><a data-toggle="tab" href="#home11">Personal Blog</a></li>
+  <li><a data-toggle="tab" href="#home12">Portfolio Creative</a></li>
+  <li><a data-toggle="tab" href="#home13">Portfolio Modern</a></li>
+  <li><a data-toggle="tab" href="#home14">Portfolio Simple</a></li>
+  <li><a data-toggle="tab" href="#home15">Product Landing</a></li>
+  <li><a data-toggle="tab" href="#home16">VCard & Personal</a></li>
+</ul>
+<div class="tab-content">
+
+<div id="home1" class="tab-pane fade in active">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/">Classic Agency</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+       [vc_row full_width="stretch_row_content" row_separator="waves" color_separator="svg_white"][vc_column][rev_slider_vc alias="classic-agency"][/vc_column][/vc_row][vc_row row_separator_color="grey" css=".vc_custom_1540548159158{padding-top: 70px !important;padding-bottom: 100px !important;}"][vc_column width="1/2" el_class="container-border" css=".vc_custom_1539425982447{padding-top: 250px !important;padding-right: 200px !important;padding-bottom: 250px !important;padding-left: 200px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/slider14.png?id=1342) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][/vc_column][vc_column width="1/2" css=".vc_custom_1540548217515{padding-top: 50px !important;padding-left: 50px !important;}"][vc_row_inner][vc_column_inner css=".vc_custom_1538858281303{padding-right: 20% !important;}"][title_box title="Why choose us?" subtitle="Build your website" position="text-left" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1540548036153{margin-bottom: 30px !important;}"]</p>
+		<p style="text-align: left;">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of it look like readable English.</p>
+		<p>[/vc_column_text][/vc_column_inner][/vc_row_inner][list list="%5B%7B%22list_item%22%3A%22Business%20%26%20Finance%20Consulting%22%7D%2C%7B%22list_item%22%3A%22Global%20Marketing%20Agency%22%7D%2C%7B%22list_item%22%3A%22Product%20Consumption%20Analyses%22%7D%5D"][vc_empty_space height="30px"][button text="More About Us" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_shine" position="text-left"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="2051" content_bg_color="bg-gradient" content_color="white_txt" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1539426061832{padding-top: 130px !important;padding-bottom: 130px !important;}"][vc_column css_animation="none"][title_box title="Creative &amp; perfect agency to help you to grow up your business." subtitle="WHAT WE DO FOR YOU" pixi_template="pixi_heading-style1.jpg"][vc_row_inner css=".vc_custom_1540560522303{padding-top: 30px !important;padding-bottom: 15px !important;}"][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-strategy" title="Advice and guides" pixi_template="pixi_icon_box-style3.jpg"]We will go ahead that extra mile to ensure our clients welfare, our working hours convenient to our Client’s needs from our first contact.</p>
+		<p>[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-telescope" title="Creative Solutions" pixi_template="pixi_icon_box-style3.jpg"]We will go ahead that extra mile to ensure our clients welfare, our working hours convenient to our Client’s needs from our first contact.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-search" title="Detailed Reports" pixi_template="pixi_icon_box-style3.jpg"]We will go ahead that extra mile to ensure our clients welfare, our working hours convenient to our Client’s needs from our first contact.[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1540560302951{padding-top: 30px !important;}"][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-trophy" title="Strategy &amp; Planning" pixi_template="pixi_icon_box-style3.jpg"]We will go ahead that extra mile to ensure our clients welfare, our working hours convenient to our Client’s needs from our first contact.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-bargraph" title="Finance &amp; Restructuring" pixi_template="pixi_icon_box-style3.jpg"]We will go ahead that extra mile to ensure our clients welfare, our working hours convenient to our Client’s needs from our first contact.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-wallet" title="Innovative Solutions" pixi_template="pixi_icon_box-style3.jpg"]We will go ahead that extra mile to ensure our clients welfare, our working hours convenient to our Client’s needs from our first contact.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1540564359335{padding-top: 130px !important;padding-bottom: 130px !important;}"][vc_column el_class="container-border"][vc_row_inner css=".vc_custom_1538862189221{padding-top: 30px !important;}"][vc_column_inner width="1/3" css=".vc_custom_1540564113700{padding-top: 15px !important;}"][title_box title="Case Studies, Useful Process &amp; News" subtitle="our awesome works" position="text-left" pixi_template="pixi_heading-style1.jpg"][vc_column_text]Solving social problems requires leaders from foundations, businesses, nonprofits, and governments to reimagine the systems.[/vc_column_text][button text="Explore More" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_shine" position="text-left"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="1744" title_box="Branding And Design" content_box="We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us." pixi_template="pixi_image_box-style3.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="1742" title_box="Creative Production" content_box="We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us." pixi_template="pixi_image_box-style3.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-gradient" content_color="white_txt" css=".vc_custom_1540564772292{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="2/3"][vc_column_text css=".vc_custom_1540565474706{margin-bottom: 0px !important;}"]</p>
+		<h4>We provide solutions to grow business</h4>
+		<p>Globally known for our ability to handle every last detail of our customers’ particular logistics and forwarding needs, Transportation Special Services team takes care of all your business.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1540565269653{padding-top: 40px !important;}"][button text="Get in touch" hr_color="hr_primary" bg_color="outline_light" hr_bg_color="bg_hr_light" hr_style="hover_shine"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1740" content_bg_color="bg-dark" content_color="white_txt" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1537740676414{padding-top: 200px !important;padding-bottom: 200px !important;}"][vc_column css_animation="none"][vc_column_text css=".vc_custom_1538586759887{padding-right: 15% !important;padding-left: 15% !important;}"]</p>
+		<h3 class="lrg center">We deliver 100% and provide instant response.</h3>
+		<p>[/vc_column_text][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient"][/vc_column][/vc_row][vc_row css=".vc_custom_1537739835063{padding-top: 130px !important;}"][vc_column][title_box title="Build your site in minutes" subtitle="See Our Awesome Works" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1538954487505{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+		<p style="text-align: center;">We do live art, illustration, web design, App design and everything more than that we offer integral communication services &amp; we’re responsible for our process and results.</p>
+		<p>[/vc_column_text][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces"][vc_column][vc_row_inner][vc_column_inner][portfolio_carousel tpl="tpl4" image_size="pixi-lg-height" col_lg="5" item_space="0" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="2051" content_bg_color="bg-gradient" content_color="white_txt" mo_color_separator="#81d742" separator_color="primary" row_separator_color="secondary" css=".vc_custom_1539426201680{margin-top: -25px !important;padding-top: 130px !important;padding-bottom: 130px !important;}"][vc_column css_animation="none"][vc_row_inner][vc_column_inner][title_box title="We’re Your Team" subtitle="Who we are working" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1538954496109{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+		<p style="text-align: center;">After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience.</p>
+		<p>[/vc_column_text][/vc_column_inner][/vc_row_inner][team_carousel tpl="tpl3" col_lg="4" item_space="40" loop="true" autoplay="true" orderby="title"][/vc_column][/vc_row][vc_row css=".vc_custom_1539427203673{padding-top: 130px !important;padding-bottom: 90px !important;}"][vc_column width="1/2"][title_box title="We Make It Simple To Share Your Ideas With us." subtitle="GET STARTED WITHIN MINUTES" position="text-left" pixi_template="pixi_heading-style1.jpg"][vc_column_text]</p>
+		<p style="text-align: left;">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of it look like readable English.</p>
+		<p>[/vc_column_text][vc_row_inner][vc_column_inner width="1/2"][icon_box icon="etline" icon_etline="icon-tools" title="web design tasks" sup_title_box="Great Experience" pixi_template="pixi_icon_box-style1.jpg"]We are a branding, design &amp; digital creative agency. We bring new brands to life &amp; breathe new life into existing.</p>
+		<p>[/icon_box][/vc_column_inner][vc_column_inner width="1/2"][icon_box icon="etline" icon_etline="icon-tools-2" title="technical support" sup_title_box="Qualified Specialists" pixi_template="pixi_icon_box-style1.jpg"]We are a branding, design &amp; digital creative agency. We bring new brands to life &amp; breathe new life into existing.</p>
+		<p>[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" css=".vc_custom_1539426104410{padding-top: 250px !important;padding-right: 200px !important;padding-bottom: 250px !important;padding-left: 200px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/slider15.png?id=1343) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][/vc_column][/vc_row][vc_row content_bg_color="bg-grey" css=".vc_custom_1538956668886{padding-top: 130px !important;padding-bottom: 30px !important;}"][vc_column][title_box title="Testimonials" subtitle="What they're saying" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1538954512166{padding-right: 25% !important;padding-left: 25% !important;}"]</p>
+		<p style="text-align: center;">Our goal is simple, to make things that people care about. We were founded on this principle and we will always be committed to it.</p>
+		<p>[/vc_column_text][testimonial_carousel tpl="tpl3" col_lg="3" col_md="1" col_sm="1" col_xs="1" item_space="0" loop="true" autoplay="true" dots_nav_color="dark" dots_position="dots-bottom"][vc_empty_space height="30px"][image_carousel images="217,216,218,213,214,215"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1745" row_separator="waves" position_separator="svg_top" color_separator="svg_grey" content_bg_color="bg-gradient" content_color="white_txt" css=".vc_custom_1538957729125{padding-top: 260px !important;padding-bottom: 160px !important;}"][vc_column][vc_empty_space height="30px"][vc_column_text css=".vc_custom_1538587024200{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+		<h3 class="lrg center">We Focus On Brands, Products &amp; Campaigns</h3>
+		<p>[/vc_column_text][button text="Get in touch" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_shine"][/vc_column][/vc_row]
+	</textarea>
+  </p>
+</div>
+
+<div id="home2" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/254-2/">Consulting, Business</a></strong></h7>
+  <p>
+    <textarea data-lang="html">	[vc_row full_width="stretch_row_content"][vc_column][vc_row_inner][vc_column_inner][rev_slider alias="consulting-business"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1540151177051{padding-top: 100px !important;}"][vc_column][vc_row_inner][vc_column_inner][title_box title="Planning &amp; Consulting" subtitle="Build Your Website" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1524439546340{padding-right: 15% !important;padding-left: 15% !important;}"]</p>
+<p style="text-align: center;">We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed! We cover all print and digital needs a business.</p>
+<p>[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-cash" title="Company Accounting" pixi_template="pixi_icon_box-style3.jpg"]We’re full service which means we’ve got you covered on design and content right through to opportunities digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-graph1" title="Corporate Finance" pixi_template="pixi_icon_box-style3.jpg"]We’re full service which means we’ve got you covered on design and content right through to opportunities digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-helm" title="Institutions &amp; Consultants" pixi_template="pixi_icon_box-style3.jpg"]We’re full service which means we’ve got you covered on design and content right through to opportunities digital.[/icon_box][/vc_column_inner][/vc_row_inner][vc_single_image image="1976" img_size="large" alignment="center" css=".vc_custom_1538601466602{margin-bottom: 0px !important;}"][/vc_column][/vc_row][vc_row content_bg_color="bg-grey" css=".vc_custom_1540151185595{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column width="1/2"][vc_row_inner][vc_column_inner css=".vc_custom_1534534112596{padding-right: 90px !important;}"][title_box title="Innovative solutions to creative projects" position="text-left" pixi_template="pixi_heading-style1.jpg"][vc_column_text]I am text block. Click edit button to change this text. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/2"][vc_single_image image="1357" img_size="large" css=".vc_custom_1534723214634{margin-bottom: 0px !important;padding-right: 40% !important;}"][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2"][vc_progress_bar values="%5B%7B%22label%22%3A%22Mortgage%20Advisor%22%2C%22value%22%3A%2270%22%7D%2C%7B%22label%22%3A%22Debt%20%26%20borrowing%22%2C%22value%22%3A%2285%22%7D%2C%7B%22label%22%3A%22Institutions%20%26%20Consultants%22%2C%22value%22%3A%2280%22%7D%5D" el_class="bt-progress-style2"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="190" css=".vc_custom_1540151190550{padding-top: 200px !important;padding-bottom: 200px !important;}" el_class="bg-dark"][vc_column][vc_row_inner css=".vc_custom_1538601037682{padding-right: 15% !important;padding-left: 15% !important;}"][vc_column_inner][vc_column_text]</p>
+<h3 class="lrg center">Financial planning and investing with Pixi specialist Agency</h3>
+<p>[/vc_column_text][/vc_column_inner][/vc_row_inner][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient"][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1540156691413{padding-top: 100px !important;padding-bottom: 80px !important;}"][vc_column][title_box title="Our Thoughts !" subtitle="News, Tips &amp; More" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1539448981277{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+<p style="text-align: center;">We provide high quality and cost effective offshore web and software development services. Look at our projects. We presented just a part of works.</p>
+<p>[/vc_column_text][blog columns="3" animation_css="wow fadeInUp" posts_per_page="3" animation_delay="0.2s"][/vc_column][/vc_row][vc_row content_bg_color="bg-grey" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1540151210233{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box title="Investment Services" subtitle="We Provide Financial Help!" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1539449029700{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+<p style="text-align: center;">We craft beautiful and unique digital experiences. With more than 8 years of knowledge and expertise we design and code clean websites and app!</p>
+<p>[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][image_box image="175" title_box="Unlimited power possibilities" content_box="Lorem lean startup ipsum product market fit customer development acquihire technical .Lorem lean startup ipsum product market fit customer." link_box="#" pixi_template="pixi_image_box-style5.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="176" title_box="Easy way to build creative websites" content_box="Lorem lean startup ipsum product market fit customer development acquihire technical .Lorem lean startup ipsum product market fit customer." link_box="#" pixi_template="pixi_image_box-style5.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="174" title_box="Pixel perfect design and clear code delivered" content_box="Lorem lean startup ipsum product market fit customer development acquihire technical .Lorem lean startup ipsum product." link_box="#" pixi_template="pixi_image_box-style5.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1540151221017{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box title="Team of Professionals" subtitle="Our Experts" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1539449024228{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+<p>[/vc_column_text][team_carousel col_lg="3" loop="true" autoplay="true"][vc_empty_space height="30px"][button text="More Information" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_shine"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="28" content_bg_color="bg-dark" css=".vc_custom_1540156746727{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][vc_row_inner][vc_column_inner][testimonial_carousel loop="true" autoplay="true" dots_nav_color="light"][/vc_column_inner][/vc_row_inner][vc_empty_space height="30px"][vc_row_inner css=".vc_custom_1538600849602{padding-right: 10% !important;padding-left: 10% !important;}"][vc_column_inner][image_carousel images="223,224,222,221,220,219" col_md="2" col_sm="2" col_xs="1" item_space="0" loop="true" autoplay="true" smartspeed="700"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1540151242461{padding-top: 100px !important;padding-bottom: 90px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background18.png?id=1358) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box title="Let's get in touch" subtitle="Make Appointment" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1531836239638{padding-right: 15% !important;padding-left: 15% !important;}"]</p>
+<p style="text-align: center;">Give us a call or drop by anytime, we endeavour to answer all enquiries<br />
+within 24 hours on business days.</p>
+<p>[/vc_column_text][vc_row_inner css=".vc_custom_1534613191222{padding-right: 10% !important;padding-left: 10% !important;}"][vc_column_inner width="2/3"][contact-form-7 id="87"][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-map" title="Postal Address" pixi_template="pixi_icon_box-style2.jpg"]456 King Street, Bew Dameitta 4000 Egypt[/icon_box][icon_box icon="etline" icon_etline="icon-phone" title="Business Phone" pixi_template="pixi_icon_box-style2.jpg"]+20 (0) 123 456 768<br />
++20 (0) 123 456 769[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row] </textarea>
+  </p>
+</div>
+
+<div id="home3" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/agency-home-2/">Corporate Modern</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+    	[vc_row full_width="stretch_row_content_no_spaces" row_separator="wave" color_separator="svg_dark" css=".vc_custom_1538052307583{margin-bottom: 0px !important;}"][vc_column css=".vc_custom_1522240283067{margin-bottom: 0px !important;}"][rev_slider_vc alias="corporate-modern"][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_secondary" content_bg_color="bg-dark" content_color="white_txt" css=".vc_custom_1538064614908{padding-top: 50px !important;padding-bottom: 180px !important;}"][vc_column css_animation="none" css=".vc_custom_1522240312970{margin-top: 0px !important;}"][vc_row_inner][vc_column_inner width="2/4"][vc_empty_space height="90px" el_class="hide_mobile"][title_box title="A single place to share, curate and discover visual content that tells a story." position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text]If you need to redesign your new project, new visual strategy, ux structure or you do have some cool ideas for collaboration.We always stay with our clients and respect their business. We deliver 100% and provide instant response to help them succeed in constantly changing.[/vc_column_text][button text="Company History" link="url:%23|||" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_gradient" position="text-left"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1526768716255{padding-top: 60px !important;}"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-light" title="Smart and Powerful" pixi_template="pixi_icon_box-style5.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking.[/icon_box][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="Creative Solutions" pixi_template="pixi_icon_box-style5.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking.[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-wallet" title="Easy to Customize" pixi_template="pixi_icon_box-style5.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking.[/icon_box][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-call" title="Mobile Ready" pixi_template="pixi_icon_box-style5.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-color-secondary" content_color="white_txt" css=".vc_custom_1539438901636{padding-top: 100px !important;padding-bottom: 200px !important;}"][vc_column css_animation="none" css=".vc_custom_1522240312970{margin-top: 0px !important;}"][title_box title="Create beautiful photo stories and much more. It’s easy!" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1538058267611{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">We always stay with our clients and respect their business. We deliver 100% and provide instant response to help them succeed in constantly changing and challenging business world.</p>
+[/vc_column_text][vc_row_inner css=".vc_custom_1540841173695{padding-top: 15px !important;padding-right: 8% !important;padding-left: 8% !important;}"][vc_column_inner width="1/3"][icon_box number_step="01" title="Easy way to build websites" animation_css="wow fadeInUp" animation_delay="0.2s" pixi_template="pixi_icon_box-style9.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking ecosystem based business.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box number_step="02" title="Beautifully website" animation_css="wow fadeInUp" animation_delay="0.4s" pixi_template="pixi_icon_box-style9.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking ecosystem based business.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box number_step="03" title="Unique responsive websites" animation_css="wow fadeInUp" animation_delay="0.6s" pixi_template="pixi_icon_box-style9.jpg"]We created a visual storytelling experience to spotlight Harmless Harvest’s ground-breaking ecosystem based business.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_secondary" css=".vc_custom_1538064685808{padding-top: 80px !important;padding-bottom: 180px !important;}"][vc_column css=".vc_custom_1506547009216{margin-bottom: 0px !important;padding-bottom: 0px !important;}"][vc_row_inner][vc_column_inner width="2/4"][vc_empty_space height="90px" el_class="hide_mobile"][title_box title="I provide solutions to make your creative projects prosper" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1538600173340{margin-bottom: 15px !important;}"]Today, we conceive, design, develop and maintain applications for web, mobile and beyond. By leveraging technology to expand.Today, we conceive, design, develop and maintain applications for web, mobile and beyond. By leveraging technology to expand.
+
+[/vc_column_text][vc_empty_space height="10px"][list list="%5B%7B%22list_item%22%3A%22Senectus%20et%20netus%20et%20malesuada.%22%7D%2C%7B%22list_item%22%3A%22Fames%20ac%20turpis%20egestas.%22%7D%2C%7B%22list_item%22%3A%22Duis%20ligula%20odio%2C%20tristique%20eget.%22%7D%2C%7B%22list_item%22%3A%22Convallis%20a%2C%20blandit%20sollicitudin.%22%7D%2C%7B%22list_item%22%3A%22Fames%20ac%20turpis%20egestas.%22%7D%5D" list_fontsize="15" list_lineheight="27"][vc_empty_space height="30px"][button text="Company History" link="url:%23|||" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_gradient" position="text-left"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1527030044752{padding-top: 60px !important;}"][image_box image="211" title_box="Beautifully theme for website" link_box="#" el_class="no_overlay" pixi_template="pixi_image_box-style1.jpg"][vc_empty_space height="5px"][image_box image="210" title_box="Highly Customizable WordPress Theme" link_box="#" el_class="no_overlay" pixi_template="pixi_image_box-style1.jpg"][/vc_column_inner][vc_column_inner width="1/4"][image_box image="209" title_box="Truly responsive and functional websites" link_box="#" el_class="no_overlay" pixi_template="pixi_image_box-style1.jpg"][vc_empty_space height="5px"][image_box image="212" title_box="We build brands and help them succeed" link_box="#" el_class="no_overlay" pixi_template="pixi_image_box-style1.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-color-secondary" content_color="white_txt" row_separator_color="secondary" css=".vc_custom_1538064666674{padding-top: 80px !important;padding-bottom: 140px !important;}"][vc_column][vc_row_inner][vc_column_inner width="2/3" css=".vc_custom_1524838393238{padding-right: 60px !important;}"][title_box title="We dreaming of the future. Create your story with the Pixi" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text]Add your creation to relevant collections curated by people like you and get your work instantly noticed. Or start a collection of your own and use it however you like.[/vc_column_text][image_carousel images="224,223,222,219,220,221" col_lg="4" item_space="30" loop="true" autoplay="true"][/vc_column_inner][vc_column_inner width="1/3"][vc_empty_space height="110px"][video_button video_link="https://youtu.be/0O2aH4XLbto"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_dark" css=".vc_custom_1538056122463{padding-top: 100px !important;padding-bottom: 180px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background16.png?id=1184) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box title="Latest News" style_title="title-section_sec" style_separator="separator_third" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1506464494925{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center; padding: 0 20%;">We allow you to start without having to worry about making a mistake, as we use our outstanding experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner][blog columns="3" animation_css="wow fadeInUp" posts_per_page="3" animation_delay="0.3s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-dark" content_color="white_txt" row_separator_color="secondary" css=".vc_custom_1538056141127{padding-top: 100px !important;padding-bottom: 180px !important;}"][vc_column css=".vc_custom_1522240307311{margin-top: 0px !important;}"][title_box title="We are delivering digital products for you" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1534277318047{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Basic" sup_title="Ideal for freelancers" price="$49" content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="wow flipInY"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Premium" sup_title="Our best choice" price="$69" content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="pricing-best depth wow flipInY"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Business" sup_title="Ideal for freelancers" price="$89" content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="wow flipInY"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-xs-12"][Package_box style="style2" title="Ultimate" sup_title="For huge teams" price="$99" content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="wow flipInY"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_secondary" css=".vc_custom_1538064724277{padding-top: 100px !important;padding-bottom: 200px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background16.png?id=1184) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-size"][vc_column][title_box title="Our Teamwork" style_title="title-section_sec" style_separator="separator_third" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1527081565596{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">We craft unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+[/vc_column_text][team columns="3" posts_per_page="3" animation_delay="0.3s"][vc_row_inner css=".vc_custom_1538053243933{padding-top: 60px !important;}"][vc_column_inner width="1/4"][counter_up style="style3" title="Powerful options" number="789"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Satisfied clients" number="640"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Created pages" number="345"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Team members" number="125"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-color-secondary" content_color="white_txt" css=".vc_custom_1538064710523{padding-top: 80px !important;padding-bottom: 140px !important;}"][vc_column css_animation="none"][testimonial_carousel loop="true" autoplay="true" nav="true" dots_nav_color="light"][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_dark" css=".vc_custom_1538057612113{padding-top: 80px !important;padding-bottom: 180px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background16.png?id=1184) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/6"][/vc_column_inner][vc_column_inner width="4/6"][title_box title="Feel free to get in touch with us any convenient way" pixi_template="pixi_heading-style2.jpg"][vc_column_text]
+<p style="text-align: center;">We can answer all your questions 202-657-0355 or 202-657-80356
+453 King St, Elgalaa VIC 5600, Egypt</p>
+[/vc_column_text][contact-form-7 id="88"][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+    </textarea>
+  </p>
+</div>
+
+<div id="home4" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/business-home-1/">Business Modern</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+    	[vc_row parallax="content-moving" parallax_image="872" row_separator="curve" color_separator="svg_white" canvas="particles1" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1539475297218{padding-top: 18% !important;padding-bottom: 20% !important;}"][vc_column][vc_row_inner][vc_column_inner width="2/3"][vc_column_text]
+<h2 class="lrg txt-boxed" style="line-height: 1.4;">Create and implement results strategy.</h2>
+We design &amp; build brands &amp; digital projects[/vc_column_text][button text="More about us" color="primary" bg_color="bg_light" hr_bg_color="hr_outline_light" position="text-left"][/vc_column_inner][vc_column_inner width="1/3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="curve" color_separator="svg_grey" css=".vc_custom_1538655373449{padding-top: 80px !important;padding-bottom: 230px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="linecons" icon_linecons="vc_li vc_li-pen" title="Carefully crafted Design" pixi_template="pixi_icon_box-style2.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital.[/icon_box][icon_box icon="linecons" icon_linecons="vc_li vc_li-megaphone" title="Online Marketing" pixi_template="pixi_icon_box-style2.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="linecons" icon_linecons="vc_li vc_li-settings" title="Powerful Theme Options" pixi_template="pixi_icon_box-style2.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital.[/icon_box][icon_box icon="linecons" icon_linecons="vc_li vc_li-world" title="Social Analytics" pixi_template="pixi_icon_box-style2.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="linecons" icon_linecons="vc_li vc_li-display" title="Fully Responsive Layout" pixi_template="pixi_icon_box-style2.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital.[/icon_box][icon_box icon="linecons" icon_linecons="vc_li vc_li-params" title="Visual Page Builder" pixi_template="pixi_icon_box-style2.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="waves_animate" color_separator="svg_primary" bt_bg_fixed="true" css=".vc_custom_1539473986004{padding-top: 80px !important;padding-bottom: 200px !important;}" el_class="bg-grey"][vc_column width="2/6"][vc_empty_space height="70px"][title_box title="Creative design" subtitle="we love what we do" position="text-left" pixi_template="pixi_heading-style4.jpg"][vc_column_text]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship.[/vc_column_text][list list="%5B%7B%22list_item%22%3A%22Digital%20marketing%20%22%7D%2C%7B%22list_item%22%3A%22Creative%20agency%22%7D%2C%7B%22list_item%22%3A%22%20Legal%20consultancy%22%7D%2C%7B%22list_item%22%3A%22%20Interior%20architecture%20%22%7D%2C%7B%22list_item%22%3A%22Landscape%20designing%22%7D%2C%7B%22list_item%22%3A%22Creative%20Team%22%7D%5D" list_fontsize="16"][/vc_column][vc_column width="4/6"][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1539469639437{padding-top: 50px !important;}"][image_box image="1742" title_box="Our Mission" content_box="Our purpose is to build solutions that remove the barriers preventing people from doing their best work." link_box="#" pixi_template="pixi_image_box-style4.jpg"][vc_empty_space height="5px"][image_box image="171" title_box="Our Mission" content_box="Our purpose is to build solutions that remove the barriers preventing people from doing their best work." link_box="#" pixi_template="pixi_image_box-style4.jpg"][/vc_column_inner][vc_column_inner width="1/2"][image_box image="1744" title_box="Our Philosophy" content_box="Our purpose is to build solutions that remove the barriers preventing people from doing their best work." link_box="#" pixi_template="pixi_image_box-style4.jpg"][vc_empty_space height="5px"][image_box image="183" title_box="Our Vision" content_box="Our purpose is to build solutions that remove the barriers preventing people from doing their best work." link_box="#" pixi_template="pixi_image_box-style4.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1346" content_bg_color="bg-color-main" content_color="white_txt" mo_bg_overlay="rgba(66,8,188,0.73)" mo_bg_second_overlay="rgba(66,8,188,0.71)" bt_bg_fixed="true" css=".vc_custom_1539473673495{padding-top: 160px !important;padding-bottom: 160px !important;}"][vc_column][title_box title="Brand digital strategy" subtitle="Professional design" pixi_template="pixi_heading-style4.jpg"][vc_column_text css=".vc_custom_1539471238582{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">Finding design inspiration for your next landing page can be tough. We've selected the best pages and offered a wide range of predefined elements.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][counter_up style="style2" title="SATISFIED CUSTOMERS" number="7814"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style3" title="PROJECTS FINISHED" number="2763"][/vc_column_inner][vc_column_inner width="1/3"][counter_up title="COUPS OF COFFEE" number="5717"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1538655397648{padding-top: 130px !important;padding-bottom: 130px !important;}" el_class="bg-light-grey"][vc_column][title_box title="Featured Projects" subtitle="our works" style_title="title-section_fourth" pixi_template="pixi_heading-style4.jpg"][vc_column_text css=".vc_custom_1536856421833{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][portfolio_grid tpl="grid2" image_size="pixi-lg-height" posts_per_page="6" animation_css="wow fadeInUp" order="ASC" animation_delay="0.3s"][vc_empty_space height="50px"][button text="View More" hr_color="hr_primary" hr_bg_color="hr_outline_primary"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1521" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1540149950168{padding-top: 160px !important;padding-bottom: 160px !important;}"][vc_column][vc_column_text]PIXI MEANS EXPERIENCE
+<h3 class="lrg">We provide the solutions to
+grow your business</h3>
+[/vc_column_text][video_button video_link="https://youtu.be/0O2aH4XLbto" position="dir_left"][/vc_column][/vc_row][vc_row css=".vc_custom_1538655416599{padding-top: 130px !important;padding-bottom: 130px !important;}"][vc_column width="2/6" css=".vc_custom_1539474566753{padding-top: 10px !important;}"][title_box title="Creative Team" subtitle="qualified specialists" position="text-left" style_title="title-section_fourth" pixi_template="pixi_heading-style4.jpg"][vc_column_text css=".vc_custom_1539475703618{margin-bottom: 15px !important;}"]We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.[/vc_column_text][vc_row_inner css=".vc_custom_1539475710414{padding-right: 30px !important;}"][vc_column_inner][vc_progress_bar el_class="bt-progress-style1"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="4/6"][team tpl="tpl2" columns="3" posts_per_page="6"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="2051" content_bg_color="bg-color-main" content_color="white_txt" bt_bg_fixed="true" css=".vc_custom_1539476297899{padding-top: 130px !important;padding-bottom: 130px !important;}"][vc_column][title_box title="Our Thoughts !" subtitle="NEWS, TIPS &amp; MORE" pixi_template="pixi_heading-style4.jpg"][vc_column_text css=".vc_custom_1539475441954{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][blog_carousel tpl="tpl3"][/vc_column][/vc_row][vc_row row_separator="waves_animate" color_separator="svg_white" css=".vc_custom_1539475776472{padding-top: 130px !important;padding-bottom: 200px !important;}" el_class="bg-grey"][vc_column][title_box title="Client’s feedback" subtitle="Testimonials" pixi_template="pixi_heading-style4.jpg"][vc_column_text css=".vc_custom_1536856421833{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner][testimonial_carousel tpl="tpl3" col_lg="3" item_space="5" nav="true"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1539474701879{padding-top: 15px !important;}"][vc_column_inner][image_carousel images="216,218,217,215,214,213" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="curve" color_separator="svg_grey" bt_bg_fixed="true" css=".vc_custom_1538655505359{padding-top: 80px !important;padding-bottom: 130px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background6.png?id=1517) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column width="2/3"][title_box title="Drop Us a Message" subtitle="have a question?!!" position="text-left" style_title="title-section_fourth" pixi_template="pixi_heading-style4.jpg"][vc_column_text css=".vc_custom_1513946616935{margin-bottom: 25px !important;}"]We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.[/vc_column_text][contact-form-7 id="88"][/vc_column][vc_column width="1/3"][/vc_column][/vc_row]
+    </textarea>
+  </p>
+</div>
+
+<div id="home5" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/mobile-app/">App Presentation</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+    	<p>[vc_row row_separator="waves" el_class="revslider_row"][vc_column][rev_slider_vc alias="app-presentation"][/vc_column][/vc_row][vc_row css=".vc_custom_1538643793996{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column width="2/4"][vc_empty_space height="90px"][title_box title="Explore pixi is a free app get it any time" position="text-left" style_title="title-section_fourth" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1535037902031{margin-bottom: 0px !important;padding-top: 15px !important;padding-right: 30px !important;}"]Lorem Ipsum is simply dummy text of the printing and type setting industry. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. Lorem Ipsum is simply dummy of the printing and typesetting industry. Lorem Ipsum is simply text of the printing.[/vc_column_text][image_carousel images="218,217,215,216,214,213" image_size="full" col_lg="4" loop="true" autoplay="true"][/vc_column][vc_column width="1/4"][icon_box icon="etline" icon_etline="icon-flag" title="Welcome to Pixi" pixi_template="pixi_icon_box-style5.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][icon_box icon="etline" icon_etline="icon-wallet" title="Stunning Layouts" pixi_template="pixi_icon_box-style5.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][/vc_column][vc_column width="1/4" css=".vc_custom_1528406884306{margin-top: -60px !important;}"][icon_box icon="etline" icon_etline="icon-clock" title="Apps and Notifications" pixi_template="pixi_icon_box-style5.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][icon_box icon="etline" icon_etline="icon-piechart" title="High Resolutions" pixi_template="pixi_icon_box-style5.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1939" row_separator="waves" position_separator="svg_top_bottom" color_separator="svg_white" content_bg_color="bg-grey" css=".vc_custom_1538156960760{padding-top: 320px !important;padding-bottom: 150px !important;}"][vc_column][vc_row_inner css=".vc_custom_1528407796416{padding-bottom: 30px !important;}"][vc_column_inner width="1/2"][title_box title="How it works" position="text-left" style_title="title-section_fourth" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1538643906625{margin-bottom: 15px !important;}"]This app does everything you could possibly want it to do and not only that, it is beautifully and designed and extremely intuitive to use. This app does everything you could possibly.[/vc_column_text][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient" position="dir_left"][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1538643937321{padding-top: 90px !important;}"][vc_column width="1/2"][vc_single_image image="1941" img_size="large" css_animation="fadeInLeft"][/vc_column][vc_column width="1/2"][vc_empty_space height="60px"][title_box title="Statistical Indicator" position="text-left" style_title="title-section_fourth" pixi_template="pixi_heading-style1.jpg"][vc_column_text]</p>
+<p style="text-align: left;">The web design industry has been undergoing tremendous changes to meet the demand of users all over to have more access to content. Between phones, tablets, and desktops, accessibility on the web is so easy that website owners need.</p>
+<p>[/vc_column_text][vc_progress_bar values="%5B%7B%22label%22%3A%22STRATEGY%20%22%2C%22value%22%3A%2290%22%7D%2C%7B%22label%22%3A%22MARKETING%22%2C%22value%22%3A%2270%22%7D%5D" units="%" el_class="bt-progress-style2" css=".vc_custom_1535039828066{padding-right: 20% !important;}"][/vc_column][/vc_row][vc_row css=".vc_custom_1538643945058{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-clock" title="Smart Notifications" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-edit" title="Activity Rings" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-cloud-upload" title="Cloud Storage" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple.[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-copy-file" title="Clean Code" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-paint-bucket" title="Unique Design" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-like2" title="Finger Print Support" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="waves" position_separator="svg_top_bottom" color_separator="svg_white" bottom_color_separator="svg_bottom_grey" content_bg_color="bg-color-secondary" content_color="white_txt" css=".vc_custom_1535040985387{padding-top: 300px !important;padding-bottom: 300px !important;}"][vc_column][title_box title="We Craft Beautiful Websites Not Yet Sure! Let Us Provide Help" style_title="title-section_fourth" pixi_template="pixi_heading-style1.jpg"][blog_carousel tpl="tpl3" loop="true" autoplay="true" dots="true" dots_nav_color="light" excerpt_lenght="18"][/vc_column][/vc_row][vc_row css=".vc_custom_1538647303854{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column width="1/2"][vc_row_inner][vc_column_inner][vc_empty_space height="90px"][testimonial_carousel tpl="tpl2" col_lg="1" item_space="30" loop="true" autoplay="true" dots_nav_color="light"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2"][vc_row_inner el_class="no-padding-row"][vc_column_inner width="1/2"][Package_box title="Full Access" sup_title="Most Popular" price="$59" content_package="</p>
+<ul>
+<li>Unlimited users</li>
+<li>1 GB Bandwidth</li>
+<li>256 MB Memory</li>
+<li>Free Domain Name</li>
+<li>24x7 Support</li>
+</ul>
+<p>" animation_css="wow flipInY" animation_delay="0.3s" el_class="pricing-best depth"][/vc_column_inner][vc_column_inner width="1/2"][Package_box title="One Day" price="$19" content_package="</p>
+<ul>
+<li>Unlimited users</li>
+<li>1 GB Bandwidth</li>
+<li>256 MB Memory</li>
+<li>Free Domain Name</li>
+<li>24x7 Support</li>
+</ul>
+<p>" animation_css="wow flipInY" animation_delay="0.5s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="waves" position_separator="svg_top_bottom" color_separator="svg_grey" bottom_color_separator="svg_bottom_secondary" css=".vc_custom_1538647484893{padding-top: 250px !important;padding-bottom: 230px !important;}"][vc_column][vc_row_inner][vc_column_inner][title_box title="Try our new application trial today and get 14 days for free!" style_title="title-section_fourth" pixi_template="pixi_heading-style1.jpg"][vc_empty_space height="30px"][contact-form-7 id="88"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</p>
+
+    </textarea>
+  </p>
+</div>
+
+<div id="home6" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/crypto-currency/">Crypto Currency</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	<p>[vc_row parallax="content-moving" parallax_image="1679" row_separator="lg_triangle" color_separator="svg_white" canvas="particles1" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1535826179765{padding-top: 80px !important;padding-bottom: 180px !important;}"][vc_column][vc_row_inner css=".vc_custom_1537101970920{margin-bottom: 0px !important;padding-top: 170px !important;}"][vc_column_inner width="1/2" offset="vc_col-xs-12"][vc_column_text]</p>
+<h3 class="lrg">Crypto currency services for business</h3>
+<p>Decentralized Consulting Platform for ICO Developers,<br />
+Advisors, Crypto-Experts and Investors.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1537101977732{padding-bottom: 120px !important;}"][vc_column_inner offset="vc_col-xs-12"][vc_column_text css=".vc_custom_1537101953574{margin-bottom: 15px !important;}"]</p>
+<h6>Token Sale Start In</h6>
+<p>[/vc_column_text][countdown style="style3" date_count_down="2019/10/10" position="text-left"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white"][vc_column css=".vc_custom_1535539418494{margin-top: 0px !important;}"][vc_row_inner css=".vc_custom_1535494234203{margin-top: -150px !important;padding-top: 50px !important;padding-right: 50px !important;padding-bottom: 50px !important;padding-left: 50px !important;background-color: #ffffff !important;}" el_class="border-radius box-shadow"][vc_column_inner width="1/3" css=".vc_custom_1535542644585{padding-top: 0px !important;}"][image_box image="1604" title_box="ICO Campaigns" content_box="The origin of STMX platform idea. Development of the concept and business." direction="center" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1535542649120{padding-top: 0px !important;}"][image_box image="1605" title_box="Atomic Chain®" content_box="The ultimate goal of STMX is to be the all-in-one solution and offer a wide." direction="center" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1535542659523{padding-top: 0px !important;}"][image_box image="1603" title_box="Quantum Encryption" content_box="The world’s most advanced and future proof encryption that keeps your data safe." direction="center" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_grey" css=".vc_custom_1535664978186{padding-top: 50px !important;padding-bottom: 150px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1535579141900{padding-top: 100px !important;}"][title_box title="What is STMX coin?" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text]Crypterio is ready for a Smart Contract and an ICO Whitelist Pre-Signup integration through CSV/XML compatible standard to manage token distribution. Just integrate your Smart Contract with a Whitelist through CSV/XML to manage token distribution.[/vc_column_text][list list_style="list-style2" list="%5B%7B%22list_item%22%3A%22Wallet%20for%20Buying%2C%20Storing%20and%20Using%20Cryptos%22%7D%2C%7B%22list_item%22%3A%22Online%20Trading%20Platform%20with%20Token-Based%20Trading%20Accounts%22%7D%2C%7B%22list_item%22%3A%22Reliable%20up-to-date%20news%20source%20for%20crypto%20trading%22%7D%5D" list_lineheight="32"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1532467326378{padding-top: 50px !important;}"][vc_single_image image="1599" img_size="large" css_animation="fadeInRight"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/2" offset="vc_hidden-xs"][vc_single_image image="1600" img_size="large" css_animation="fadeInLeft"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1532467326378{padding-top: 50px !important;}"][title_box title="Protecting Investors' Interests" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text]<strong>While we are helping start-ups to raise the funds, we care about investors whose investments’ protection we wish to guarantee to the maximum extent. The voting system gives the investors bigger control.</strong></p>
+<p>Our clients — both corporate and private ones — will access all the services they need from a single platform. Blockchain technology gives us the chance to make your finances grow faster and give better returns.[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_primary" content_bg_color="bg-grey" bt_bg_fixed="true" css=".vc_custom_1539478533884{padding-top: 40px !important;padding-bottom: 120px !important;}"][vc_column][vc_row_inner css=".vc_custom_1527195130775{padding-bottom: 60px !important;}"][vc_column_inner width="1/2" css=".vc_custom_1535664543247{padding-top: 70px !important;}"][title_box title="Distribution of tokens" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text]<strong>Our clients — both corporate and private ones — will access all the services they need from a single platform.</strong></p>
+<p>Our clients – both corporate and private ones – will access all the services they need from a single platform. Blockchain technology gives us the chance to make your finances grow faster.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][vc_round_chart type="doughnut" stroke_width="0" values="%5B%7B%22title%22%3A%22Token%20Distribution%22%2C%22value%22%3A%2210%22%2C%22color%22%3A%22orange%22%7D%2C%7B%22title%22%3A%22Advisors%20%26%20Partners%22%2C%22value%22%3A%2208%22%2C%22color%22%3A%22violet%22%7D%2C%7B%22title%22%3A%22Company%20Reserve%22%2C%22value%22%3A%2212%22%2C%22color%22%3A%22purple%22%7D%2C%7B%22title%22%3A%22Bounty%22%2C%22value%22%3A%2270%22%2C%22color%22%3A%22peacoc%22%7D%5D" css=".vc_custom_1532551761651{padding-top: 10% !important;padding-right: 10% !important;padding-left: 10% !important;}"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_white" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1539478626826{padding-top: 90px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="The Roadmap" subtitle="Our Strategy" position="text-left" style_title="title-section_sec" style_separator="separator_third" pixi_template="pixi_heading-style2.jpg"][vc_empty_space height="30px"][vc_row_inner][vc_column_inner width="1/2"][timeline number_step="Aprile 2018" title="Inotial Coin Distribution &amp; maketing" animation_css="wow fadeInUp"]The ICO Group is established. Start of the PixiCoin ICO concept.[/timeline][timeline number_step="February 2018" title="Exchange BCT to Bitcoin" animation_css="wow fadeInUp" animation_delay="0.2s"]PixiCoin.com trading platform is launched with full solutions.[/timeline][timeline number_step="March 2018" title="BCT mode of payment in Crypto" animation_css="wow fadeInUp" animation_delay="0.3s"]</p>
+<p>Approving the application architecture Implementing the server side. of the application</p>
+<p>[/timeline][timeline number_step="March 2018" title="Send-Receive coin mobile" animation_css="wow fadeInUp" animation_delay="0.4s"]Start of the ICO token first pre-sale. Test advertising campaign.[/timeline][timeline number_step="March 2018" title="Deposit Bitcoin from your account" animation_css="wow fadeInUp" animation_delay="0.5s"]ICO Mobile App full version release. Second Pre-Sale.[/timeline][/vc_column_inner][vc_column_inner width="1/2"][vc_single_image image="1601" img_size="large"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_primary" css=".vc_custom_1539478688383{padding-top: 90px !important;padding-bottom: 180px !important;}" el_class="bg-size"][vc_column][title_box title="Executive team" style_title="title-section_sec" style_separator="separator_third" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1535665431621{margin-bottom: 0px !important;padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+<p style="text-align: center;">The ICO Pixi Team combines a passion for exports, industry expertise &amp; proven record in finance, development, marketing &amp; licensing.</p>
+<p>[/vc_column_text][team posts_per_page="8" order="ASC" animation_delay="0.3s"][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_grey" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1539478732250{padding-top: 60px !important;padding-bottom: 180px !important;}" el_class="bg-size"][vc_column][testimonial_carousel tpl="tpl2"][image_carousel images="219,220,221,222,224,223"][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_white" content_bg_color="bg-grey" css=".vc_custom_1539478772455{padding-top: 90px !important;padding-bottom: 180px !important;}" el_class="bg-size"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Current elixit price (BTC)" number="646"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Avarage batches used" number="268"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Total batches remaining" number="423"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Percentage batches" number="125"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="28" row_separator="angled_left" color_separator="svg_grey" bt_bg_fixed="true" css=".vc_custom_1539478820264{padding-top: 90px !important;padding-bottom: 180px !important;}"][vc_column width="2/3"][title_box title="Get In Touch!" subtitle="Contact Us" position="text-left" pixi_template="pixi_heading-style2.jpg"][contact-form-7 id="86"][/vc_column][vc_column width="1/3" css=".vc_custom_1532474695595{padding-top: 100px !important;padding-left: 50px !important;}"][icon_box icon="etline" icon_etline="icon-global" title="OUR OFFICE" pixi_template="pixi_icon_box-style2.jpg"]PO Box 17888 Street West Victoria 6002 Australia[/icon_box][icon_box icon="etline" icon_etline="icon-clock" title="Date and Time" pixi_template="pixi_icon_box-style2.jpg"]Sat, September 20, 2019 9:00 AM – 7:00 PM[/icon_box][icon_box icon="etline" icon_etline="icon-happy" title="General Enquiries" pixi_template="pixi_icon_box-style2.jpg"]+20 (0) 123 456 768 / +20 (0) 123 456 769[/icon_box][/vc_column][/vc_row]</p>
+
+  </textarea>
+  </p>
+</div>
+
+<div id="home7" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/video-home/">Design Studio</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	[vc_row row_separator="angled_left" color_separator="svg_white" el_class="revslider_row"][vc_column][rev_slider_vc alias="design-studio"][/vc_column][/vc_row][vc_row][vc_column css=".vc_custom_1534416472484{margin-top: -150px !important;}"][vc_row_inner css=".vc_custom_1534421369586{padding-top: 30px !important;padding-right: 50px !important;padding-bottom: 50px !important;padding-left: 50px !important;background-color: #ffffff !important;}" el_class="box-shadow"][vc_column_inner width="2/4" css=".vc_custom_1507232453436{padding-top: 30px !important;}"][vc_empty_space height="30px"][vc_column_text css=".vc_custom_1538604795634{margin-bottom: 20px !important;}"]
+<h5 style="font-weight: 600; line-height: 1.4;">We are delivering beautiful digital products for you</h5>
+Since our foundation in 2005 our goal has been to use digital technology to create experiences.[/vc_column_text][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient" position="dir_left" el_class="left"][/vc_column_inner][vc_column_inner width="1/4"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-wallet" title="Brand" sup_title_box="Different Layout Type" pixi_template="pixi_icon_box-style1.jpg"]We’re full service which means we’ve got you covered design.
+[/icon_box][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-id" title="Consulation" sup_title_box="Elegant / Unique design" pixi_template="pixi_icon_box-style1.jpg"]We’re full service which means we’ve got you covered design.
+
+[/icon_box][/vc_column_inner][vc_column_inner width="1/4"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-phone" title="Web Design" sup_title_box="Web design that sells brand" pixi_template="pixi_icon_box-style1.jpg"]We’re full service which means we’ve got you covered design.[/icon_box][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-paint-bucket" title="Graphic Design" sup_title_box="Give your website a name" pixi_template="pixi_icon_box-style1.jpg"]We’re full service which means we’ve got you covered design.
+[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1538604909013{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1507232453436{padding-top: 30px !important;}"][title_box title="Create beautiful photo stories, visual essays!" position="text-left" pixi_template="pixi_heading-style3.jpg"][vc_column_text]Once you follow a collection, all of its stamps show up in your feed. Follow cool collections and discover extraordinary publications from the world’s top creators or stories from your friends.[/vc_column_text][button text="Get Started" color="primary" bg_color="outline_primary" position="text-left" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1535714589115{padding-top: 50px !important;padding-left: 50px !important;}"][vc_progress_bar values="%5B%7B%22label%22%3A%22Customer%20satisfaction%22%2C%22value%22%3A%2270%22%7D%2C%7B%22label%22%3A%22Performance%22%2C%22value%22%3A%2285%22%7D%2C%7B%22label%22%3A%22Illustration%22%2C%22value%22%3A%2280%22%7D%5D" el_class="bt-progress-style3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" position_separator="svg_top_bottom" color_separator="svg_white" el_class="bg-grey" css=".vc_custom_1538608287054{padding-top: 200px !important;padding-bottom: 200px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/4" css=".vc_custom_1507292667232{padding-top: 0px !important;}"][counter_up style="style2" title="Clients In This Year" number="890"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507292648639{padding-top: 0px !important;}"][counter_up style="style2" title="All Time Clients" number="300"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507292672482{padding-top: 0px !important;}"][counter_up style="style2" title="New Projects" number="450"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507292677699{padding-top: 0px !important;}"][counter_up style="style2" title="Profit Increased" number="500"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1538605338057{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="Don’t miss your chance to discover our projects" pixi_template="pixi_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1534423599666{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">Pixi is a design studio founded in London. Nowadays, we've grown and expanded our services, and have become a multinational firm, offering a variety of services and solutions Worldwide.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][image_box image="212" title_box="Easy way to build perfect websites" content_box="Your brand is how your customers see your business. It’s shaped by the way you represent yourself – professionally, sociall." pixi_template="pixi_image_box-style3.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="210" title_box="Responsive and functional websites" content_box="Your brand is how your customers see your business. It’s shaped by the way you represent yourself – professionally, socially and visually." pixi_template="pixi_image_box-style3.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="209" title_box="Build brands and help them succeed" content_box="Your brand is how your customers see your business. It’s shaped by the way you represent yourself – professionally, socially." pixi_template="pixi_image_box-style3.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" position_separator="svg_top_bottom" color_separator="svg_white" css=".vc_custom_1538605354291{padding-top: 200px !important;padding-bottom: 200px !important;}" el_class="bg-gradient white_txt"][vc_column css_animation="none"][vc_row_inner][vc_column_inner][title_box title="Let’s find your style build your brand, build Pixi !" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1538607993171{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">Pixi is a design studio founded in London. Nowadays, we've grown and expanded our services, and have become a multinational firm, offering a variety of services and solutions Worldwide.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][button text="Get Started" hr_color="hr_primary" bg_color="outline_light" hr_bg_color="bg_hr_light" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c"][/vc_column][/vc_row][vc_row css=".vc_custom_1538605368926{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="Our Portfolio" pixi_template="pixi_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1534424132166{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">As a web designer, knowing where to look online for all the best news, tips, tools, freebies, tutorials and other useful resources is pretty important.</p>
+[/vc_column_text][portfolio_grid tpl="grid3" show_filter="false" margin="10"][/vc_column][/vc_row][vc_row row_separator="angled_left" position_separator="svg_top_bottom" color_separator="svg_white" css=".vc_custom_1538605388011{padding-top: 200px !important;padding-bottom: 200px !important;}" el_class="bg-grey"][vc_column][title_box title="Latest News" pixi_template="pixi_heading-style3.jpg"][vc_column_text css_animation="none"]
+<p style="text-align: center;">Follow our latest news and thoughts which focuses exclusively
+on design, art, vintage, and also work updates.</p>
+[/vc_column_text][blog_carousel loop="true" autoplay="true" posts_per_page="9"][/vc_column][/vc_row][vc_row css=".vc_custom_1538605414519{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="Meet The Team" pixi_template="pixi_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1534424276463{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][team_carousel col_lg="3" nav="true"][/vc_column][/vc_row][vc_row row_separator="angled_left" position_separator="svg_top_bottom" color_separator="svg_white" css=".vc_custom_1538605456302{padding-top: 200px !important;padding-bottom: 200px !important;}" el_class="bg-gradient white_txt"][vc_column css_animation="none"][vc_row_inner][vc_column_inner][title_box title="Want to work together? Trusted by 8,000 global businesses" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1538607951624{padding-right: 12% !important;padding-left: 12% !important;}"]
+<p style="text-align: center;">Pixi designers and developers will help you create awesome websites for your startup.
+Get answers and advice from people you want it from.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][button text="Contact Us" hr_color="hr_primary" bg_color="outline_light" hr_bg_color="bg_hr_light" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c"][/vc_column][/vc_row][vc_row css=".vc_custom_1538605469216{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="Digital products" pixi_template="pixi_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1534424344247{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Basic" sup_title="Ideal for freelancers" price="99$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Standard" sup_title="Our best choice" price="199$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+" el_class="pricing-best depth"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Ultimate" sup_title="Ideal for freelancers" price="299$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Ultimate" sup_title="For huge teams" price="399$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="angled_left" position_separator="svg_top_bottom" color_separator="svg_white" el_class="bg-grey" css=".vc_custom_1538605487396{padding-top: 200px !important;padding-bottom: 200px !important;}"][vc_column css_animation="none"][image_carousel images="218,217,215,216,214,213"][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_dark" css=".vc_custom_1538605503953{padding-top: 120px !important;padding-bottom: 200px !important;}"][vc_column][title_box title="Discover more about Pixi from the satisfied customers" pixi_template="pixi_heading-style3.jpg"][vc_row_inner css=".vc_custom_1514665983109{padding-top: 15px !important;}"][vc_column_inner][testimonial_carousel tpl="tpl3" col_lg="3" item_space="15" loop="true" autoplay="true" nav="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+
+<div id="home8" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/agency-home-3/">Digital Agency</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	[vc_row row_separator="wave" color_separator="svg_primary" row_style="sm_triangle" el_class="revslider_row"][vc_column][rev_slider_vc alias="digital-agency"][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1538646099985{padding-top: 60px !important;padding-bottom: 150px !important;}"][vc_column][vc_row_inner css=".vc_custom_1514206454333{padding-top: 15px !important;}"][vc_column_inner width="1/3"][icon_box icon="linecons" icon_linecons="vc_li vc_li-note" title="Create Unique Demos" link="#" pixi_template="pixi_icon_box-style6.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital design.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="linecons" icon_linecons="vc_li vc_li-settings" title="Workflow Automation" link="#" pixi_template="pixi_icon_box-style6.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital design.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="linecons" icon_linecons="vc_li vc_li-study" title="Stages Processing" link="#" pixi_template="pixi_icon_box-style6.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital design.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_primary" css=".vc_custom_1539456998351{padding-top: 100px !important;padding-bottom: 180px !important;}"][vc_column][title_box title="Build your dream landing page website without coding" style_title="title-section_third" style_separator="separator_third" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1537883195038{padding-right: 12% !important;padding-left: 12% !important;}"]
+<p style="text-align: center;">Pixi is not just about graphic design; We do live art, illustration, web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="Elegant / Unique design" link="#" pixi_template="pixi_icon_box-style8.jpg"]We’re full service which means we’ve got you covered on design and content.
+[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-notebook" title="Different Layout Type" link="#" pixi_template="pixi_icon_box-style8.jpg"]We’re full service which means we’ve got you covered on design and content.
+[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-news-paper" title="Web Development" link="#" pixi_template="pixi_icon_box-style8.jpg"]We’re full service which means we’ve got you covered on design and content.
+[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-tools" title="Advice and Guides" link="#" pixi_template="pixi_icon_box-style8.jpg"]We’re full service which means we’ve got you covered on design and content.
+[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-medal" title="Smart &amp; Great Solutions" link="#" pixi_template="pixi_icon_box-style8.jpg"]We’re full service which means we’ve got you covered on design and content.
+[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-ribbon" title="Support in person" link="#" pixi_template="pixi_icon_box-style8.jpg"]We’re full service which means we’ve got you covered on design and content.
+[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1539457009144{padding-top: 100px !important;padding-bottom: 180px !important;}"][vc_column][title_box title="Latest Stories" style_title="title-section_third" style_separator="separator_third" pixi_template="pixi_heading-style3.jpg"][vc_row_inner][vc_column_inner][blog_carousel tpl="tpl3" col_lg="3" loop="true" autoplay="true" posts_per_page="6" excerpt_lenght="22"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_grey" css=".vc_custom_1539457020327{padding-top: 100px !important;padding-bottom: 180px !important;}"][vc_column css=".vc_custom_1506547009216{margin-bottom: 0px !important;padding-bottom: 0px !important;}"][title_box title="Featured projects" style_title="title-section_third" style_separator="separator_third" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1537885414237{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">Pixi is not just about graphic design. We do live web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process.</p>
+[/vc_column_text][portfolio_grid tpl="grid4" image_size="pixi-lg-height" posts_per_page="6" animation_css="wow fadeInUp" orderby="date" animation_delay="0.3s"][vc_empty_space height="60px"][button text="Explore all Works" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_gradient" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column][/vc_row][vc_row content_bg_color="bg-grey" css=".vc_custom_1539457031716{padding-top: 100px !important;padding-bottom: 50px !important;}"][vc_column][title_box title="An exceptionally unique experience tailored to you" style_title="title-section_third" style_separator="separator_third" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1537885466772{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">Pixi is not just about graphic design. We do live web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process.</p>
+[/vc_column_text][vc_row_inner css=".vc_custom_1527783573466{padding-top: 30px !important;padding-bottom: 30px !important;}"][vc_column_inner width="1/3"][image_box image="179" title_box="Fast Turnaround" content_box="Never let your guard down by thinking you're good enough.Never let your guard down by thinking you're good." link_box="#" pixi_template="pixi_image_box-style4.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="178" title_box="Award Winning" content_box="Never let your guard down by thinking you're good enough.Never let your guard down by thinking you're good." link_box="#" pixi_template="pixi_image_box-style4.jpg"][/vc_column_inner][vc_column_inner width="1/3"][image_box image="180" title_box="Elegant Design" content_box="Never let your guard down by thinking you're good enough.Never let your guard down by thinking you're good." link_box="#" pixi_template="pixi_image_box-style4.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="wave" position_separator="svg_top_bottom" color_separator="svg_grey" bottom_color_separator="svg_bottom_white" content_bg_color="bg-dark" content_color="white_txt" css=".vc_custom_1539456243276{padding-top: 350px !important;padding-bottom: 250px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/09/background04.jpg?id=1745) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][vc_column_text]
+<h3 class="lrg" style="text-align: center;">Quality makes the belief
+for customers.</h3>
+[/vc_column_text][button text="Work With Us" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_gradient" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c"][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_primary" css=".vc_custom_1539457041086{padding-top: 100px !important;padding-bottom: 180px !important;}"][vc_column][title_box title="Our Team" style_title="title-section_third" style_separator="separator_third" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1534627567666{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">We craft unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+[/vc_column_text][team tpl="tpl3" columns="3" posts_per_page="3"][image_carousel images="218,217,216,215,214,213" item_space="20" loop="true" autoplay="true"][/vc_column][/vc_row][vc_row row_separator="wave" color_separator="svg_white" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1539457050045{padding-top: 100px !important;padding-bottom: 180px !important;}"][vc_column css_animation="none"][vc_row_inner][vc_column_inner][testimonial_carousel tpl="tpl2" loop="true" autoplay="true" dots="true" dots_nav_color="light"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white" css=".vc_custom_1539457061379{padding-top: 100px !important;padding-bottom: 80px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/06/background05.png?id=193) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box title="Send us a message" style_title="title-section_third" style_separator="separator_third" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1533252177521{margin-bottom: 0px !important;}"]
+<p style="text-align: center; color: #282828;">Contact us today for a free report on health products. Today, we conceive, design,
+develop and maintain applications.</p>
+[/vc_column_text][vc_row_inner css=".vc_custom_1531858859074{padding-top: 30px !important;padding-right: 10% !important;padding-bottom: 30px !important;padding-left: 10% !important;}"][vc_column_inner width="1/3"][icon_box icon="ionicons" icon_ionicons="ion-location" title="OUR OFFICE" pixi_template="pixi_icon_box-style6.jpg"]PO Box 17888 Street West
+Victoria 6002 Eygpt[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="ionicons" icon_ionicons="ion-clock" title="Date and Time" pixi_template="pixi_icon_box-style6.jpg"]September 20, 2019
+9:00 AM – 7:00 PM[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="ionicons" icon_ionicons="ion-wand" title="General Enquiries" pixi_template="pixi_icon_box-style6.jpg"]+20 (0) 123 456 768
++20 (0) 123 456 769[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1531862921567{padding-right: 10% !important;padding-left: 10% !important;}"][vc_column_inner][contact-form-7 id="88"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+
+<div id="home9" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/business-home-2/">Event & Corporate</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	<p>[vc_row full_width="stretch_row_content_no_spaces"][vc_column][rev_slider_vc alias="event-corporate"][/vc_column][/vc_row][vc_row el_class="bg-grey" css=".vc_custom_1540150313220{padding-top: 110px !important;padding-bottom: 110px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column width="1/2"][title_box title="Assist business &amp; companies in expanding and innovating" subtitle="businesses and companies" position="text-left" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1534195382788{padding-top: 15px !important;}"]The beauty of astronomy is that anybody can do it. From the tiniest baby to the most advanced astrophysicist, there is something for anyone who wants to enjoy astronomy. In fact, it is a science that is so accessible that virtually anybody can do it virtually anywhere.[/vc_column_text][vc_row_inner css=".vc_custom_1534193625944{padding-bottom: 30px !important;}"][vc_column_inner el_class="left-align" width="1/2"][image_box image="248" title_box="Just Nearby" content_box="Main Hall, 3rd Floor<br />
+Fensmark 23, Dameitta Egypt" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][vc_column_inner el_class="left-align" width="1/2"][image_box image="249" title_box="Lunch Time!" content_box="September 10 to September<br />
+15 Sunday to Wednesday" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/2" css=".vc_custom_1538591404766{margin-left: 50px !important;padding-top: 200px !important;padding-right: 150px !important;padding-bottom: 200px !important;padding-left: 150px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/06/block-img11.jpg?id=181) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" offset="vc_hidden-xs"][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient"][/vc_column][/vc_row][vc_row css_animation="fadeInDown" canvas="particles1" content_bg_color="bg-gradient" content_color="white_txt" css=".vc_custom_1540150321481{padding-top: 110px !important;padding-bottom: 110px !important;}" el_id="about"][vc_column el_class="container-border"][title_box title="Count Every Second!" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1539428062049{padding-right: 15% !important;padding-left: 15% !important;}"]</p>
+<p style="text-align: center;">Nowadays, we've grown and expanded our services, and have become a multinational firm, offering a variety of services and solutions Worldwide. Our agency can only be as strong as our people.</p>
+<p>[/vc_column_text][vc_row_inner][vc_column_inner][countdown date_count_down="2019/10/10"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" parallax="content-moving" parallax_image="189" mo_bg_overlay="rgba(10,10,10,0.15)" mo_bg_second_overlay="rgba(10,10,10,0.2)" css=".vc_custom_1540150331872{padding-top: 150px !important;padding-bottom: 150px !important;}" el_class="white_txt"][vc_column css=".vc_custom_1524266122973{background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][title_box title="Our agency will lead you through the amazing digital world" subtitle="Powerful &amp; Awesome Features" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_empty_space height="5px"][video_button video_link="https://youtu.be/0O2aH4XLbto" color="gradient"][/vc_column][/vc_row][vc_row row_separator="waves_animate" color_separator="svg_grey" css=".vc_custom_1540150376231{padding-top: 110px !important;padding-bottom: 210px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box title="Our Speakers." style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1539428024801{padding-right: 20% !important;padding-left: 20% !important;}"]</p>
+<p style="text-align: center;">With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+<p>[/vc_column_text][team tpl="tpl2" columns="3" posts_per_page="6"][/vc_column][/vc_row][vc_row css=".vc_custom_1540150412033{padding-top: 80px !important;padding-bottom: 80px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-grey"][vc_column][vc_row_inner el_class="no-padding-row"][vc_column_inner width="2/4"][vc_empty_space height="120px"][title_box title="Grab your ticket now!" subtitle="Pricing Tables" position="text-left" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text css=".vc_custom_1527459296958{padding-right: 10% !important;}"]Immediately identifying a problem and fixing it is our main goal. We strive for excellence at every step of the financial planning process and stay ahead of the game. This dedication is the price of success.<br />
+[/vc_column_text][button text="Purchase Ticket" link="url:%23|||" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_shine" position="text-left"][/vc_column_inner][vc_column_inner el_class="depth-column" width="1/4"][Package_box title="Full Access" sup_title="Most Popular" price="199 $" period="FULL RANGE" content_package="</p>
+<ul>
+<li>Total Users</li>
+<li>Unlimited Styles</li>
+<li>Advance Protection</li>
+<li>Cloud Storage</li>
+<li>24/7 Customer Service</li>
+<li>Backup Service</li>
+</ul>
+<p>" el_class="pricing-best depth"][/vc_column_inner][vc_column_inner width="1/4"][Package_box title="One Day" price="99 $" period="FULL RANGE" content_package="</p>
+<ul>
+<li>Total Users</li>
+<li>Unlimited Styles</li>
+<li>Advance Protection</li>
+<li>Cloud Storage</li>
+<li>24/7 Customer Service</li>
+<li>Backup Service</li>
+</ul>
+<p>"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row color_separator="svg_white" canvas="particles2" css=".vc_custom_1540150453329{padding-top: 110px !important;padding-bottom: 110px !important;}" el_class="bg-gradient white_txt"][vc_column][title_box title="Conference Schedule." style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text]</p>
+<p style="text-align: center; padding: 0 25%;">With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+<p>[/vc_column_text][vc_row_inner][vc_column_inner el_class="left-align" width="1/4"][image_box title_box="Designers Meeting" sup_title_box="Wednesday 04 June" content_box="10:00 – 12:00 Presentation<br />
+12:00 – 13:00 Lunch<br />
+13:00 – 15:00 Strategy Session<br />
+15:00 – 17:00 Workshop" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][vc_column_inner el_class="left-align" width="1/4"][image_box title_box="Practical Methode" sup_title_box="Wednesday 05 June" content_box="10:00 – 12:00 Presentation<br />
+12:00 – 13:00 Lunch<br />
+13:00 – 15:00 Strategy Session<br />
+15:00 – 17:00 Workshop" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][vc_column_inner el_class="left-align" width="1/4"][image_box title_box="Presentation" sup_title_box="Wednesday 06 June" content_box="10:00 – 12:00 Presentation<br />
+12:00 – 13:00 Lunch<br />
+13:00 – 15:00 Strategy Session<br />
+15:00 – 17:00 Workshop" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][vc_column_inner el_class="left-align" width="1/4"][image_box title_box="Workshop" sup_title_box="Wednesday 07 June" content_box="10:00 – 12:00 Presentation<br />
+12:00 – 13:00 Lunch<br />
+13:00 – 15:00 Strategy Session<br />
+15:00 – 17:00 Workshop" pixi_template="pixi_image_box-style6.jpg"][/vc_column_inner][/vc_row_inner][vc_empty_space height="60px"][button text="Purchase Ticket" link="url:%23|||" color="primary" bg_color="bg_light" hr_bg_color="hr_outline_light" hr_style="hover_shine"][/vc_column][/vc_row][vc_row content_bg_color="bg-grey" css=".vc_custom_1540150486590{padding-top: 110px !important;padding-bottom: 110px !important;}"][vc_column][title_box title="Helping people reclaim their time" subtitle="Numbers Speak" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text]</p>
+<p style="text-align: center; padding: 0 20%;">With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+<p>[/vc_column_text][vc_row_inner css=".vc_custom_1538591971928{padding-right: 10% !important;padding-left: 10% !important;}"][vc_column_inner width="1/3"][counter_up style="style3" title="More than 100 companies use our services" number="100" icon_counter="linecons"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style3" title="More than 340 projects were completed" number="340" icon_counter="linecons"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style3" title="235 branches in Europe and America" number="235" icon_counter="linecons"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1540150494977{padding-top: 110px !important;padding-bottom: 110px !important;}"][vc_column][title_box title="Compact news." subtitle="Minimalistic blog feed" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text css_animation="none" css=".vc_custom_1539427968870{padding-right: 15% !important;padding-left: 15% !important;}"]</p>
+<p style="text-align: center;">The registration fee includes participation in the meeting, a public transportation ticket, as well as the schedule book.We've been lucky to collaborate with a long list of customers.</p>
+<p>[/vc_column_text][blog tpl="grid2" columns="3" posts_per_page="3"][vc_empty_space height="60px"][button text="Read More" link="url:%23|||" bg_color="bg_gradient" hr_bg_color="bg_hr_gradient" hr_style="hover_shine"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="188" css=".vc_custom_1538592286224{padding-top: 100px !important;padding-bottom: 100px !important;}" el_class="white_txt"][vc_column css=".vc_custom_1524266122973{background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][testimonial_carousel tpl="tpl3" col_lg="3" item_space="5" loop="true" autoplay="true" nav="true" dots_nav_color="secondary"][/vc_column][/vc_row][vc_row css=".vc_custom_1534190242762{padding-top: 60px !important;padding-bottom: 60px !important;}" el_class="bg-gradient"][vc_column][image_carousel images="223,224,220,221,222,219"][/vc_column][/vc_row][vc_row css=".vc_custom_1540150649181{padding-top: 110px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="Let’s work together." subtitle="Get In Touch" style_title="title-section_sec" pixi_template="pixi_heading-style1.jpg"][vc_column_text css_animation="none" css=".vc_custom_1539427978497{padding-right: 15% !important;padding-left: 15% !important;}"]</p>
+<p style="text-align: center;">The registration fee includes participation in the meeting, a public transportation ticket, as well as the schedule book.We've been lucky to collaborate with a long list of customers.</p>
+<p>[/vc_column_text][vc_row_inner css=".vc_custom_1533302188989{padding-top: 15px !important;}"][vc_column_inner width="1/2"][vc_column_text]</p>
+<h6 style="text-align: center; font-weight: 600;">Visit our place OR call us directly</h6>
+<p style="text-align: center;">Immediately identifying a problem and fixing it is our main goal. We strive for excellence at every step of the financial planning process and stay ahead of the game.</p>
+<p>&nbsp;</p>
+<h6 style="text-align: center; font-weight: 600;">+20-453567203 OR +20-453567204</h6>
+<p style="text-align: center;"><strong>Postal Address:</strong> PO Box 17888 Street West Victoria Australia<br />
+<strong>Envato HQ:</strong> 121 King Street, Melbourne Victoria Australia</p>
+<p>[/vc_column_text][social_accounts social_networks="%5B%7B%22social_icons%22%3A%22twitter%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22facebook%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22instagram%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22youtube%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22behance%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/2"][contact-form-7 id="88"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</p>
+
+  </textarea>
+  </p>
+</div>
+
+<div id="home10" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/freelancer-home/">Freelancer</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	[vc_row row_separator="round" color_separator="svg_white" el_class="revslider_row"][vc_column][rev_slider alias="freelancer"][/vc_column][/vc_row][vc_row css=".vc_custom_1537907845564{padding-top: 60px !important;}"][vc_column][title_box title="We Can Help You Succeed." subtitle="Think are good enough" style_title="title-section_sec" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1535454040704{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience.</p>
+[/vc_column_text][vc_row_inner css=".vc_custom_1535454056350{padding-right: 5% !important;padding-left: 5% !important;}"][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-light" title="Testing &amp; Support" sup_title_box="Technology. Expert analysis." pixi_template="pixi_icon_box-style1.jpg"]pixi has been optimized to give your visitors the best experience in terms of UX/UI, with a unique, beautiful and creative design.[/icon_box][vc_empty_space height="15px"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-wristwatch" title="Web Interactive" sup_title_box="Professional Five stars Support" pixi_template="pixi_icon_box-style1.jpg"]pixi has been optimized to give your visitors the best experience in terms of UX/UI, with a unique, beautiful and creative design.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="UI/UX Design" sup_title_box="Professional Five stars Support" pixi_template="pixi_icon_box-style1.jpg"]pixi has been optimized to give your visitors the best experience in terms of UX/UI, with a unique, beautiful and creative design.[/icon_box][vc_empty_space height="15px"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-wallet" title="Graphic Design" sup_title_box="Technology. Expert analysis." pixi_template="pixi_icon_box-style1.jpg"]pixi has been optimized to give your visitors the best experience in terms of UX/UI, with a unique, beautiful and creative design.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-wristwatch" title="Web Interactive" sup_title_box="Professional Five stars Support" pixi_template="pixi_icon_box-style1.jpg"]pixi has been optimized to give your visitors the best experience in terms of UX/UI, with a unique, beautiful and creative design.[/icon_box][vc_empty_space height="15px"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-light" title="Testing &amp; Support" sup_title_box="Professional Five stars Support" pixi_template="pixi_icon_box-style1.jpg"]pixi has been optimized to give your visitors the best experience in terms of UX/UI, with a unique, beautiful and creative design.[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="round" color_separator="svg_grey" css=".vc_custom_1535477363862{padding-top: 80px !important;padding-bottom: 16px !important;}"][vc_column css=".vc_custom_1535467292239{margin-bottom: 0px !important;}"][vc_single_image image="1555" img_size="large" alignment="center"][/vc_column][/vc_row][vc_row row_separator="round" content_bg_color="bg-grey" css=".vc_custom_1539478095533{padding-top: 50px !important;padding-bottom: 200px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/3"][counter_up style="style2" title="Happy Clients" icon="linecons" icon_linecons="vc_li vc_li-study" number="350" animation_css="wow fadeInUp" icon_counter="pe7stroke"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style2" title="Completed Works" icon="linecons" icon_linecons="vc_li vc_li-settings" number="520" animation_css="wow fadeInUp" animation_delay="0.2s" icon_counter="pe7stroke"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style2" title="Designers" icon="linecons" icon_linecons="vc_li vc_li-diamond" number="720" animation_css="wow fadeInUp" animation_delay="0.3s" icon_counter="pe7stroke"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1537907663283{padding-top: 60px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background16.png?id=1184) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box title="Our Projects" subtitle="Best of ours works" style_title="title-section_sec" pixi_template="pixi_heading-style2.jpg"][portfolio_grid tpl="grid2" image_size="pixi-lg-height" posts_per_page="6" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column][/vc_row][vc_row css=".vc_custom_1539478005042{padding-top: 60px !important;padding-bottom: 130px !important;}"][vc_column][image_carousel images="213,214,215,216,217,218" loop="true" autoplay="true"][/vc_column][/vc_row][vc_row color_separator="svg_white" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1539477825373{padding-top: 130px !important;padding-bottom: 130px !important;}"][vc_column css=".vc_custom_1507395431157{padding-top: 0px !important;}"][vc_row_inner][vc_column_inner][testimonial_carousel item_space="15" loop="true" autoplay="true" nav="true" dots_nav_color="light"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="round" color_separator="svg_dark" css=".vc_custom_1539477866488{padding-top: 130px !important;padding-bottom: 180px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background16.png?id=1184) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_id="contact"][vc_column css_animation="none" css=".vc_custom_1507391752115{padding-right: 0px !important;padding-left: 0px !important;}"][title_box title="Get In Touch" subtitle="Let’s talk" style_title="title-section_sec" pixi_template="pixi_heading-style2.jpg"][vc_column_text css=".vc_custom_1535485770605{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">Get in touch with me via social networks if you want to see more of my work. Let's team up to create your next project.We thank each client and their projects.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="3/4"][contact-form-7 id="87"][/vc_column_inner][vc_column_inner width="1/4"][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-map-2" title="Location" pixi_template="pixi_icon_box-style2.jpg"]Main Hall, 2rd Floor 23, Dameitta Egypt[/icon_box][icon_box icon="pe7stroke" icon_pe7stroke="pe-7s-clock" title="Date and Time" pixi_template="pixi_icon_box-style2.jpg"]Sat, September 16, 2017 / 8:00 AM – 6:00 PM[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+
+<div id="home11" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/blog-home/">Personal Blog</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	<p>[vc_row css=".vc_custom_1541615810148{margin-top: 90px !important;}"][vc_column][vc_row_inner css=".vc_custom_1533330875606{margin-right: 0px !important;margin-left: 0px !important;padding-top: 10% !important;padding-bottom: 10% !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/06/background02.jpg?id=189) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="border-radius"][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text css=".vc_custom_1538648108696{padding-top: 50px !important;padding-right: 50px !important;padding-bottom: 50px !important;padding-left: 50px !important;background-color: #ffffff !important;}" el_class="border-radius"]</p>
+<h5 style="text-align: center; font-weight: 600;"><a class="color-gradient" href="#">Intro to Motion Videos</a></h5>
+<p style="text-align: center;">Workers, innovation, and productivity all suffer when corporations spend their new U.S. tax breaks</p>
+<p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1531867948680{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column width="3/4" css=".vc_custom_1531867832922{padding-right: 50px !important;}"][blog posts_per_page="6" pagination="numeric" excerpt_lenght="22"][/vc_column][vc_column width="1/4"][vc_widget_sidebar sidebar_id="pixi-main-sidebar"][/vc_column][/vc_row]</p>
+  </textarea>
+  </p>
+</div>
+
+<div id="home12" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/portfolio-classic/">Portfolio Creative</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	[vc_row row_separator="round" color_separator="svg_white" content_bg_color="bg-grey" css=".vc_custom_1534718967681{padding-top: 250px !important;padding-bottom: 300px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/background17.png?id=1346) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][vc_row_inner][vc_column_inner width="2/3"][textillate list="%5B%7B%22list_item%22%3A%22Digital%20Product%20Designer%22%7D%2C%7B%22list_item%22%3A%22Art%20Director%22%7D%2C%7B%22list_item%22%3A%22Ui%2FUX%20Designer%22%7D%2C%7B%22list_item%22%3A%22Brand%20Marker%22%7D%5D" in_animate_effect="fadeInLeft" in_animate_type="reverse" out_animate_type="shuffle" initial_delay="0" auto_start="1" loop="1" fontsize="20px" lineheight="1.4"][vc_column_text css=".vc_custom_1538592510420{margin-bottom: 0px !important;padding-top: 20px !important;}"]
+<h3 class="lrg">Innovative solutions
+to boost your projects.</h3>
+[/vc_column_text][vc_empty_space height="90px"][/vc_column_inner][vc_column_inner width="1/3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1538592597809{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][title_box title="About me." position="text-left" pixi_template="pixi_heading-style3.jpg"][vc_column_text css=".vc_custom_1538594254949{padding-right: 25% !important;}"]I have a keen interest in CSS, Semantic HTML and WebStandards. You can find me babbling on Twitter and doing case studies. I’m a Web Designer and I make things work.without cross-media value. Quickly maximize timely deliverables for real-time schemas. Dramatically maintain clicks-and-mortar solutions.[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-wallet" title="business solutions" sup_title_box="Cutting edge solutions" pixi_template="pixi_icon_box-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-telescope" title="creative strategy" sup_title_box="Different Layout Type" pixi_template="pixi_icon_box-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-trophy" title="marketing" sup_title_box="Elegant / Unique design" pixi_template="pixi_icon_box-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/icon_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="round" color_separator="svg_grey" css=".vc_custom_1538592738573{padding-bottom: 250px !important;}"][vc_column css=".vc_custom_1534198744991{padding-top: 50px !important;}"][title_box title="Our future works." pixi_template="pixi_heading-style3.jpg"][vc_empty_space height="30px"][portfolio_grid show_filter="false" posts_per_page="9" margin="10" animation_css="wow fadeInUp" alignment_filter="left"][vc_row_inner css=".vc_custom_1538593090765{padding-top: 150px !important;padding-right: 15% !important;padding-left: 15% !important;}"][vc_column_inner][testimonial_carousel tpl="tpl4" loop="true" autoplay="true" dots="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="round" color_separator="svg_primary" content_bg_color="bg-grey" css=".vc_custom_1534359807997{padding-top: 100px !important;padding-bottom: 250px !important;}"][vc_column][vc_row_inner][vc_column_inner][vc_column_text css=".vc_custom_1538594180392{padding-right: 25% !important;padding-left: 25% !important;}"]
+<h3 style="text-align: center; font-size: 35px; line-height: 46px; font-weight: 600;">we are delivering beautiful digital products for you.</h3>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1537784164174{padding-right: 12% !important;padding-left: 12% !important;}"][vc_column_inner width="1/3"][counter_up style="style3" title="Percent of users recommend us to friends and family" number="97"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style3" title="Companies have shifted to using us recently" number="320"][/vc_column_inner][vc_column_inner width="1/3"][counter_up style="style3" title="We deliver so much more than the competition" number="57"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="round" color_separator="svg_grey" content_bg_color="bg-color-main" content_color="white_txt" css=".vc_custom_1534359827278{padding-top: 50px !important;padding-bottom: 150px !important;}"][vc_column][vc_row_inner][vc_column_inner][image_carousel images="223,224,222,221,220,219"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+
+<div id="home13" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/portfolio-masonry/">Portfolio Modern</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	<p>[vc_row parallax="content-moving" parallax_image="196" row_separator="waves" color_separator="svg_white" mo_bg_overlay="rgba(113,65,249,0.88)" mo_bg_second_overlay="rgba(66,8,188,0.5)" css=".vc_custom_1539444994057{padding-top: 20% !important;padding-bottom: 23% !important;}" el_class="bg-dark"][vc_column][vc_row_inner][vc_column_inner width="2/3"][vc_column_text css=".vc_custom_1539445206388{margin-bottom: 0px !important;}"]</p>
+<h3 class="lrg txt-boxed">Unleash creative website &amp; realize ideas</h3>
+<p>[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1534348342990{padding-top: 30px !important;}"][video_button video_link="https://youtu.be/0O2aH4XLbto"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1534348353977{padding-top: 100px !important;padding-bottom: 100px !important;}"][vc_column][portfolio_grid tpl="grid2" posts_per_page="9" margin="10" animation_css="wow fadeInUp" alignment_filter="left"][/vc_column][/vc_row][vc_row row_separator="waves_animate" color_separator="svg_secondary" css=".vc_custom_1539445930348{padding-bottom: 200px !important;}"][vc_column][testimonial_carousel tpl="tpl2" loop="true" autoplay="true" nav="true" dots_nav_color="secondary"][vc_row_inner css=".vc_custom_1539446335659{padding-right: 15% !important;padding-left: 15% !important;}"][vc_column_inner][image_carousel images="218,217,215,216,214,213" col_lg="5"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row content_bg_color="bg-color-secondary" content_color="white_txt" css=".vc_custom_1539445281892{padding-top: 150px !important;padding-bottom: 150px !important;}"][vc_column][vc_column_text]</p>
+<h3 style="text-align: center; margin-bottom: 20px;">Available for freelance</h3>
+<h6 style="text-align: center;">hire@motivoweb.com</h6>
+<p>[/vc_column_text][button text="contact us" color="secondary" hr_color="hr_secondary" bg_color="bg_light" hr_bg_color="bg_hr_light" hr_shadow="hr_shadow" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c"][/vc_column][/vc_row]</p>
+  </textarea>
+  </p>
+</div>
+
+<div id="home14" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/simple-portfolio/">Portfolio Simple</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  	[vc_row css=".vc_custom_1527800276018{padding-top: 90px !important;padding-bottom: 150px !important;}"][vc_column][vc_row_inner][vc_column_inner][portfolio_grid tpl="grid3" align_filter="left" posts_per_page="9" animation_css="wow fadeInUp" alignment_filter="left"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="197" row_separator="waves" position_separator="svg_top" color_separator="svg_white" mo_bg_overlay="rgba(66,8,188,0.66)" mo_bg_second_overlay="rgba(66,8,188,0.78)" el_class="white_txt" css=".vc_custom_1538066599104{padding-top: 300px !important;padding-bottom: 150px !important;}"][vc_column][vc_column_text]
+<h3 style="text-align: center; font-weight: 600;">Let's make something
+great together</h3>
+[/vc_column_text][button text="Start a Project" hr_color="hr_secondary" bg_color="outline_light" hr_bg_color="bg_hr_light" show_icon="had_icon" icon="ionicons" icon_ionicons="ion-arrow-right-c"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+   
+<div id="home15" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/shop-home/">Product Landing</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+    [vc_row el_class="revslider_row"][vc_column][rev_slider_vc alias="product"][/vc_column][/vc_row][vc_row row_separator="angled_left" color_separator="svg_white"][vc_column][vc_row_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-video" title="Audio Streaming" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][vc_empty_space height="20px"][icon_box icon="etline" icon_etline="icon-linegraph" title="Wireless Connection" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-refresh" title="Free Updates" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][vc_empty_space height="20px"][icon_box icon="etline" icon_etline="icon-mic" title="Qualitative Sound" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][/vc_column_inner][vc_column_inner width="1/3"][icon_box icon="etline" icon_etline="icon-aperture" title="Long Battery Life" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][vc_empty_space height="20px"][icon_box icon="etline" icon_etline="icon-megaphone" title="Highend sound" pixi_template="pixi_icon_box-style2.jpg"]We understand the importance of approaching each work integrally and believe in the power of simple and easy communication.[/icon_box][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1535292361200{margin-bottom: 0px !important;padding-top: 90px !important;}"][vc_column_inner][vc_single_image image="1432" img_size="large" alignment="center" css_animation="slideInUp"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1535290965732{padding-top: 60px !important;padding-bottom: 120px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: contain !important;}"][vc_column][title_box title="Buy our amazing products" style_title="title-section_third" pixi_template="pixi_heading-style3.jpg"][vc_column_text]
+   </textarea>
+  </p>
+</div>
+    
+<div id="home16" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/pixi/demo/home/vcard-home/">VCard & Personal</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  <p>[vc_row row_separator="curve" color_separator="svg_dark" mo_bg_overlay="rgba(10,4,4,0.06)" mo_bg_second_overlay="#000000" mo_bg_fixed="true" css=".vc_custom_1533392091661{padding-bottom: 150px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/06/background10.jpg?id=541) !important;}" el_class="bg-dark"][vc_column][vc_row_inner css=".vc_custom_1510220197742{padding-top: 180px !important;padding-bottom: 30px !important;}"][vc_column_inner width="1/2"][vc_single_image image="769" img_size="full"][textillate list="%5B%7B%22list_item%22%3A%22Freelancer%20web%20designer%22%7D%2C%7B%22list_item%22%3A%22UX%2FUI%20Designer%22%7D%2C%7B%22list_item%22%3A%22frontend%20developer%22%7D%5D" fontweight="600" in_animate_effect="fadeIn" out_animate_effect="fadeOut" initial_delay="0" auto_start="1" loop="1" fontsize="20px" color="#ffffff" lineheight="31px"][vc_column_text css_animation="none" css=".vc_custom_1534720745486{margin-bottom: 10px !important;padding-top: 20px !important;}"]Through my 5 years of my career I have been working for over 500 clients from all over the World. Thanks to my experience I am able to provide high quality services.[/vc_column_text][vc_progress_bar values="%5B%7B%22label%22%3A%22UI%2FUX%22%2C%22value%22%3A%2265%22%7D%2C%7B%22label%22%3A%22DESIGN%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22DEVELOPMENT%22%2C%22value%22%3A%2292%22%7D%5D" units="%" el_class="bt-progress-style2" css=".vc_custom_1529613171813{padding-top: 5px !important;padding-right: 10% !important;}"][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner el_id="about" css=".vc_custom_1538597853198{padding-top: 30px !important;}"][vc_column_inner width="1/2"][title_box title="Jobs &amp; Education" position="text-left" pixi_template="pixi_heading-style2.jpg"][timeline number_step="December 2012" title="Bachlor’s degree in art direction" animation_css="wow fadeInUp" animation_delay="0.2s" icon_timeline="etline" image_icon="4325"]Living in today’s metropolitan world of cellular phones, mobile computers and other high-tech gadgets is not just hectic but very impersonal. We make money and then invest our time and effort in making more money.<br />
+[/timeline][timeline number_step="January 2013" title="Digital designer" animation_css="wow fadeInUp" animation_delay="0.3s" icon_timeline="etline"]Living in today’s metropolitan world of cellular phones, mobile computers and other high-tech gadgets is not just hectic but very impersonal. We make money and then invest our time and effort in making more money.[/timeline][timeline number_step="May 2014" title="UX specialist" animation_css="wow fadeInUp" animation_delay="0.4s" icon_timeline="etline"]Living in today’s metropolitan world of cellular phones, mobile computers and other high-tech gadgets is not just hectic but very impersonal. We make money and then invest our time and effort in making more money.<br />
+[/timeline][timeline number_step="January 2015" title="Art director" animation_css="wow fadeInUp" animation_delay="0.5s" icon_timeline="etline"]Living in today’s metropolitan world of cellular phones, mobile computers and other high-tech gadgets is not just hectic but very impersonal. We make money and then invest our time and effort in making more money.<br />
+[/timeline][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1538597540710{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-dark"][vc_column][vc_row_inner][vc_column_inner width="1/2"][title_box title="My Portfolio" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text css_animation="none" css=".vc_custom_1534720782425{padding-top: 15px !important;}"]Through my 5 years of my career I have been working for over 500 clients from all over the World. Thanks to my experience I am able to provide high quality services.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][portfolio_grid align_filter="left"][vc_row_inner css=".vc_custom_1538594545838{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column_inner][image_carousel images="223,224,222,221,219,220" image_size="full" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner][testimonial_carousel tpl="tpl5" col_lg="3" item_space="30" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row row_separator="curve" position_separator="svg_top" color_separator="svg_dark" mo_bg_overlay="#0a0404" mo_bg_second_overlay="rgba(0,0,0,0.06)" mo_bg_fixed="true" css=".vc_custom_1538597615832{padding-top: 230px !important;padding-bottom: 120px !important;background-image: url(http://motivoweb.com/pixi/demo/wp-content/uploads/2018/08/slider7.jpg?id=1028) !important;}" el_class="bg-dark"][vc_column][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1529618648704{padding-top: 60px !important;}"][title_box title="Contact Us" position="text-left" pixi_template="pixi_heading-style2.jpg"][vc_column_text]</p>
+<h5 style="font-size: 16px; line-height: 1.9; font-weight: 400;"><strong>Email: </strong>contact@motivweb.com<br />
+<strong>Phone: </strong> +02 22566899 / +02 0100827963<br />
+<strong>Address: </strong>Egypt, Damietta, El Hoda Street West Victoria</h5>
+<p>[/vc_column_text][social_accounts color="white" alignment="left" animation_css="wow fadeInUp" animation_delay="0.2s" social_networks="%5B%7B%22social_icons%22%3A%22twitter%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22google-plus%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22pinterest%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22youtube%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22dribbble%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1515954600234{padding-top: 30px !important;padding-bottom: 60px !important;}"][contact-form-7 id="86"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</p>
+   </textarea>
+  </p>
+</div>
+    
+   
+    </div>
+  </div>
+</section>
+
+<section id="build-an-example">
+  <div class="content">
+    <h5>Elements area on page</h5>
+    <p><strong>THIS IS GUIDE ON HOW TO BUILD HOME PAGE MANUALLY FOR <a href="http://www.motivoweb.com/pixi/">Pixi HOME PAGE 01</a></strong></p>
+    <p><img src="images/wp_page_builder28.png"></p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="content">
+      <h5><span class="step">Add Portfolio Items</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click the 'Portfolio' tab.</p>
+      <p><strong>Step 3</strong> - Click the 'Add New Portfolio Item' sub-tab.</p>
+      <p><strong>Step 4</strong> - Start filling in the blanks: enter your portfolio title in the upper field, and enter your portfolio body content in the main post editing box below it.</p>
+      <p><strong>Step 5</strong> - Add categories to your item, the tags will be used as a filter on Portfolio Template pages.</p>
+      <p><strong>Step 6</strong> - Upload a featured image for your portfolio item then publish it.</p>
+      <p><strong>Step 7</strong> - Scroll down until you see the Portfolio Settings to Select thumbnail Link Type .</p>
+      <p><img src="images/wp-portfolio.jpg"></p>
+
+      <h5><span class="step">Create Portfolio page</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+      <p><strong>Step 4</strong> - Click on the Add Element button</p>
+      <p><strong>Step 5</strong> - Select the Portfolio module.</p>
+      <p><img src="images/wp-portfolio2.jpg"></p>
+      <p><strong>Step 6</strong> - The Portfolio Settings should appear. You can customize the Portfolio by modifying the settings</p>
+      <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="content">
+    <h5><span class="step">Create Team Post</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click the Team Members > Add New.</p>
+    <p><strong>Step 3</strong> - Fill the title field with the team name, position and short bio if needed.</p>
+    <p><strong>Step 4</strong> - Add a featured image, it will represent your team member's image.</p>
+    <p><strong>Step 5</strong> - Scroll down until you see the Team Member Social.</p>
+    <p><img src="images/wp-team.jpg"></p>
+
+    <h5><span class="step">Create Team page ( standard )</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button</p>
+    <p><strong>Step 5</strong> - Select the Team Or Team Carousel module.</p>
+    <p><strong>Step 6</strong> - The Team should appear. You can customize the Team by modifying the settings</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+    <p><img src="images/wp-team2.jpg"></p>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="content">
+    <h5><span class="step">Create Blog page</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button. </p>
+    <p><img src="images/wp_page_builder13.jpg"></p>
+    <p><strong>Step 5</strong> - Select the Blog module. </p>
+    <p><img src="images/wp-blog.jpg"></p>
+    <p><strong>Step 6</strong> - The Blog Settings should appear. You can customize the Blog by modifying the settings.</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <p>For each page you can change the title style, title background color, select to use a slider and much more! Check the screenshot and read the documentation to see how it works </p>
+    <p><img src="images/wp-page-options.jpg"></p>
+
+    <h5><span class="step">General setting</h5>
+    <p><strong>Body Layout</strong> - Select body layout for page ( Boxed - Wide ).</p>
+
+    <h5><span class="step">Header setting</h5>
+    <p><strong>Select Header</strong> - Select header layout for page.</p>
+    <p><strong>Logo</strong> - Select an image logo for page.</p>
+    <p><strong>Select Menu</strong> - Select menu for page.</p>
+    <p><strong>Select Position</strong> - Select position menu for page.</p>
+    <p><strong>Disable Stick Menu</strong> - Disable Stick Menu for page.</p>
+
+    <h5><span class="step">Title Bar setting</h5>
+    <p><strong>Background</strong> - Select Background title bar for page.</p>
+    <p><strong>Select title bar style</strong> - Select style title bar for page ( Snow - Particles - Animator ).</p>
+
+    <h5><span class="step">Footer setting</h5>
+    <p><strong>Select Footer</strong> - Select footer layout for page ( Footer V1 - Footer V2 - Footer V3 ).</p>
+</div>
+</section>
+
+<section id="general-options">
+  <h2>Theme Options</h2>
+  <div class="document-content">
+    <p>The theme comes with an extensive Theme Options Panel. From the Theme options panel you will be able to set or change the color of the theme, layout, header style, social icons and a lot more. You should take the time to go through all of these options to ensure that you are getting the most out of the theme.</p>
+    <p>Click <strong> Appearance > Theme Options </strong>to access the Theme Options Panel.</p>
+
+    <h5><span class="step">General setting</span></h5>
+    <p><strong>Layout</strong> - Body layout with wide or boxed.</p>
+    <p><strong>Page Loader</strong> - Enable/Disable page loader.</p>
+    <p><img src="images/wp_theme_options.jpg"></p>
+  </div>
+</section>
+
+<section id="color-options">
+  <div class="document-content">
+    <h5><span class="step">Color setting</span></h5>
+    <p><strong>Theme Stylesheet</strong> - Set stylesheet to change colors.</p>
+    <p><strong>Body Background</strong> - Body background with image, color, etc.</p>
+    <p><strong>Primary Color</strong> - Set primary color.</p>
+    <p><strong>Secondary Color</strong> - Set secondary color.</p>
+    <p><img src="images/wp_theme_options2.jpg"></p>
+  </div>
+</section>
+
+<section id="typography-options">
+  <div class="document-content">
+    <h5><span class="step">Typography</span></h5>
+    <p><strong>Body Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>H1/H2/H3/H4/H5/H6 Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><img src="images/wp_theme_options3.jpg"></p>
+  </div>
+</section>
+
+<section id="logo-options">
+  <div class="document-content">
+    <h5><span class="step">Logo setting</span></h5>
+    <p><strong>Logo</strong> - Select an image file for your logo.</p>
+    <p><strong>favicon</strong> - Select an image file for your favicon.</p>
+    <p><img src="images/wp_theme_options4.jpg"></p>
+  </div>
+</section>
+
+<section id="header-options">
+  <div class="document-content">
+    <h5><span class="step">Header setting</span></h5>
+    <p><strong>Header Layout</strong> - Select header layout in your site.</p>
+    <p><img src="images/wp_theme_options5.jpg"></p>
+  </div>
+</section>
+
+<section id="main-menu-options">
+  <div class="document-content">
+    <h5><span class="step">Main Menu setting</span></h5>
+    <p><strong>Fixed</strong> - Enable/Disable fixed menu.</p>
+    <p><strong>Stick</strong> - Enable/Disable stick menu.</p>
+    <p><strong>First Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Background</strong> - Seclect background for menu.</p>
+    <p><strong>Background Sub Level</strong> - Seclect background for dropdown menu.</p>
+    <p><img src="images/wp_theme_options6.jpg"></p>
+  </div>
+</section>
+
+<section id="footer-options">
+  <div class="document-content">
+    <h5><span class="step">Footer setting</span></h5>
+    <p><strong>Footer Layout</strong> - Select footer layout in your site.</p>
+    <p><strong>Footer Top Margin</strong> - Enter the value of margin for Footer Top.</p>
+    <p><strong>Footer Top Padding</strong> - Enter the value of padding for Footer Top.</p>
+    <p><strong>Footer Background</strong> - Seclect background for Footer .</p>
+    <p><strong>Font Options title</strong> - Set value of Font Family, Font Subsets, etc. for Footer Title.</p>
+    <p><strong>Font Options</strong> - Set value of Font Family, Font Subsets, etc. for Footer Font.</p>
+    <p><img src="images/wp_theme_options7.jpg"></p>
+    <p><img src="images/wp_theme_options8.jpg"></p>
+  </div>
+</section>
+
+<section id="title-bar-options">
+  <div class="document-content">
+    <h5><span class="step">Title Bar setting</span></h5>
+    <p><strong>Dimensions (Height) Option</strong> - Enter the value of Height for Title Bar.</p>
+    <p><strong>Padding</strong> - Enter the value of padding for Title Bar.</p>
+    <p><strong>Background</strong> - Seclect background for Title Bar.</p>
+    <p><strong>Canvas Style</strong> - Seclect canvas style for Title Bar ( Snow - Particles - Animator ).</p>
+    <p><strong>Title Bar Heading</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Title Bar Path</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Text</strong> - Enter sub text of Title Bar.</p>
+    <p><strong>Sub Text Format</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Delimiter</strong> - Enter Delimiter of page breadcrumb in Title Bar.</p>
+    <p><img src="images/wp_theme_options9.jpg"></p>
+  </div>
+</section>
+
+<section id="blog-options">
+  <div class="document-content">
+    <h5><span class="step">Blog setting</span></h5>
+    <p><strong>Select Layout</strong> - Select layout of blog.</p>
+    <p><strong>Content Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Sidebar Right Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Read More Text</strong> - Enter text of label button read more in blog.</p>
+    <p><strong>Show share</strong> - Show or not share on your single blog.</p>
+    <p><strong>Show Navigation</strong> - Show or not post navigation on your single blog.</p>
+    <p><strong>Show Author</strong> - Show or not post author on your single blog.</p>
+    <p><strong>Show Comment</strong> - Show or not post comment on your single blog.</p>
+    <p><img src="images/wp_theme_options10.jpg"></p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <h5><span class="step">Page setting</span></h5>
+    <p><strong>Show Page Comment</strong> - Show or not page comment on your page.</p>
+    <p><img src="images/wp_theme_options11.jpg"></p>
+  </div>
+</section>
+
+<section id="contact-form-settings">
+	<div class="document-content">
+   <h5><span class="step">Contact Forms Settings</span></h5>
+   <p>You can do step by step as image below to build contact form</p>
+   <p><img src="images/wp_contact_form1.jpg"></p>
+   <p><img src="images/wp_contact_form2.jpg"></p>
+   <p>You can visit <a href="https://wordpress.org/plugins/contact-form-7/" target="_blank">Contact Form 7 Plugin</a> to further details.</p>
+   <p>Or copy and paste content to <b>Form</b> field like this:</p>
+   <p>Example: Value Content for Contact form</p>
+   <p><textarea data-lang="html">
+   <div class="row">
+        <div class="col-sm-6 input">
+           [text* your-name class:input_field_line placeholder "Name *"]
+        </div>
+        <div class="col-sm-6 input">
+          [email* your-email class:input_field_line placeholder "Email *"]
+        </div>
+    </div>
+    
+    <div class="row">
+       <div class="col-sm-6 input">
+         [text your-subject class:input_field_line placeholder "Subject"] 
+      </div>
+       <div class="col-sm-6 input">
+           [text your-phone class:input_field_line placeholder "phone number"]
+        </div>
+    </div>
+
+    <div class="row">
+      <div class="col-sm-12 input">
+         [textarea your-message id:your-message x4 class:input_field_line placeholder "Message"]
+       </div>
+    </div>
+
+    <div class="row">
+       <div class="col-sm-12">
+         [submit class:button class:primary class:outline "SEND"]
+       </div>
+    </div> 
+   </textarea></p>
+</section>
+
+			<section id="mailchimp-setting">
+					<div class="document-content">
+          <h5><span class="step">Mail Chimp Settings</span></h5>
+					<p><strong>Step 1</strong> Go to <b>MailChimp for WP > MailChimp Settings</b></p>
+					<p><img src="images/wp_mailchimp1.png"></p>
+					<p><strong>Step 2</strong></p>
+					<p><img src="images/wp_mailchimp2.png"></p>
+					<p><strong>Step 3</strong></p>
+					<p><img src="images/wp_mailchimp3.png"></p>
+					<p><strong>Step 4</strong></p>
+					<p><img src="images/wp_mailchimp4.png"></p>
+					<p><strong>Step 5</strong></p>
+					<p><img src="images/wp_mailchimp5.png"></p>
+					<p><strong>Step 6</strong></p>
+					<p><img src="images/wp_mailchimp6.png"></p>
+			</section>
+
+      <section id="woocommerce">
+        <div class="document-content">
+         <h5><span class="step"> Set Up WooCommerce ( eShop )</span></h5>
+         <p>Pixi themes is 100% compatible with the WooCommerce plugin for WordPress.
+          It includes full design integration of the WooCommerce pages, shortcodes and widgets.</p>
+         <p>If you want to use Woocommerce you will have to install the plugin, to do so go to <strong> Plugins > Add New , search for Woocommerce.
+          The Plugin you need to install is WooCommerce - excelling eCommerce by WooThemes</strong> </p>
+         <p><img src="images/woocommerce1.png"></p>
+         <p>For full documentation visit the following websites:</p>
+         <ul>
+  					<li> <a href="http://www.woothemes.com/woocommerce/">WooCommerce Plugin Page</a></li>
+  					<li> <a href="http://docs.woothemes.com/documentation/plugins/woocommerce/woocommerce-user-guide/getting-started/">WooCommerce Documentation</a></li>
+  					<li> <a href="http://wordpress.org/support/plugin/woocommerce">WooCommerce Community Forums</a></li>
+  					<li> <a href="http://docs.woothemes.com/document/woocommerce-shortcodes/">WooCommerce Builtin Shortcodes</a></li>
+  				</ul>
+      </section>
+
+      <section id="update-theme">
+				<div class="document-content">
+          <h5><span class="step">Theme Update via WordPress</span></h5>
+          <p>Updating the theme via WordPress is very similar to the install process via WordPress.</p>
+          <p>Follow the steps below to update your theme via WordPress:</p>
+          <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+          <p><strong>Step 2</strong> - Go to Appearance > Themes.</p>
+          <p><strong>Step 3</strong> - Deactivate the Pixi Theme by simply activating a different theme. Once you activate a different theme, you can delete the Pixi theme.</p>
+          <p><strong>Step 4</strong> - Delete the Pixi Theme. Do not worry, your content will not be lost!</p>
+          <p><strong>Step 5</strong> - Then simply upload the new Pixi.zip” file in the Appearance > Themes section. Click on the Install Themes tab at the top and choose to upload the zip file. You have this step explained in section: Theme Installation via WordPress.</p>
+
+          <h5><span class="step">Theme Update via FTP</span></h5>
+          <p>Updating the theme via FTP is very similar to the install process via FTP.</p>
+          <p>Follow the steps below to update your theme via FTP:</p>
+          <p><strong>Step 1</strong> - Go to .../wp-content > themes location on your server using a FTP client and backup your "Pixi" theme folder by saving it to your computer, or you can choose to simply delete it. Your content will not be lost.</p>
+          <p><strong>Step 2</strong> - Download the new version of Pixi theme from your Themeforest and retrieve Pixi folder by unpacking the zip that you download from Themeforest and Pixi_(version.number).zip.</p>
+          <p><strong>Step 3</strong> - Then simply drag and drop the new "Pixi" theme folder into .../wp-content > themes location. Choose to “Replace” the current one if you did not delete it.</p>
+          <p><strong>Step 4</strong> - Log into your WordPress Dasrdoard, go to Appearance > Themes and activate the new Pixi theme.
+
+          <h2>Thank you for purchasing our theme</h2>
+          <p>If you have any questions that are beyond the scope of this documentation or have any troubles configuring your website applications with the above settings you can contact the MotivoWeb Support Team by signing up and submit a new topic. MotivoWeb Support Team will be glad to assist you.</p>
+          Please Send Email: <a href="mailto:suport@motivoweb.com">info@motivoweb.com</a></p>
+          <p><strong>Thanks so much for purchasing Pixi!</strong></p>
+
+        </div>
+			</section>
+</body>
+</html>

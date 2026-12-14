@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<html>
+<head lang="en">
+<meta charset="UTF-8">
+<title>MOGA - DOCUMENTATIONS</title>
+<link rel="stylesheet" href="css/prism.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/jquery.easing.js"></script>
+<script src="js/jquery.scrollTo.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/clipboard.min.js"></script>
+<script src="js/perfectscroll.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<div class="wrapper-left">
+  <div class="logo"> <img src="images/logo.svg" alt=""/> </div>
+  <div class="nav-wrapper">
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li> <a href="#installation">Installation</a>
+          <ul>
+            <li><a href="#theme-installation">Theme Installation</a></li>
+            <li><a href="#plugin-installation">Plugins Installation</a></li>
+            <li><a href="#wordPress-importer">Demo Content</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#home-page">Theme Setting Up</a>
+          <ul>
+            <li><a href="#home-page">Home Page</a></li>
+            <li><a href="#menu-setting">Menu Setup</a></li>
+            <li><a href="#one-page">Build OnePage</a></li>
+            <li><a href="#sidebar-widget">Sidebar & Widgets</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#use-page-builder">Pages Setting Up</a>
+          <ul>
+            <li><a href="#use-page-builder">Create Page</a></li>
+            <li><a href="#row-column">Config Row and Column</a></li>
+            <li><a href="#elements">Page Element</a></li>
+            <li><a href="#full-section">Create Full width Section</a></li>
+            <li><a href="#background-section">Set Background Section</a></li>
+            <li><a href="#building-homepage">Build HomePage</a></li>
+            <li><a href="#build-an-example">Example HomePage</a></li>
+            <li><a href="#page-options">Page Options</a></li>
+          </ul>
+        </li>
+
+       <li><a href="#blog">Blog</a></li>
+       <li><a href="#portfolio">Portfolio</a></li>
+       <li><a href="#team">Team</a></li>
+
+        <li><a href="#general-options">Theme Options</a>
+          <ul>
+            <li><a href="#general-options">General Options</a></li>
+            <li><a href="#color-options">Color Options</a></li>
+            <li><a href="#typography-options">Typography Options</a></li>
+            <li><a href="#logo-options">Logo Options</a></li>
+            <li><a href="#header-options">Header Options</a></li>
+            <li><a href="#main-menu-options">Main Menu Options</a></li>
+            <li><a href="#footer-options">Footer Options</a></li>
+            <li><a href="#title-bar-options">Title Bar Options</a></li>
+            <li><a href="#blog-options">Blog Options</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact-form-settings">Contact form 7</a></li>
+        <li><a href="#mailchimp-setting">MailChimp</a></li>
+        <li><a href="#woocommerce">WooCommerce</a></li>
+        <li><a href="#update-theme">Updates</a></li>
+      </ul>
+    </nav>
+  </div>
+  <footer> Copyright MOTIVOWEB 2018 </footer>
+</div>
+<div class="wrapper-right">
+<section id="introduction">
+  <h2>Moga - Multi-Purpose WordPress Theme</h2>
+  <ul>
+    <h5><span class="step">WORDPRESS VERSION</span></h5>
+    <p><strong>Moga</strong> is a creative wordPress theme , creative and professional, readily responsive WordPress multipurpose website theme.
+         Whoever you are, whatever business you are doing, Moga is the right one for you!</p>
+    <li>By: MOTIVOWEB</li>
+    <li><a href="https://themeforest.net/user/motivoweb">https://themeforest.net/user/motivoweb</a></li>
+    <li>Email: <a href="mailto:info@motivoweb.com">support@motivoweb.com</a></li>
+  </ul>
+  <p class="thank-you">Thank you for purchasing our theme. If you have any questions that are beyond the scope of this documentation, please feel free to contact us via email. Thanks so much!</p>
+
+  <h5><span class="step">Files Included</span></h5>
+  <div class="content">
+    <ul class="files-included">
+        <li>Moga WordPress Theme</li>
+        <li>Child Theme</li>
+        <li>Theme Documentation</li>
+        <li>Plugins (included Visual Composer and Revolution Slider plugins)</li>
+     </ul>
+  </div>
+
+  <h5><span class="step">Code navigation</span></h5>
+  <div class="content">
+    <p> Moga includes other folders. Please see explanation below for more details: </p>
+    <ul class="display-table">
+      <li><strong>assets</strong>: Store sass , js, resource default and another plugin for theme. Besides include file for demo data. </li>
+      <li><strong>framework</strong>: Store all functions</li>
+      <li><strong>languages</strong>: Store .pot for translate to another language</li>
+      <li><strong>vc_templates</strong>: Store template that override visual composer</li>
+    </ul>
+  </div>
+</section>
+<section id="theme-installation">
+	<h5><span class="step">Download Moga Theme</span></h5>
+  <div class="content">
+    <p>Get the <strong>Moga</strong> Theme installation package from your account(after login on Themeforest.net) at <a href="http://themeforest.net/downloads">downloads page</a> and save it to your computer. </p>
+    <p><img src="images/wp_downloads.png" alt="dashboard" class="img-center"></p>
+  </div>
+  <div class="content">
+    <h5><span class="step">Installation via Wordpress</span></h5>
+    <p><strong>Step 1</strong> - Login to your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Go to Appearance > Themes. Click Add new button, located at the top of the screen or Add New theme ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Click on Upload button at the top of the screen.</p>
+    <p><strong>Step 4</strong> - Choose moga.zip.</p>
+    <p><strong>Step 5</strong> - Wait while the theme is uploaded and installed then activate the theme.</p>
+    <p><img src="images/wp_upload.jpg" alt="dashboard" class="img-center"></p>
+
+    <h5><span class="step">Installation via FTP</span></h5>
+    <p><strong>Step 1</strong> - Log into your Hosting server using an FTP client (like FileZilla or WinSCP).</p>
+    <p><strong>Step 2</strong> - Locate <strong>moga.zip</strong> that you found in your ThemeForest Package and unzip it somewhere on your hard drive. Once it is unzipped it will look like a folder named Moga with all theme files in it.</p>
+    <p><strong>Step 3</strong> - Locate your Wordpress installation and upload the theme directory Moga (you unzipped in the previous step) into <i>../wp-content/themes/</i> in your Wordpress installation.</p>
+    <p><strong>Step 4</strong> - Click on the Activate button to activate Moga. Congratulations, you have now activated Moga successfully! You can now proceed with Moga Plugin Installation.</p>
+  </div>
+</section>
+<section id="plugin-installation">
+  <h5><span class="step">Install Moga Required Plugins</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - After activating the theme a notice should appear on the top of the screen, click on begin installing plugins ( see screenshots below ).</p>
+    <p><strong>Step 2</strong> - Select all the plugin,change Bulk Actions drop to Install then click apply ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Congratulation you are ready to use Moga, check the First Steps part of our documentation to see what you may want to do before starting to edit your WordPress Site.</p>
+    <p><img class="img-center" src="images/wp_install_plugins.jpg" alt="active all required plugins"></p>
+  </div>
+</section>
+<section id="wordPress-importer">
+  <h5><span class="step">WordPress Importer</span></h5>
+  <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+  <p><strong>Step 2</strong> - Go to Tools > Import. Then click on WordPress ( bottom of the list ).</p>
+  <p><strong>Step 3</strong> - A window should appear click the Install now button which is on bottom right. </p>
+  <p><strong>Step 4</strong> - Click Activate plugin & Run Importer. Then choose the <strong>content.xml</strong> file and click upload file and import Do not interrupt/cancel the import process!</p>
+  <p><strong>Step 5</strong> - Done! But you still need to set the Menu, Homepage.</p>
+  <p><img class="img-center" src="images/wp_import_demo.jpg" alt="import demo"></p>
+
+   <h5><span class="step">Theme Options Importer</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Import/Export and import theme options.</p>
+   <p><img class="img-center" src="images/wp_import_demo2.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Widget Importer</span></h5>
+    <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Install plugin Widget Importer & Exporter.</p>
+    <p><strong>Step 3</strong> - Go to Tools > Widget Importer/Exporter and import widget.</p>
+    <p><img class="img-center" src="images/wp_import_demo3.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Revolution Importer</span></h5>
+    <p><strong>Step 1</strong> - Go to "Revolution Slider"</p>
+    <p><strong>Step 2</strong> - Click "Import Slider" button</p>
+    <p><strong>Step 3</strong> - When a popup appear, click "Browse" and select one of zip sliders(these files include in main file downloaded) file.</p>
+    <p><strong>Step 4</strong> - Click "Import Slider" button to start import the selected slider</p>
+    <p>Repeat the steps to import all</p>
+    <p><img class="img-center" src="images/wp_import_demo4.jpg" alt="import demo"></p>
+</section>
+
+<section id="use-page-builder">
+  <div class="content">
+    <h2>Use Page Builder</h2>
+    <h5><span class="step">Creat a new page with page builder</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel.</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Click on Backend Editor.</p>
+    <p><img class="img-center" src="images/wp_page_builder1.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Add and modify Row Layout</h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder2.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder3.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon) to Edit the Row element ( in our example we use row with 3 columns filled with text block ) </p>
+    <p><img class="img-center" src="images/wp_page_builder4.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - To change the Row layout ( number of columns ) you need to click the second Icon from the left then select a layout or custom to make your own </p>
+    <p><img class="img-center" src="images/wp_page_builder5.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Edit Element</span></h5>
+    <p><strong>Pencil Icon</strong> - To Edit Row, Column or Module you need to click the Pencil icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder6.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Duplicate Element</span></h5>
+    <p><strong>Pages Icon</strong> - To Duplicate Row or Module you need to click the Pages icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder7.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Remove Element</span></h5>
+    <p><strong>Trash Box Icon</strong> - To Remove Row, Column or Module you need to click the Trash Box icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder8.jpg" alt="page builder"></p>
+
+    <h5><span class="step">About Row / Column / Custom heading / Text Block Design options</h5>
+    <p><strong>Design Options</strong> - When you edit row / column / custom heading / text block module, you can edit the design options.</p>
+    <p><img class="img-center" src="images/wp_page_builder9.jpg" alt="page builder"></p>
+    <p>Row / Custom Heading / Text Block element have a default Bottom Margin of 35 pixel, you may want to set it to 0 if you don't want to have bottom space.</p>
+    <p><img class="img-center" src="images/wp_page_builder10.jpg" alt="page builder"></p>
+    <p>It is Good to add bottom Padding to your Column, so they will looks good on mobile</p>
+    <p><img class="img-center" src="images/wp_page_builder11.jpg" alt="page builder"></p>
+    <p>Left and Right Margin should NEVER be modified, please left blank</p>
+    <p><img class="img-center" src="images/wp_page_builder12.jpg" alt="page builder"></p>
+  </div>
+</section>
+<section id="row-column">
+  <h5><span class="step">Configure row / column</span></h5>
+  <div class="content">
+    <p> Content management is a breeze with Fortuna and it requires absolutely no coding skills. Using a highly customized version of the Visual Composer plugin the theme offers a user friendly Drag'n'Drop interface for easy page creation and editing. Follow these simple steps to create a Page with Moga: </p>
+    <p><strong>Step 1</strong> - Go to <b>Pages > Add new</b> in your Dashboard. Add a Title to your Page (top field).</p>
+    <p><strong>Step 2</strong> - Switch to <b>Backend Editor</b> if you are currently under Classic Mode (button below Title field).</p>
+    <p><strong>Step 3</strong> - Start adding page content by clicking on the Plus button or <b>Add Element</b>.</p>
+    <p><img src="images/wp_page_builder21.jpg" alt=""/></p>
+    <p><strong>Step 4</strong>The <b>Add Element</b> Popup appears, click on the first element in order to add a new <b>Row</b> to your page. A Row is a main building block of a page, you can split your Rows into Columns, place various elements into your rows, set Row Backgrounds, effects etc.</p>
+    <p><img src="images/wp_page_builder14.jpg" alt=""/></p>
+    <p><strong>Step 5</strong> - Once you have the new Row added to your page you can split that Row into Columns in order to organize elements nicely in it. Once you split your Row into column you can start adding different Page Elements into your columns. If you want to edit your Row/Column Settings click on the small Pen icon (top right corner of the Row/Column). You can also Duplicate your Row with the Icon (duplicate icon) next to it or Remove the Row/Column with the icon to the right (trash bin icon).</p>
+    <p><img src="images/wp_page_builder22.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="elements">
+  <h5><span class="step">Add / Edit Page Elements</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - Click on one of the Plus Icons within the column you want to add a new element to.</p>
+    <p><img src="images/wp_page_builder25.jpg" alt=""/></p>
+    <p><strong>Step 2</strong> - The Page Elements dialog will appear, click on the element you want to add to your Column/Row.</p>
+    <p><img src="images/wp_page_builder26.jpg" alt=""/></p>
+    <p><strong>Step 3</strong>- The Element Settings Dialog of the Element you are adding appears. Customize your element anyway you want, then click <b>Save</b>.</p>
+    <p><strong>Step 4</strong> - Your element is now in the Column you added it to. Once you hover your newly added element you will see a small popup that let's you manage it. You can do the following with your elements:</p>
+    <p><b>Move</b> - Drag your element via the Direction Icon to move it around within the Column,Row or Page.</p>
+    <p><b>Edit</b> - Click on the Pen Icon to edit your Element's properties.</p>
+    <p><b>Clone</b> - Click on the Copy Icon to duplicate your Element.</p>
+    <p><b>Delete</b> - Click on the Trash Bin Icon to remove your Element.</p>
+    <p><img src="images/wp_page_builder27.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="full-section">
+  <div class="content">
+    <h5><span class="step">Create Full width Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder13.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> -Click on the Edit This Row (pencil icon)</p>
+    <p><img class="img-center" src="images/wp_page_builder15.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - Change the Type setting to Full width content then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder16.jpg" alt="page builder"></p>
+  </div>
+</section>
+<section id="background-section">
+  <div class="content">
+      <h5><span class="step">Set Fixed Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Update or Publish your page and you should now have a section with background fixed</p>
+
+      <h5><span class="step">Parallax Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Add parallax type background for row (Note: If no image is specified, parallax will use background image from Design Options).</p>
+      <p><img class="img-center" src="images/wp_page_builder19.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with parallax background</p>
+
+      <h5><span class="step">Video Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - If checked, video will be used as row background.</p>
+      <p><img class="img-center" src="images/wp_page_builder20.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - You can edit the Design options ( remove margin and add padding "optional" ) and then Saves Changes and Update / Publish your page. You should now have a Full width Section with Video</p>
+    </div>
+  </section>
+
+  <section id="home-page">
+    <div class="document-content">
+      <h5><span class="step">Setting a static page as Home</span></h5>
+        <p>If you installed <strong>Moga Demo Data,</strong> you don’t need to create a new Home Page,
+          you just need to choose from the list Home Pages that were automatically created from the demo content, following these steps:</p>
+          <ul>
+			  <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+			  <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+			  <li>Choose any homepage as you want... from the dropdown for Front page</li>
+			  <li>Click <strong>Save Changes</strong></li>
+          </ul>
+          <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+          <p><strong>Save all your changes!</strong></p>
+    </div>
+  </section>
+  
+  <section id="menu-setting">
+    <div class="document-content">
+         <h5><span class="step">Creating your menu</span></h5>
+         <p><strong>Step 1</strong> - Login to the WordPress Dasrdoard.</p>
+         <p><strong>Step 2</strong> - From the 'Appearance' menu on the left-hand side of the Dasrdoard, select the 'Menus' option to bring up the Menu Editor.</p>
+         <p><img class="img-center" src="images/wp_mega_menu1.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select Create a new menu at the top of the page.</p>
+         <p><strong>Step 4</strong> - Enter a name for your new menu in the Menu Name box.</p>
+         <p><strong>Step 5</strong> - Click the Create Menu button.</p>
+         <p>Your menu is now defined, and you can now add pages to it (steps below).</p>
+
+         <h5><span class="step">Adding pages to your menu</span></h5>
+         <p>The Screen Options allow you to choose which items you can use to add to a menu. Certain items, like Posts are hidden by default. The Screen Options are located in the top right corner of your WordPress Dasrdoard.</p>
+         <p><strong>Step 1</strong> - Locate the pane entitled Pages.
+         <p><strong>Step 2</strong> - Within this pane, select the View All link to bring up a list of all the currently published Pages on your site.
+         <p><img class="img-center" src="images/wp_mega_menu2.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select the Pages that you want to add by clicking the checkbox next to each Page's title.
+         <p><strong>Step 4</strong> - Click the Add to Menu button located at the bottom of this pane to add your selection(s) to the menu that you created in the previous step.</p>
+         <p><strong>Step 5</strong> - Click the Save Menu button once you've added all the menu items you want.</p>
+         <p>Your custom menu has now been saved.</p>
+
+         <h5><span class="step">Assigning a Menu to a Location</span></h5>
+         <p>Once you've created a menu and filled it with items, it's time to assign it to one of the theme pre-defined locations.</p>
+         <p><strong>Step 1</strong> - Go to Appearance > Menus and click Manage Locations.</p>
+         <p><strong>Step 2</strong> - Assign each Theme Location with a menu. You can assign menus to multiple Theme Locations.</p>
+         <p><strong>Step 3</strong> - Click the Save Changes button.</p>
+         <p><img class="img-center" src="images/wp_mega_menu3.jpg" alt="mega menu"></p>
+         <h5><span class="step">Mega Menu</span></h5>
+         <p>Moga features Mega Menus. The mega menus are available only for top level navigations items only in "Main Menu" area.</p>
+         <p>Follow the steps below to create a mega menu:</p>
+         <p><strong>Step 1</strong> - Add a an item to the menu editor. This has to be a top level item!</p>
+         <p><strong>Step 2</strong> - Click on arrow icon in the top right-hand and exapnd.</p>
+         <p><strong>Step 3</strong> - Seclect the columns number you want to use (from 2 to 4) in Submenu Type.</p>
+         <p><img class="img-center" src="images/wp_mega_menu4.jpg" alt="mega menu"></p>
+         <p><strong>Step 4</strong> - Now, you need to add child menu items, which will represent columns in the mega menu.</p>
+         <p>First level of child items will represent Titles in each of 3 columns.</p>
+         <p>Add 3 sub child menu items, like on the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu5.jpg" alt="mega menu"></p>
+         <p><strong>Step 5</strong> - Now, add child items to each of those columns. This will represent your actual sub-menu pages. Take a look at the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu6.jpg" alt="mega menu"></p>
+         <p>The menu dropdown should now look something like this :</p>
+         <p><img class="img-center" src="images/wp_mega_menu7.jpg" alt="mega menu"></p>
+         <p><strong>Step 6</strong> - If you want to Remove the Titles (First Column, Second Column Third Column) Go back to the Mega menu setting and check Hide Mega Menu heading.</p>
+         <p><strong>Step 7</strong> - Enter class icon FontAwesome for icon input. Ex: fa fa-heart.</p>
+         <p><img class="img-center" src="images/wp_mega_menu8.jpg" alt="mega menu"></p>
+         <p><strong>Step 8</strong> - DropDown menu align with Dropdown Type select(Alignleft, Alignright, Aligncenter, Fullwith).</p>
+         <p><img class="img-center" src="images/wp_mega_menu9.jpg" alt="mega menu"></p>
+		 <p><strong>Step 9</strong> - Choose image for DropDown menu Background Image.</p>
+         <p><img class="img-center" src="images/wp_mega_menu10.jpg" alt="mega menu"></p>
+    </div>
+  </section>
+  
+  
+  <section id="one-page">
+    <div class="document-content">
+      <h5><span class="step">Building OnePage</span></h5>
+      <p>Home OnePage aims to focus the user's attention to the content that they want. When you choose an item on Main Menu of OnePage, it immediately navigates to the section that you've chosen</p>
+      <ul>
+        <li><b>OnePage</b> style was used for <a href="http://motivoweb.com/Moga">Home Version 01</a> Demo</li>
+      </ul>
+      <p>If you want to build your Home OnePage please consult our guide below:</p>
+      <p><strong>Step 1</strong> - You just have to create a Menu with Links as items.</p>
+      <p><img src="images/wp-one-page1.jpg"></p>
+      <p><strong>Step 2</strong> - Go to your homepage, anywhere you want the menu item to navigate to section, please edit row by Visual Composer and type id on field: Row ID</p>
+      <p><img src="images/wp-one-page2.jpg"></p>
+    </div>
+  </section>
+
+<section id="sidebar-widget">
+  <div class="document-content">
+      <h5><span class="step">Sidebars and Widgets</span></h5>
+      <p>theme comes with Custom widget created specially for the theme.</p>
+      <p>To set the Widget go to Appearance > Widgets.</p>
+      <p><img src="images/wp-sidebar-widgets1.jpg"></p>
+      <p><img src="images/wp-sidebar-widgets2.jpg"></p>
+  </div>
+</section>
+
+<section id="building-homepage">
+<h5><span class="step">Building Hompage</span></h5>
+<div class="document-content">
+<p>Now you can start fiddling with <strong>Visual Composer</strong> to build your home page with any design that you like.</p>
+<p>In case you don't have time for experience with it, you can switch to <strong>Classic Mode</strong> and use one of the shortcode sets provided below to build your frontshop based on one of the pre-made home page we offer.</p>
+<p>To create a page similar to Homepage in our the demo, choose the <b>Classic Mode</b> and switch to the <b>Text</b> tab, then paste this code into the content of your page:</p>
+<ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home1">AGENCY HOME 1</a></li>
+  <li><a data-toggle="tab" href="#home2">AGENCY HOME 2</a></li>
+  <li><a data-toggle="tab" href="#home3">AGENCY HOME 3</a></li>
+  <li><a data-toggle="tab" href="#home4">BUSINESS HOME 1</a></li>
+  <li><a data-toggle="tab" href="#home5">BUSINESS HOME 2</a></li>
+  <li><a data-toggle="tab" href="#home6">BUSINESS HOME 3</a></li>
+  <li><a data-toggle="tab" href="#home7">FREELANCER HOME</a></li>
+  <li><a data-toggle="tab" href="#home8">VCARD HOME</a></li>
+  <li><a data-toggle="tab" href="#home9">VIDEO HOME</a></li>
+  <li><a data-toggle="tab" href="#home10">MOBILE APP</a></li>
+  <li><a data-toggle="tab" href="#home11">PORTFOLIO HOME</a></li>
+  <li><a data-toggle="tab" href="#home12">PARALLAX HOME</a></li>
+  <li><a data-toggle="tab" href="#home13">SHOP HOME</a></li>
+  <li><a data-toggle="tab" href="#home14">BLOG HOME</a></li>
+
+</ul>
+<div class="tab-content">
+
+<div id="home1" class="tab-pane fade in active">
+  <h7><strong><a href="http://www.motivoweb.com/moga/demo/home/business">AGENCY HOME 1</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+[vc_row full_width="stretch_row_content"][vc_column][rev_slider_vc alias="agency-home-1"][/vc_column][/vc_row][vc_row el_id="about" css=".vc_custom_1513900317768{padding-top: 90px !important;padding-bottom: 60px !important;}"][vc_column el_class="container-border"][vc_row_inner][vc_column_inner][title_box title="About Us" subtitle="Be with Moga" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: center; padding: 0 25%;">Our strategists will help you set an objective and choose your tools, developing a plan that is custom-built for your business.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box number_step="01" title="Advice and guides" animation_css="wow fadeInUp" animation_delay="0.2s" style="style4" moga_template="moga_services-style4.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box number_step="02" title="Great Solutions" animation_css="wow fadeInUp" animation_delay="0.3s" style="style4" moga_template="moga_services-style4.jpg"]experience, accountability and innovation all of which is reflected in the quality of our results.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box number_step="03" title="Innovative Solutions" animation_css="wow fadeInUp" animation_delay="0.4s" style="style4" moga_template="moga_services-style4.jpg"]Experience, accountability and innovation all of which is reflected in the quality of our results.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1513896871488{margin-top: 60px !important;}"][vc_column_inner][image_carousel images="3395,3394,3393,3392,3391,3407"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514417016249{padding-top: 120px !important;padding-bottom: 120px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/parallax12.png?id=3826) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column el_class="container-border"][vc_row_inner][vc_column_inner][title_box title="Our skills" subtitle="WHAT WE DO" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: center; padding: 0 25%;">Our goal is simple, to make things that people care about. We were founded on this principle and we will always be committed to it.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box title="Advice and guides" link="#" animation_css="wow fadeInUp" animation_delay="0.2s" style="style4" moga_template="moga_services-style6.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box title="Great Solutions" link="#" animation_css="wow fadeInUp" animation_delay="0.3s" style="style4" moga_template="moga_services-style6.jpg"]experience, accountability and innovation all of which is reflected in the quality of our results.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box title="Innovative Solutions" link="#" animation_css="wow fadeInUp" animation_delay="0.4s" style="style4" moga_template="moga_services-style6.jpg"]Experience, accountability and innovation all of which is reflected in the quality of our results.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514410632081{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-dark white_txt"][vc_column css_animation="none" width="2/3"][title_box title="Our history" subtitle="Who we are working" position="text-left" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="padding-right: 20%;">After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience. Rounding up a bunch of specific designs and talking about the merits of each is the perfect way to find common ground.</p>
+[/vc_column_text][/vc_column][vc_column width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Development%22%2C%22value%22%3A%2260%22%7D%2C%7B%22label%22%3A%22Web%20Design%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22UI%20%24%20UX%20%22%2C%22value%22%3A%2290%22%7D%2C%7B%22label%22%3A%22Marketing%20%22%2C%22value%22%3A%2250%22%7D%5D" el_class="bt-progress-style2" units="%"][/vc_column][/vc_row][vc_row full_width="stretch_row_content" css=".vc_custom_1514412544248{margin-bottom: 0px !important;padding-top: 120px !important;}"][vc_column css_animation="none"][title_box title="Portfolio" subtitle="OUR WORKS" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: center; padding: 0 25%;">Moga is not just about graphic design; We do live art, illustration, web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process and results.</p>
+[/vc_column_text][portfolio_grid posts_per_page="10" column="col-5" margin="0"][/vc_column][/vc_row][vc_row el_class="bg-grey" css=".vc_custom_1514420305679{padding-top: 120px !important;}"][vc_column width="1/2" css=".vc_custom_1515947472673{padding-bottom: 90px !important;}"][title_box title="Best Solutions" subtitle="PRINCIPLE" position="text-left" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1514417212294{padding-bottom: 0px !important;}"]Moga is designed for mobile screens and is fully responsive. It embraces the latest solutions to make your business website look crisp, well-designed and professional on all devices. While all elements are re-scalable to look sharp by default, you’ll also have the option to control your image resolutions in all post types![/vc_column_text][button text="Read More" color="gradient" hr_style="slide" position="text-left"][/vc_column][vc_column css_animation="fadeInRight" width="1/2" offset="vc_hidden-sm vc_hidden-xs"][vc_single_image image="4352" img_size="full"][/vc_column][/vc_row][vc_row css=".vc_custom_1514420213174{padding-top: 60px !important;padding-bottom: 60px !important;}" el_class="bg-dark"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up title="Clients" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-portfolio" number="43" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Designers" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-headphones" number="92" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Coffee" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-study" number="78" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Clients" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-portfolio" number="43" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514411844630{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-grey"][vc_column][title_box title="OUR TEAM" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1513702542358{padding-bottom: 0px !important;}"]
+<p style="text-align: center; padding: 0 25%;">We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner][team_carousel loop="true" autoplay="true" nav="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" el_class="bg-dark"][vc_column width="1/2" css=".vc_custom_1514450346330{padding-top: 90px !important;padding-right: 10% !important;padding-bottom: 90px !important;padding-left: 25% !important;}"][title_box title="Moga Theme" subtitle="WORDPRESS" position="text-left" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1514450194309{padding-bottom: 0px !important;}"]Our goal is simple, to make things that people care about. We were founded on this principle and we will always be commited to it.
+
+[/vc_column_text][service_box icon="linecons" icon_linecons="vc_li vc_li-study" title="Visual Page Builder" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style1.jpg"]Well documented, full installation and configuration guide included with Moga. Step by step &amp; easy to follow[/service_box][service_box icon="linecons" icon_linecons="vc_li vc_li-heart" title="Made with love" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]With detailed documentation, a theme installation video guide, free Updates and dedicated support in Ticket System[/service_box][/vc_column][vc_column width="1/2" css=".vc_custom_1514450337226{padding-top: 310px !important;padding-bottom: 310px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/parallax13.png?id=3845) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][/vc_column][/vc_row][vc_row css=".vc_custom_1506345855967{padding-top: 80px !important;padding-bottom: 80px !important;}" el_id="pricing" el_class="bg-grey"][vc_column][vc_row_inner el_class="bg-grey"][vc_column_inner width="1/3" css=".vc_custom_1506353295751{padding-top: 50px !important;}"][title_box title="OUR PRICES" subtitle="choose one now" position="text-left" moga_template="moga_heading-style1.jpg"][vc_column_text]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us, collaboration is central to we do.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Business" price="$49 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" button_label="BUY NOW" animation_css="wow fadeInUp" animation_delay="0.2s" el_class="pricing-best wow FlipInY depth" icon="fa fa-diamond"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Commerce" price="$79 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" button_label="BUY NOW" animation_css="wow fadeInUp" animation_delay="0.3s" el_class="wow FlipInY " icon="fa fa-gift"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1506353246173{padding-top: 120px !important;padding-bottom: 60px !important;background-color: #ffffff !important;}" el_class="bg-grey"][vc_column][title_box title="TESTIMONIALS" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1513706327148{padding-bottom: 0px !important;}"]
+<p style="text-align: center; padding: 0 25%;">Our goal is simple, to make things that people care about. We were founded on this principle and we will always be committed to it.</p>
+[/vc_column_text][testimonial_carousel tpl="tpl2" col_lg="1" col_md="1" col_sm="1" col_xs="1" item_space="15" loop="true" autoplay="true" dots_position="dots-bottom"][/vc_column][/vc_row][vc_row full_width="stretch_row_content" el_class="bg-grey" css=".vc_custom_1513703264209{margin-bottom: 0px !important;}"][vc_column][instagram title_insta="Follow Us" username_insta="nordikspace" count_img="6" style="col-md-2"][/vc_column][/vc_row]
+	</textarea>
+  </p>
+</div>
+
+<div id="home2" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/agency_home2/">AGENCY HOME 2</a></strong></h7>
+  <p>
+    <textarea data-lang="html">[vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1495738640766{margin-bottom: 0px !important;}"][vc_column css=".vc_custom_1495738623177{margin-bottom: 0px !important;}"][rev_slider_vc alias="agency-home-2"][/vc_column][/vc_row][vc_row css=".vc_custom_1506547320928{margin-top: -140px !important;}"][vc_column css_animation="none" el_class="container-border"][vc_row_inner el_class="bg-gradient border-radius white_txt" css=".vc_custom_1513948423086{padding-top: 60px !important;padding-right: 30px !important;padding-bottom: 60px !important;padding-left: 30px !important;}"][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-circle-compass" title="CUSTOMER SERVICE" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-piechart" title="VISUAL PAGE BUILDER" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-strategy" title="POWERFUL OPTIONS" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514979984333{padding-top: 90px !important;padding-bottom: 90px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2018/01/shap-bg.png?id=4088) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: contain !important;}"][vc_column][vc_row_inner][vc_column_inner][title_box title="SERVICES" position="text-left" style_title="title-section_sec" moga_template="moga_heading-style2.jpg"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][vc_column_text]
+
+Moga is not just about graphic design, it’s more than that. We offer integral communication services, and we’re responsible for our process and results. We thank each client and their projects.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3" offset="vc_hidden-xs"][list list="%5B%7B%22list_item%22%3A%22User%20Experience%20Design%22%7D%2C%7B%22list_item%22%3A%22Concept%20development%22%7D%2C%7B%22list_item%22%3A%22Web%20Applications%22%7D%2C%7B%22list_item%22%3A%22Online%20advertising%20strategy%22%7D%2C%7B%22list_item%22%3A%22iPhone%20%26%20Android%20Apps%22%7D%2C%7B%22list_item%22%3A%22User%20testing%20%26%20research%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/3"][list list="%5B%7B%22list_item%22%3A%22User%20testing%20%26%20research%22%7D%2C%7B%22list_item%22%3A%22User%20Experience%20Design%22%7D%2C%7B%22list_item%22%3A%22Online%20advertising%20strategy%22%7D%2C%7B%22list_item%22%3A%22Web%20Applications%22%7D%2C%7B%22list_item%22%3A%22Concept%20development%22%7D%2C%7B%22list_item%22%3A%22iPhone%20%26%20Android%20Apps%22%7D%5D"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-rocket" title="About Company" animation_css="wow fadeInUp" animation_delay="0.2s" style="style5" moga_template="moga_services-style5.jpg"]We craft beautiful and unique digital experiences. With more than 10 years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed![/service_box][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1506463220177{margin-top: 40px !important;}"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="Our Mission" animation_css="wow fadeInUp" animation_delay="0.3s" style="style5" moga_template="moga_services-style5.jpg"]We craft beautiful and unique digital experiences. With more than 10 years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed![/service_box][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1506463229276{margin-top: 80px !important;}"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-headphones" title="OUR SERVICES" animation_css="wow fadeInUp" animation_delay="0.4s" style="style5" moga_template="moga_services-style5.jpg"]We craft beautiful and unique digital experiences. With more than 10 years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed![/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1513985242248{margin-bottom: 0px !important;padding-top: 90px !important;padding-bottom: 0px !important;}" el_class="bg-gradient white_txt"][vc_column css=".vc_custom_1506547009216{margin-bottom: 0px !important;padding-bottom: 0px !important;}"][title_box title="PORTFOLIO" style_title="title-section_sec" style_separator="separator_third" moga_template="moga_heading-style2.jpg"][vc_column_text css=".vc_custom_1515952557259{margin-bottom: 0px !important;padding-right: 10% !important;padding-left: 10% !important;}"]
+<p style="text-align: center; padding: 0 20%;">Moga is not just about graphic design; We do live art, illustration, web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process and results.</p>
+[/vc_column_text][portfolio_grid tpl="grid2" posts_per_page="10" column="col-5" margin="0"][/vc_column][/vc_row][vc_row css=".vc_custom_1514040574001{padding-top: 90px !important;padding-bottom: 90px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/shap-bg-2.png?id=3601) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: contain !important;}"][vc_column][title_box title="PRICING PACKAGES" style_title="title-section_sec" style_separator="separator_third" moga_template="moga_heading-style2.jpg"][vc_column_text css=".vc_custom_1506464494925{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center; padding: 0 20%;">We allow you to start without having to worry about making a mistake, as we use our outstanding experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Business" price="$49 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="wow flipInY"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Business" price="$69 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="pricing-best depth wow flipInY"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Business" price="$89 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="wow flipInY"][/vc_column_inner][vc_column_inner width="1/4" offset="vc_col-xs-12"][Package_box style="style2" title="Business" price="$99 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" el_class="wow flipInY"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1506693770276{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][title_box title="PRICING PACKAGES" style_title="title-section_sec" style_separator="separator_third" moga_template="moga_heading-style2.jpg"][vc_column_text css=".vc_custom_1506464494925{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center; padding: 0 20%;">We allow you to start without having to worry about making a mistake, as we use our outstanding experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner][blog columns="3" animation_css="wow fadeInUp" animation_delay="0.3s" posts_per_page="3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1506705661666{padding-top: 120px !important;}" el_class="bg-size"][vc_column width="1/4" css=".vc_custom_1507225433299{padding-top: 90px !important;}"][title_box title="Our Team" position="text-left" style_title="title-section_sec" style_separator="separator_third" moga_template="moga_heading-style2.jpg"][vc_column_text]We craft unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed![/vc_column_text][button text="Read More" link="#" color="gradient" hr_style="slide" position="text-left"][/vc_column][vc_column width="3/4"][team tpl="tpl2" columns="3" animation_css="wow fadeIn" animation_delay="0.3s" el_class="no-padding margin-zigzag" posts_per_page="3"][/vc_column][/vc_row][vc_row css=".vc_custom_1506696753105{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column css_animation="none"][image_carousel images="3395,3394,3407,3391,3392,3393" image_size="thumbnail" col_lg="5" item_space="30" loop="true" autoplay="true"][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home3" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/agency_home3">AGENCY HOME 3</a></strong></h7>
+  <p>
+    <textarea data-lang="html">[vc_row full_width="stretch_row_content" el_id="home"][vc_column][rev_slider_vc alias="ageny-home-3"][/vc_column][/vc_row][vc_row css=".vc_custom_1515494869783{margin-top: -140px !important;}" el_id="about"][vc_column css_animation="none" el_class="container-border"][vc_row_inner el_class="box-shadow border-radius z-index2" css=".vc_custom_1507293329964{padding-top: 40px !important;padding-right: 30px !important;padding-bottom: 30px !important;padding-left: 30px !important;background-color: #ffffff !important;}"][vc_column_inner width="1/3" css=".vc_custom_1507293251421{padding-top: 0px !important;}"][service_box icon="linecons" icon_linecons="vc_li vc_li-megaphone" title="CUSTOMER SERVICE" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1507293270713{padding-top: 0px !important;}"][service_box icon="linecons" icon_linecons="vc_li vc_li-vallet" title="VISUAL PAGE BUILDER" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1507293276507{padding-top: 0px !important;}"][service_box icon="linecons" icon_linecons="vc_li vc_li-study" title="POWERFUL OPTIONS" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3741" css=".vc_custom_1515494899412{padding-top: 120px !important;padding-bottom: 120px !important;}" el_id="services"][vc_column][vc_row_inner][vc_column_inner width="1/4"][vc_column_text]
+<h6 class="color-main"><strong>Why choose us?</strong></h6>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="3/4"][vc_column_text css=".vc_custom_1514205279784{padding-right: 15% !important;}"]Once you follow a collection, all of its stamps show up in your feed. Follow cool collections and discover extraordinary publications from the world’s top creators or stories from your friends.[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-paint-bucket" title="Featured On Envato" animation_css="wow fadeInUp" animation_delay="0.2s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-medal" title="Secure and Reliable" animation_css="wow fadeInUp" animation_delay="0.3s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-diamond" title="Optimized Performance" animation_css="wow fadeInUp" animation_delay="0.4s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514206454333{padding-top: 15px !important;}"][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-star" title="Secure and Reliable" animation_css="wow fadeInUp" animation_delay="0.5s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="Live Customizer" animation_css="wow fadeInUp" animation_delay="0.5s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-unlock" title="Unlimited Layouts" animation_css="wow fadeInUp" animation_delay="0.6s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514204607321{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1506790293637{padding-top: 30px !important;padding-right: 60px !important;}"][vc_column_text css_animation="fadeInUp"]
+<h6><strong>It’s time for you to <span class="color-main">control every aspect</span> of your business</strong></h6>
+After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience. Rounding up a bunch of specific designs and talking about the merits of each is the perfect way to find common ground.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1506786652042{padding-left: 60px !important;}"][vc_progress_bar values="%5B%7B%22label%22%3A%22DEVELOPMENT%22%2C%22value%22%3A%2290%22%7D%2C%7B%22label%22%3A%22DESIGN%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22MARKETING%22%2C%22value%22%3A%2260%22%7D%2C%7B%22label%22%3A%22USER%20EXPERIENCE%22%2C%22value%22%3A%2270%22%7D%5D" el_class="bt-progress-style1" units="%"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1515494926945{margin-bottom: 0px !important;padding-top: 120px !important;padding-bottom: 120px !important;}" el_id="portifolio"][vc_column css=".vc_custom_1506547009216{margin-bottom: 0px !important;padding-bottom: 0px !important;}"][title_box title="PORTFOLIO" style_title="title-section_third" style_separator="separator_third" moga_template="moga_heading-style3.jpg"][vc_column_text css=".vc_custom_1506780754296{margin-bottom: 0px !important;padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">Moga is not just about graphic design; We do live art, illustration, web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process and results.</p>
+[/vc_column_text][portfolio_grid tpl="grid3" posts_per_page="8" column="col-4" animation_css="wow fadeInUp" animation_delay="0.3s" orderby="title" order="ASC"][/vc_column][/vc_row][vc_row css=".vc_custom_1515494979683{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-grey" el_id="blog"][vc_column][vc_row_inner][vc_column_inner][blog_carousel tpl="tpl3" col_lg="3" loop="true" autoplay="true" dots="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514207121755{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="Our Team" style_title="title-section_third" style_separator="separator_third" moga_template="moga_heading-style3.jpg"][vc_column_text css=".vc_custom_1506797819190{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">We craft unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+[/vc_column_text][team tpl="tpl3" posts_per_page="4"][/vc_column][/vc_row][vc_row css=".vc_custom_1514220640938{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up title="Satisfied Clients" icon_counter="linecons" icon_linecons="vc_li vc_li-diamond" number="3456" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="PROJECTS" icon_counter="linecons" icon_linecons="vc_li vc_li-key" number="300" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="WORK COMPLETED" icon_counter="linecons" icon_linecons="vc_li vc_li-study" number="850" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="REVIEWS" icon_counter="linecons" icon_linecons="vc_li vc_li-clip" number="740" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1352" css=".vc_custom_1506797108557{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column css_animation="none"][vc_row_inner][vc_column_inner width="1/4" css=".vc_custom_1506802920388{padding-top: 30px !important;}"][title_box title="Testimonials " position="text-left" animation_css="wow fadeInUp" animation_delay="0.3s" style_title="title-section_third" style_separator="separator_third" moga_template="moga_heading-style3.jpg"][vc_column_text css_animation="fadeInUp"]
+<p style="text-align: left;">We unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="3/4"][testimonial_carousel tpl="tpl3" col_lg="2" item_space="30" nav="true" nav_position="nav-right" dots_nav_color="light"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content" el_id="contact"][vc_column][maps infoclick="1" markercoordinate="40.7127837,-74.00594130000002" markertitle="Moga" markerdesc="New York, NY, USA
+Call Us 666 818 555 OR 321 333 222
+Send an Email on info@motivoweb.com" markericon="3814" infowidth="260" style="Subtle-Grayscale" zoom="12" height="500px"][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home4" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/business_home1">BUSINESS HOME 1</a></strong></h7>
+  <p>
+    <textarea data-lang="html">[vc_row full_width="stretch_row_content_no_spaces"][vc_column][rev_slider_vc alias="business-home-1"][/vc_column][/vc_row][vc_row css=".vc_custom_1514455217459{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column width="1/3"][vc_empty_space height="30px"][title_box title="Hello! We are Moga Creative" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][vc_column_text css=".vc_custom_1514451180302{padding-top: 30px !important;}"]Our external advisory board, this year consisting of 24 experts from 20 leading global research organizations, plays a crucial role in assisting us in vetting solutions to ensure that our evaluation criteria are upheld.[/vc_column_text][button text="Read more" color="secondary" position="text-left"][/vc_column][vc_column width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-star" title="Quality" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style6.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-rocket" title="Innovations" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style6.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][/vc_column][vc_column width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-headphones" title="Integrity" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style6.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="Safety" animation_css="wow fadeInUp" animation_delay="0.5s" moga_template="moga_services-style6.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][/vc_column][/vc_row][vc_row css=".vc_custom_1514455226061{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-grey"][vc_column][title_box title="OUR SERVICES" subtitle="ABOUT DIGITAL AGENCY" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][vc_column_text css=".vc_custom_1514456640476{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">We always stay with our clients and respect their business. We deliver 100% and provide instant response to help them succeed in constantly changing and challenging business world.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][service_box image_icon="3868" title="Login on platform" link="#" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style8.jpg"]Dramatically reinter mediate effective applications after high-payoff core competencies.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box image_icon="3869" title="Start to customize" link="#" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style8.jpg"]With detailed documentation, a theme installation video guide, free Updates and dedicated support in Ticket System[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box image_icon="3878" title="Share Awesome Projects" link="#" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style8.jpg"]Delivered with rich diversity of demos, layouts and content to help you get started creating your own website.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box image_icon="3876" title="Understand the situation" link="#" animation_css="wow fadeInUp" animation_delay="0.5s" moga_template="moga_services-style8.jpg"]We made sure that your website will work harmoniously by making the heavy scripts load only when needed.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content" bt_bg_fixed="true" css=".vc_custom_1514453310085{background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column width="2/3" css=".vc_custom_1514467865679{padding-top: 120px !important;padding-right: 5% !important;padding-left: 25% !important;}"][title_box title="EXPERTISE" subtitle="Awesome Features" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][vc_column_text css=".vc_custom_1513942429486{margin-bottom: 25px !important;}"]Our external advisory board, this year consisting of 24 experts from 20 leading global research organizations, plays a crucial role in assisting us in vetting solutions to ensure that our evaluation criteria are upheld.[/vc_column_text][vc_row_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-rocket" title="Websites development" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style1.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][/vc_column_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-rocket" title="Digital marketing" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]provide outstanding service through teamwork and innovation of which is reflected.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-magic-wand" title="Clean Code" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style1.jpg"]You can find our code well organized, commented and readable.[/service_box][/vc_column_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-tools" title="Free Updates" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style1.jpg"]When you purchase this template, you’ll freely receive future updates.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][vc_column parallax="content-moving" parallax_image="3871" width="1/3" css=".vc_custom_1514466577403{padding-top: 325px !important;padding-bottom: 325px !important;}"][/vc_column][/vc_row][vc_row bt_bg_fixed="true" css=".vc_custom_1513938563969{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-gradient white_txt"][vc_column][vc_column_text]
+<h5 style="text-align: center;">Hurry up! Contact us today ang get 100% free
+first online consultation!</h5>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][counter_up title="SATISFIED CUSTOMERS" number="7814"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="PROJECTS FINISHED" number="2763"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="COUPS OF COFFEE" number="5717"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="COUPS OF COFFEE" number="5717"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514455245599{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-light-grey"][vc_column][title_box title="PORTFOLIO" subtitle="Our works" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][portfolio_grid tpl="grid2" posts_per_page="6" animation_css="wow fadeInUp" animation_delay="0.3s" order="ASC"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3822" css=".vc_custom_1514468693105{padding-top: 150px !important;padding-bottom: 150px !important;}" el_class="white_txt"][vc_column css=".vc_custom_1514457606718{padding-right: 15% !important;padding-left: 15% !important;}"][video_fancybox_button title="Beautiful and easy to use UI, professional animations and drag &amp; drop feature" video_link="https://youtu.be/nrJtHemSPW4"][/vc_column][/vc_row][vc_row css=".vc_custom_1514468717216{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner][title_box title="OUR TEAM " subtitle="qualified specialists" position="text-right" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][vc_column_text]
+<p style="text-align: right;">We love what we do and we do it with passion. We value the experimentation, the
+reformation of the message, and the smart incentives.</p>
+[/vc_column_text][team_carousel tpl="tpl2" col_md="2"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514468724844{padding-bottom: 120px !important;}"][vc_column css=".vc_custom_1476225232926{padding-top: 25px !important;padding-bottom: 25px !important;}"][vc_row_inner][vc_column_inner css=".vc_custom_1506962568379{padding-top: 60px !important;}"][title_box title="Testimonials " position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][vc_column_text]We understand the importance of approaching each work integrally and believe in the
+power of simple and easy communication.
+
+[/vc_column_text][testimonial_carousel tpl="tpl3" col_lg="3" col_md="1" col_sm="1" item_space="30" loop="true" autoplay="true" dots_position="dots-bottom"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content" bt_bg_fixed="true" css=".vc_custom_1513940647361{background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-grey"][vc_column parallax="content-moving" parallax_image="3845" width="1/3" css=".vc_custom_1514474488276{padding-top: 325px !important;padding-bottom: 325px !important;}"][/vc_column][vc_column width="2/3" css=".vc_custom_1515948444119{padding-top: 120px !important;padding-right: 25% !important;padding-bottom: 60px !important;padding-left: 5% !important;}"][title_box title="CONTACT US" subtitle="DROP US A LINE" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style4.jpg"][vc_column_text css=".vc_custom_1513946616935{margin-bottom: 25px !important;}"]We love what we do and we do it with passion. We value the experimentation, the reformation of the message, and the smart incentives.[/vc_column_text][contact-form-7 id="3182"][/vc_column][/vc_row][vc_row css=".vc_custom_1513946050162{padding-top: 30px !important;padding-bottom: 30px !important;}" el_class="bg-gradient white_txt"][vc_column width="2/3"][vc_column_text css=".vc_custom_1514468747960{padding-top: 30px !important;}"]
+<h6>Moga Multipurpose Theme, Available on Themeforest</h6>
+[/vc_column_text][/vc_column][vc_column width="1/3" css=".vc_custom_1514474670744{padding-top: 25px !important;}"][button text="BUY MOGA" color="light" type="outline" position="text-right"][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home5" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/business_home2">BUSINESS HOME 2</a></strong></h7>
+  <p>
+    <textarea data-lang="html">[vc_row full_width="stretch_row_content_no_spaces" el_id="home"][vc_column][rev_slider_vc alias="business-home-2"][/vc_column][/vc_row][vc_row el_class="bg-dark" css=".vc_custom_1506952991037{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/2"][vc_column_text css_animation="fadeInUp"]
+<h5>Build <span class="color-gradient">Wordpress </span>theme with unlimited power and creative possibilities</h5>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text css_animation="fadeInUp"]After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience. Rounding up a bunch of specific designs and talking about the merits of each is the perfect way to find common ground.[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css_animation="fadeInDown" css=".vc_custom_1515498943622{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="about"][vc_column width="1/2" el_class="container-border" css=".vc_custom_1494333443512{padding-top: 50px !important;}"][title_box title="Awesome, Clean, Poweful and Creative!" position="text-left" style_title="title-section_sec" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: left;">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+<p style="text-align: left;">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+[/vc_column_text][button text="Read more" color="dark" type="outline" hr_style="hover_left" position="text-left" icon="etline" icon_etline="icon-pencil"][/vc_column][vc_column css_animation="none" width="1/2" offset="vc_hidden-xs"][vc_row_inner css=".vc_custom_1507064627852{padding-top: 50px !important;}"][vc_column_inner width="1/2"][demo_item demo_image="3606" animation_css="wow fadeInRight" animation_delay="0.2s"][/demo_item][/vc_column_inner][vc_column_inner width="1/2"][demo_item demo_image="3608" animation_css="wow fadeInRight" animation_delay="0.4s"][/demo_item][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1515499442159{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="Skills we’ve got" style_title="title-section_sec" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: center; padding: 0 25%;">After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][vc_pie value="70" color="custom" title="MARKETING" units="%" custom_color="#ff2c40"][vc_column_text]
+<p style="text-align: center;">The marketing of your business plan will be executed by our brilliant team who will indicate your success</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_pie value="60" color="custom" title="PHOTOGRAPHY" units="%" custom_color="#ff2c40"][vc_column_text]
+<p style="text-align: center;">Photography is the core of everything we do, photography equipment and camera, photography articles</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_pie value="90" color="custom" title="DEVELOPMENT" units="%" custom_color="#ff2c40"][vc_column_text]
+<p style="text-align: center;">The development of your business plan will be executed by our team who will indicate your success</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_pie value="80" color="custom" title="BRANDING" units="%" custom_color="#ff2c40"][vc_column_text]
+<p style="text-align: center;">Your logo is the very heart of identity, let our designers deliver the perfect dreamy design for your business</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="bg-dark" el_id="services"][vc_column width="2/3" css=".vc_custom_1506975917273{padding-top: 80px !important;padding-right: 5% !important;padding-bottom: 80px !important;padding-left: 20% !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_row_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-speaker" title="WOOCOMMERCE SUPPORT" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-paint-bucket" title="POWERFUL THEME OPTIONS" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="WOOCOMMERCE SUPPORT" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-piggy" title="VISUAL PAGE BUILDER" animation_css="wow fadeInUp" animation_delay="0.5s" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][vc_column width="1/3" css=".vc_custom_1514557126275{padding-top: 250px !important;padding-bottom: 250px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/bg-section3.png?id=3920) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="bg-dark"][vc_column width="2/3" css=".vc_custom_1514556924233{padding-top: 150px !important;padding-right: 20% !important;padding-bottom: 200px !important;padding-left: 20% !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/bg-section2.png?id=3919) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][video_fancybox_button title="We are professional web development &amp; search engine specialists." video_link="#"][/vc_column][vc_column width="1/3" css=".vc_custom_1506975333082{padding-top: 90px !important;padding-right: 15% !important;padding-bottom: 90px !important;padding-left: 15% !important;}"][vc_column_text css_animation="fadeInUp"]
+<h5 style="font-weight: 600;"><span class="color-gradient">NOW! </span> Why not?</h5>
+We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.
+Create beautiful photo stories, mood boards, visual essays and much more. It’s easy!
+Once you follow a collection, all of its stamps show up in your feed. Follow cool collections and discover extraordinary publications from the world’s top creators or stories from your friends.[/vc_column_text][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1513" css=".vc_custom_1506983092892{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][title_box title="Meet Our Team" style_title="title-section_sec" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: center; padding: 0 25%;">With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+[/vc_column_text][team tpl="tpl3" el_class="no-padding margin-zigzag" posts_per_page="4"][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="bg-dark" css=".vc_custom_1515499368446{margin-bottom: 0px !important;padding-top: 90px !important;padding-bottom: 0px !important;}" el_id="portifolio"][vc_column][title_box title="Portfolio" style_title="title-section_sec" moga_template="moga_heading-style1.jpg"][vc_column_text]
+<p style="text-align: center; padding: 0 25%;">The purpose of your portfolio is to reflect on all things that you have developed in and self reflection on your work.</p>
+[/vc_column_text][portfolio_grid posts_per_page="10" column="col-5" margin="0"][/vc_column][/vc_row][vc_row css=".vc_custom_1515499055721{padding-top: 60px !important;padding-bottom: 60px !important;}" el_id="Blog"][vc_column][vc_row_inner css=".vc_custom_1515455400367{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column_inner width="1/4" css=".vc_custom_1515455410942{padding-top: 60px !important;}"][title_box title="Testimonials" position="text-left" style_title="title-section_sec" moga_template="moga_heading-style1.jpg"][vc_column_text]
+
+We understand the importance of approaching each work integrally and believe in the power of simple and easy communication..
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="3/4"][testimonial_carousel col_lg="2" loop="true" autoplay="true" dots="true"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner][image_carousel images="3395,3407,3391,3392,3393,3394" image_size="medium" item_space="0" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row] </textarea>
+  </p>
+</div>
+
+<div id="home6" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/business_home3">BUSINESS HOME 3</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row][vc_column][vc_row_inner][vc_column_inner][rev_slider alias="business-home-3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514491254122{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="About Us" subtitle="Modern creative agency" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1514491035846{padding-right: 25% !important;padding-left: 25% !important;}"]
+<p style="text-align: center;">We provide high quality and cost effective offshore web and software development services. Look at our projects. We presented just a part of works. Our team of experts has competences of different branches and specializations.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][service_box number_step="01" title="Photography" animation_css="wow fadeInUp" style="style3" moga_template="moga_services-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="02" title="Development" animation_css="wow fadeInUp" animation_delay="0.2s" style="style3" moga_template="moga_services-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="03" title="Graphic Design" animation_css="wow fadeInUp" animation_delay="0.3s" style="style3" moga_template="moga_services-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="04" title="Planning" animation_css="wow fadeInUp" animation_delay="0.4s" style="style3" moga_template="moga_services-style4.jpg"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514493704623{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-grey"][vc_column][vc_column_text css=".vc_custom_1514498155363{padding-right: 25% !important;padding-left: 25% !important;}"]
+<h6 style="text-align: center;"><strong>Beautiful and easy to use UI, professional animations and drag &amp; drop feature</strong></h6>
+[/vc_column_text][vc_column_text css=".vc_custom_1514498139147{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">We craft beautiful and digital experiences with more than 10 years of knowledge and expertise we design and code clean websites and apps.Look at our projects. We presented just a part of works. Our team of experts has competences of different branches and specializations.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-refresh-2" title="Marketing Strategy" animation_css="wow fadeInUp" animation_delay="0.2s" style="style3" moga_template="moga_services-style6.jpg"]We always stay with our clients and respect their business. We deliver 100% and provide instant response.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="Pixel Perfect Design" animation_css="wow fadeInUp" animation_delay="0.3s" style="style3" moga_template="moga_services-style6.jpg"]We always stay with our clients and respect their business. We deliver 100% and provide instant response.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-tools" title="Reasonable Pricing" animation_css="wow fadeInUp" animation_delay="0.4s" style="style3" moga_template="moga_services-style6.jpg"]We always stay with our clients and respect their business. We deliver 100% and provide instant response.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1507203131196{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column width="1/4"][counter_up style="style2" title="Pizzas Ordered" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-gym" number="200" animation_css="wow fadeInUp"][/vc_column][vc_column width="1/4"][counter_up style="style2" title="Happy Clients" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-rocket" number="320" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column][vc_column width="1/4"][counter_up style="style2" title="Projects Completed" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-tools" number="250" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column][vc_column width="1/4"][counter_up style="style2" title="Comments" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-paperclip" number="150" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3908" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1514504432556{padding-top: 150px !important;padding-bottom: 150px !important;background-position: center;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="white_txt"][vc_column][vc_column_text css_animation="fadeInUp" css=".vc_custom_1516445001579{padding-right: 10% !important;padding-left: 10% !important;}"]
+<h4 style="text-align: center;"><strong>Agency is the capacity of an actor to act in a given environment.</strong></h4>
+<p style="text-align: center;">With years of experience in the website design and development industry Motivoweb pride ourselves on creating unique, creative and quality designs that are developed upon the latest modern coding and developing techniques, which are then built using the most up to date, structured coding framework so that your development team can take it to the next level with ease.</p>
+[/vc_column_text][button text="DISCOVER THEME" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1514503749411{margin-bottom: 0px !important;padding-top: 120px !important;}"][vc_column][title_box title="PORTFOLIO" style_title="title-section_third" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1507224061003{margin-bottom: 15px !important;padding-right: 32% !important;padding-left: 32% !important;}"]
+<p style="text-align: center;">Moga is not just about graphic design; We do live art, illustration, web design, App design and everything more than that. We offer integral communication services &amp; we’re responsible for our process and results.</p>
+[/vc_column_text][portfolio_grid tpl="grid2" posts_per_page="10" column="col-5" margin="0" animation_css="wow fadeInUp" animation_delay="0.2s"][/vc_column][/vc_row][vc_row css=".vc_custom_1515010214563{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="BLOG" style_title="title-section_third" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1514491035846{padding-right: 25% !important;padding-left: 25% !important;}"]
+<p style="text-align: center;">We provide high quality and cost effective offshore web and software development services. Look at our projects. We presented just a part of works. Our team of experts has competences of different branches and specializations.</p>
+[/vc_column_text][blog columns="3" animation_css="wow fadeInUp" animation_delay="0.2s" posts_per_page="3"][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" parallax="content-moving" parallax_image="3914" el_class="white_txt" css=".vc_custom_1514552645775{padding-top: 120px !important;padding-right: 25% !important;padding-bottom: 120px !important;padding-left: 25% !important;}"][vc_column css=".vc_custom_1514501709271{background-image: url(http://127.0.0.1/moga/wp-content/uploads/2017/06/bg-img2.jpg?id=1711) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" offset="vc_hidden-xs"][video_fancybox_button title="What to see more amazing works?" description="After all, as described in Web Design Trends 2015 &amp; 2016, vision dominates a lot of our subconscious interpretation of the world around us. On top of that, pleasing images create a better user experience. Rounding up a bunch of specific designs. After all, as described in Web Design Trends 2015 &amp; 2016, vision dominates a lot of our subconscious interpretation of the world around us. On top of that, pleasing images create a better user experience. Rounding up a bunch of specific designs." video_link="#" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column][/vc_row][vc_row css=".vc_custom_1507220916780{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][title_box title="PLANS &amp; PRICIN" style_title="title-section_third" moga_template="moga_heading-style1.jpg"][vc_column_text css=".vc_custom_1507224153628{margin-bottom: 10px !important;padding-right: 30% !important;padding-left: 30% !important;}"]
+<p style="text-align: center;">We allow you to start without having to worry about making a mistake, as we use our outstanding experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][Package_box title="Basic" price="$99" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+" icon="fa fa-trophy"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Premium" price="$199" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+" el_class="pricing-best wow fadeInUp depth" icon="fa fa-diamond"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Ultimate" price="$299" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+" icon="fa fa-gift"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1507148756268{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner][image_carousel images="3407,3391,3392,3393,3394,3395" image_size="medium" col_lg="5" col_md="2" col_sm="2" col_xs="1" item_space="0" loop="true" autoplay="true" smartspeed="700"][testimonial_carousel tpl="tpl2" loop="true" autoplay="true" dots_nav_color="light"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content"][vc_column][instagram title_insta="Follow Us" username_insta="nordikspace" count_img="6" style="col-md-2"][/vc_column][/vc_row][vc_row el_class="bg-grey" css=".vc_custom_1514052821457{padding-top: 20px !important;}"][vc_column width="1/2"][vc_column_text css=".vc_custom_1514052848894{padding-top: 5px !important;}"]©2017 Localised. All rights reserved.[/vc_column_text][/vc_column][vc_column width="1/2"][social_accounts alignment="right" social_networks="%5B%7B%22social_icons%22%3A%22twitter%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22facebook%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22dribbble%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22google-plus%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22instagram%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%5D"][/vc_column][/vc_row]	</textarea>
+  </p>
+</div>
+
+<div id="home7" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/freelancer-home/">FREELANCER HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row parallax="content-moving" parallax_image="423" el_id="home"][vc_column][rev_slider alias="freelance-home"][/vc_column][/vc_row][vc_row css=".vc_custom_1514149032409{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-dark white_txt"][vc_column][vc_row_inner][vc_column_inner width="1/4"][service_box number_step="01" title="WEB DESIGN" animation_css="wow fadeInUp" animation_delay="0.2s" style="style3" moga_template="moga_services-style4.jpg"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="02" title="GRAPHIC DESIGN" animation_css="wow fadeInUp" animation_delay="0.3s" style="style3" moga_template="moga_services-style4.jpg"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1497314980597{margin-bottom: 0px !important;}"][service_box number_step="03" title="STRATEGY" animation_css="wow fadeInUp" animation_delay="0.4s" style="style3" moga_template="moga_services-style4.jpg"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="04" title="DEVELOPMENT" animation_css="wow fadeInUp" animation_delay="0.5s" style="style3" moga_template="moga_services-style4.jpg"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514581578251{padding-top: 120px !important;padding-bottom: 120px !important;}" el_id="about"][vc_column][vc_row_inner][vc_column_inner][title_box title="About Us" subtitle="DIGITAL AGENCY" style_title="title-section_sec" moga_template="moga_heading-style4.jpg"][vc_column_text css_animation="none" css=".vc_custom_1507397398561{padding-right: 21% !important;padding-left: 21% !important;}"]
+<p style="text-align: center;">Made for a freelancer, dressmaker or smaller corporations who are looking for fashionable, professional and minimum appearance. the overall minimalist coming near is the one of portfolio key point besides consumer-friendly experience and super layout.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514581703826{padding-right: 90px !important;padding-bottom: 10px !important;padding-left: 90px !important;}"][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-helm" title="Branding" animation_css="wow fadeInUp" moga_template="moga_services-style2.jpg"]we design brand, digital experience that engage the right customers.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-speaker" title="Marketing" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style2.jpg"]we design brand, digital experience that engage the right customers.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-light" title="Technology" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style2.jpg"]we design brand, digital experience that engage the right customers.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514581537613{padding-right: 90px !important;padding-left: 90px !important;}"][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-world" title="Development" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style2.jpg"]we design brand, digital experience that engage the right customers.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-repeat" title="Innovation" animation_css="wow fadeInUp" animation_delay="0.5s" moga_template="moga_services-style2.jpg"]we design brand, digital experience that engage the right customers.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-light" title="Web design" animation_css="wow fadeInUp" animation_delay="0.6s" moga_template="moga_services-style2.jpg"]we design brand, digital experience that engage the right customers.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514584283062{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey" el_id="services"][vc_column][title_box title="OUR SERVICES" subtitle="WHAT WE DO" style_title="title-section_sec" moga_template="moga_heading-style4.jpg"][vc_column_text css_animation="none" css=".vc_custom_1507397398561{padding-right: 21% !important;padding-left: 21% !important;}"]
+<p style="text-align: center;">Made for a freelancer, dressmaker or smaller corporations who are looking for fashionable, professional and minimum appearance. the overall minimalist coming near is the one of portfolio key point besides consumer-friendly experience and super layout.</p>
+[/vc_column_text][vc_row_inner css=".vc_custom_1514581772130{padding-right: 10% !important;padding-bottom: 50px !important;padding-left: 10% !important;}"][vc_column_inner width="1/2"][vc_progress_bar values="%5B%7B%22label%22%3A%22PHOTOSHOP%22%2C%22value%22%3A%2262%22%7D%2C%7B%22label%22%3A%22WORDPRESS%22%2C%22value%22%3A%2253%22%7D%2C%7B%22label%22%3A%22HTML%22%2C%22value%22%3A%2292%22%7D%2C%7B%22label%22%3A%22MARKETING%22%2C%22value%22%3A%2245%22%7D%5D" units="%" el_class="bt-progress-style3"][/vc_column_inner][vc_column_inner width="1/2"][vc_progress_bar values="%5B%7B%22label%22%3A%22UI%2FUX%22%2C%22value%22%3A%2262%22%7D%2C%7B%22label%22%3A%22PHP%22%2C%22value%22%3A%2253%22%7D%2C%7B%22label%22%3A%22DEVELOPMENT%22%2C%22value%22%3A%2292%22%7D%2C%7B%22label%22%3A%22DESIGN%22%2C%22value%22%3A%2285%22%7D%5D" units="%" el_class="bt-progress-style3"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514580204419{padding-right: 50px !important;padding-left: 50px !important;}"][vc_column_inner width="1/3"][service_box image_icon="3952" title="Modern Framework" link="#" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style7.jpg"]Lorem Ipsum is simply text the printing and typesetting standard industry. Lorem Ipsum has been the industry's standard dummy text.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box image_icon="3401" title="Web Development" link="#" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style7.jpg"]Lorem Ipsum is simply text the printing and typesetting standard industry. Lorem Ipsum has been the industry's standard dummy text.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box image_icon="3402" title="Marketing Strategy" link="#" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style7.jpg"]Lorem Ipsum is simply text the printing and typesetting standard industry. Lorem Ipsum has been the industry's standard dummy text.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514575780761{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-dark"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up title="HAPPY CLIENTS" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-tools" number="350" animation_css="wow fadeInUp" icon="pe-7s-diamond"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="PHOTO CAPTURE" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-cloud-download" number="520" animation_css="wow fadeInUp" animation_delay="0.2s" icon="pe-7s-diamond"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Happy Clients" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-hammer" number="350" animation_css="wow fadeInUp" animation_delay="0.3s" icon="pe-7s-diamond"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Happy Clients" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-wallet" number="350" animation_css="wow fadeInUp" animation_delay="0.4s" icon="pe-7s-diamond"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_id="portifolio" css=".vc_custom_1514584319774{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="projects" subtitle="BEST OF OURS" style_title="title-section_sec" moga_template="moga_heading-style4.jpg"][vc_row_inner][vc_column_inner][portfolio_grid tpl="grid3" posts_per_page="8" column="col-4" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row"][vc_column width="1/2" css=".vc_custom_1515499744703{padding-top: 90px !important;padding-right: 90px !important;padding-bottom: 90px !important;padding-left: 90px !important;}" el_class="bg-gradient white_txt" offset="vc_col-sm-offset-0"][vc_column_text css_animation="fadeInUp"]
+<h5><strong>What to see more amazing works?</strong></h5>
+We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us, collaboration is central to we do.[/vc_column_text][button text="Purchase Now" link="#" color="light" radius="radius50" position="text-left" icon="pe7stroke" icon_pe7stroke="pe-7s-play" animation_css="wow fadeInUp" animation_delay="0.4s"][/vc_column][vc_column parallax="content-moving" parallax_image="3871" width="1/2" css=".vc_custom_1515499778134{padding-top: 220px !important;padding-bottom: 220px !important;}" offset="vc_hidden-sm vc_hidden-xs"][/vc_column][/vc_row][vc_row css=".vc_custom_1514584338789{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="blog"][vc_column][title_box title="BLOGS" subtitle="WHAT YOU THINK" style_title="title-section_sec" moga_template="moga_heading-style4.jpg"][vc_column_text css_animation="none" css=".vc_custom_1507397398561{padding-right: 21% !important;padding-left: 21% !important;}"]
+<p style="text-align: center;">Made for a freelancer, dressmaker or smaller corporations who are looking for fashionable, professional and minimum appearance. the overall minimalist coming near is the one of portfolio key point besides consumer-friendly experience and super layout.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner][blog_carousel item_space="35" loop="true" autoplay="true" excerpt_more="Read More"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1515941957075{padding-top: 120px !important;padding-bottom: 200px !important;}" el_class="bg-dark white_txt"][vc_column][vc_column_text css_animation="fadeInDown" css=".vc_custom_1516447125371{padding-right: 15% !important;padding-left: 15% !important;}"]
+<h6 style="text-align: center;">Lets Get Offer</h6>
+<h3 class="lrg" style="text-align: center;"><strong>Work With Us !</strong></h3>
+<p style="text-align: center;">Moga has a team of specialists capable of maximizing the result and delivering projects of any complexity and scope. Our employees are acclaimed experts in such areas as project construction, management, technology and engineering.</p>
+[/vc_column_text][video_fancybox_button video_link="#" animation_css="wow fadeInUp" animation_delay="0.3s"][/vc_column][/vc_row][vc_row][vc_column css=".vc_custom_1507393775288{padding-top: 0px !important;}"][vc_row_inner css=".vc_custom_1514584778693{margin-top: -150px !important;padding-top: 30px !important;padding-right: 60px !important;padding-bottom: 30px !important;padding-left: 60px !important;background-color: #ffffff !important;}"][vc_column_inner css=".vc_custom_1507393765995{padding-top: 0px !important;}"][image_carousel images="3407,3391,3392,3393,3394,3395" item_space="0"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1507399310840{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column css=".vc_custom_1507395431157{padding-top: 0px !important;}"][testimonial_carousel tpl="tpl3" col_lg="3" item_space="15" loop="true" autoplay="true" dots_nav_color="light"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3733" css=".vc_custom_1514584364448{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="contact"][vc_column css_animation="none" width="1/2" css=".vc_custom_1507391752115{padding-right: 0px !important;padding-left: 0px !important;}"][contact-form-7 id="3183"][/vc_column][vc_column width="1/2"][vc_row_inner][vc_column_inner width="1/2"][service_box title="PHONE" animation_css="wow fadeInUp" animation_delay="0.2s" moga_template="moga_services-style1.jpg"]+2 01005069364
+
++2 01005069363[/service_box][service_box title="ADDRESS" animation_css="wow fadeInUp" animation_delay="0.4s" moga_template="moga_services-style1.jpg"]PO Box 16122 Collins Street West
+Victoria 8007 Australia[/service_box][/vc_column_inner][vc_column_inner width="1/2"][service_box title="Working hours" animation_css="wow fadeInUp" animation_delay="0.3s" moga_template="moga_services-style1.jpg"]Monday to Saturday – 8am to 5pm
+friday – Closed[/service_box][service_box title="EMAIL" animation_css="wow fadeInUp" animation_delay="0.5s" moga_template="moga_services-style1.jpg"]info@motivoweb.com
+
+support@motivoweb.com[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home8" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/vcard-home/">VCARD HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row mo_bg_overlay="rgba(38,38,38,0.16)" mo_bg_fixed="true" canvas="" css=".vc_custom_1514234794334{background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/vcard-home.png?id=3811) !important;}"][vc_column][vc_row_inner css=".vc_custom_1510220197742{padding-top: 180px !important;padding-bottom: 30px !important;}"][vc_column_inner width="1/2"][vc_column_text css_animation="fadeInDown" css=".vc_custom_1516448572251{margin-bottom: 20px !important;}"]
+<h1 style="text-align: left;"><strong>MONA KAMAL</strong></h1>
+I am talented web designer , freelancer. I have graduated from international and cultural university of design and arts.[/vc_column_text][social_accounts color="primary" alignment="left" animation_css="wow fadeInUp" animation_delay="0.2s" social_networks="%5B%7B%22social_icons%22%3A%22twitter%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22google-plus%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22pinterest%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22youtube%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22dribbble%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%5D"][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner el_id="about"][vc_column_inner width="1/2" css=".vc_custom_1495243344231{padding-top: 60px !important;}"][timeline number_step="December 2012" icon_timeline="etline" icon_etline="icon-pencil" title="Bachlor’s degree in art direction" animation_css="wow fadeInUp" animation_delay="0.2s" image_icon="4325"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][timeline number_step="January 2013" icon_timeline="etline" icon_etline="icon-flag" title="Digital designer" animation_css="wow fadeInUp" animation_delay="0.3s"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][timeline number_step="May 2014" icon_timeline="etline" icon_etline="icon-layers" title="UX specialist" animation_css="wow fadeInUp" animation_delay="0.4s"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][timeline number_step="January 2015" icon_timeline="etline" icon_etline="icon-circle-compass" title="Art director" animation_css="wow fadeInUp" animation_delay="0.5s"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][vc_progress_bar values="%5B%7B%22label%22%3A%22UI%2FUX%22%2C%22value%22%3A%2262%22%7D%2C%7B%22label%22%3A%22PHP%22%2C%22value%22%3A%2253%22%7D%2C%7B%22label%22%3A%22DESIGN%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22DEVELOPMENT%22%2C%22value%22%3A%2292%22%7D%5D" units="%" el_class="bt-progress-style3" css=".vc_custom_1507730797074{padding-top: 60px !important;}"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514235317065{padding-top: 90px !important;}" el_id="services"][vc_column_inner width="1/2"][title_box title="Our Client" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][vc_empty_space height="15px"][image_carousel images="3407,3391,3392,3393,3394,3395" image_size="medium" col_lg="4" item_space="0" loop="true" autoplay="true"][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1507728267673{padding-top: 90px !important;}"][title_box title="Testimonials" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][testimonial_carousel tpl="tpl2" loop="true" autoplay="true"][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514235331228{padding-top: 60px !important;padding-bottom: 60px !important;}" el_id="contact"][vc_column_inner width="1/2" css=".vc_custom_1510228973364{padding-top: 30px !important;padding-bottom: 30px !important;}"][contact-form-7 id="3184"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1515954600234{padding-top: 30px !important;padding-bottom: 60px !important;}"][vc_column_text]
+<h6 style="margin-bottom: 10px;"><strong>Phone &amp; Email</strong></h6>
++02 22566899
++02 0100827963
+contact@motivweb.com
+<h6 style="margin-top: 20px; margin-bottom: 10px;"><strong>Address</strong></h6>
+Egypt, Damietta,
+El Hoda Street West Victoria 254[/vc_column_text][button text="DOWNLOAD" type="outline" hr_style="hover_left" position="text-left" icon_fontawesome="fa fa-download"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home9" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/video-home/">VIDEO HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row][vc_column][rev_slider_vc alias="video-home"][/vc_column][/vc_row][vc_row css=".vc_custom_1514590519246{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/3" css=".vc_custom_1507232453436{padding-top: 30px !important;}"][vc_column_text]
+<h4><strong>Modern creative agency.</strong></h4>
+We craft beautiful and digital experiences with more than 10 years of knowledge and expertise we design and code clean websites and apps.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-pencil" title="On Time Service." style="style2" moga_template="moga_services-style2.jpg"]Lorem Ipsum is simply text of the printing and typesetting industry. Lorem Ipsum has been standard dummy.[/service_box][service_box icon="etline" icon_etline="icon-hotairballoon" title="A Team Of Professionals." style="style2" moga_template="moga_services-style2.jpg"]Lorem Ipsum is simply text of the printing and typesetting industry. Lorem Ipsum has been standard dummy.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-chat" title="Analyze Your Business." style="style2" moga_template="moga_services-style2.jpg"]Lorem Ipsum is simply text of the printing and typesetting industry. Lorem Ipsum has been standard dummy.[/service_box][service_box icon="etline" icon_etline="icon-anchor" title="High Quality Products " style="style2" moga_template="moga_services-style2.jpg"]Lorem Ipsum is simply text of the printing and typesetting industry. Lorem Ipsum has been standard dummy.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-grey" css=".vc_custom_1514590511597{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="SERVICES" moga_template="moga_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1514661895960{margin-bottom: 5px !important;padding-right: 28% !important;padding-left: 28% !important;}"]
+<p style="text-align: center;">Look at our projects. We presented just a part of works. Our team of experts has competences of different branches and specializations.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][service_box image_icon="3868" title="Modern design" link="#" style="style8" moga_template="moga_services-style8.jpg"]Moga is a new incredibly versatile WordPress theme that has a special page builder. Even several demos are included![/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box image_icon="3878" title="User experience" link="#" style="style8" moga_template="moga_services-style8.jpg"]Moga is a new incredibly versatile WordPress theme that has a special page builder. Even several demos are included![/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box image_icon="3876" title="Powerful editor" link="#" style="style8" moga_template="moga_services-style8.jpg"]Moga is a new incredibly versatile WordPress theme that has a special page builder. Even several demos are included![/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" css=".vc_custom_1514590531608{padding-top: 120px !important;}"][vc_column][title_box title="Portfolio" moga_template="moga_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1514662199022{margin-bottom: 0px !important;padding-right: 28% !important;padding-left: 28% !important;}"]
+<p style="text-align: center;">Look at our projects. We presented just a part of works. Our team of experts has competences of different branches and specializations.</p>
+[/vc_column_text][portfolio_grid tpl="grid2" posts_per_page="8" column="col-4" margin="0" orderby="title" order="ASC"][/vc_column][/vc_row][vc_row css=".vc_custom_1514664226055{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-gradient white_txt"][vc_column css_animation="fadeInUp"][vc_row_inner][vc_column_inner][vc_column_text]
+<h3 style="font-size: 36px; text-align: center; margin-bottom: 25px;"><strong>Start a new project?</strong></h3>
+<p style="text-align: center;">Please feel free to contact us. We’re super happy to talk to you. Feel free to ask anything.</p>
+[/vc_column_text][/vc_column_inner][/vc_row_inner][button text="Send a message" color="light"][/vc_column][/vc_row][vc_row css=".vc_custom_1514590568162{padding-top: 120px !important;padding-bottom: 200px !important;}" el_class="bg-grey"][vc_column][title_box title="Latest News" moga_template="moga_heading-style3.jpg"][vc_column_text css_animation="fadeInDown" css=".vc_custom_1514662230156{margin-bottom: 5px !important;padding-right: 25% !important;padding-left: 25% !important;}"]
+<p style="text-align: center;">Our team of experts has competences of different
+branches and specializations.</p>
+[/vc_column_text][blog_carousel loop="true" autoplay="true" dots="true" orderby="title"][/vc_column][/vc_row][vc_row css=".vc_custom_1514668747584{margin-top: -100px !important;}"][vc_column][vc_row_inner css=".vc_custom_1507293065973{padding-top: 60px !important;padding-bottom: 60px !important;background-color: #ffffff !important;}" el_class="box-shadow"][vc_column_inner width="1/4" css=".vc_custom_1507292667232{padding-top: 0px !important;}"][counter_up title="Clients In This Year" number="890" icon="pe-7s-diamond"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507292648639{padding-top: 0px !important;}"][counter_up title="All Time Clients" number="10000" icon="pe-7s-piggy"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507292672482{padding-top: 0px !important;}"][counter_up title="New Projects" number="450" icon="pe-7s-bell"][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507292677699{padding-top: 0px !important;}"][counter_up title="Profit Increased" number="500" icon="pe-7s-alarm"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1507293708195{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="Our Magic Team" moga_template="moga_heading-style3.jpg"][vc_column_text css_animation="fadeInDown" css=".vc_custom_1514662251296{margin-bottom: 5px !important;padding-right: 25% !important;padding-left: 25% !important;}"]
+<p style="text-align: center;">Our team of experts has competences of different
+branches and specializations.</p>
+[/vc_column_text][team_carousel tpl="tpl2" nav="true"][/vc_column][/vc_row][vc_row css=".vc_custom_1514664084593{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][title_box title="Clients’ Testimonial" moga_template="moga_heading-style3.jpg"][vc_column_text css_animation="none" css=".vc_custom_1514662264133{margin-bottom: 5px !important;padding-right: 25% !important;padding-left: 25% !important;}"]
+<p style="text-align: center;">Feel free to get in touch with us any convenient way.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][Package_box title="Basic" price="29$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Standard" price="39$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Premium" price="49$" content_package="
+<ul>
+ 	<li>Total Users</li>
+ 	<li>Unlimited Styles</li>
+ 	<li>Advance Protection</li>
+ 	<li>Cloud Storage</li>
+ 	<li>24/7 Customer Service</li>
+ 	<li>Backup Service</li>
+</ul>
+"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514661186350{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="Clients’ Testimonial" moga_template="moga_heading-style3.jpg"][vc_row_inner css=".vc_custom_1514665983109{padding-top: 15px !important;}"][vc_column_inner][testimonial_carousel tpl="tpl3" col_lg="3" item_space="15" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" el_class="bg-gradient white_txt"][vc_column css_animation="none" width="1/2" css=".vc_custom_1516448426325{padding-top: 13% !important;padding-right: 5% !important;padding-bottom: 60px !important;padding-left: 25% !important;}"][vc_column_text]
+<h3 style="font-size: 32px; line-height: 36px;"><strong>A digital studio crafting beautiful experiences.</strong></h3>
+A wonderful serenity has taken possession of my entire soul, like these sweet mornings of spring which I enjoy with my whole heart. I am alone, and feel the charm of existence in this spot.[/vc_column_text][button text="Start Your Business" color="light" position="text-left"][/vc_column][vc_column width="1/2" css=".vc_custom_1514665851435{padding-top: 240px !important;padding-bottom: 240px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/bg-section4.png?id=3959) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}"][/vc_column][/vc_row][vc_row css=".vc_custom_1507121301940{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column width="1/2"][title_box title="Get touch with Us" position="text-left" moga_template="moga_heading-style3.jpg"][vc_empty_space height="15px"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-mail-open-file" title="Phone &amp; Email" moga_template="moga_services-style1.jpg"]+02 22566899
+contact@motivweb.com[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-hourglass" title="Working Hours" moga_template="moga_services-style1.jpg"]Monday to Saturday – 8am to 5pm
+friday – Closed
+
+[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-map-2" title="Office Address" moga_template="moga_services-style1.jpg"]Egypt, Damietta, El Hoda Street West Victoria 254
+
+[/service_box][/vc_column][vc_column width="1/2"][contact-form-7 id="3184"][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home10" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/mobile-app">MOBILE APP</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row el_class="bg-dark-black"][vc_column][rev_slider_vc alias="mobile-app-home"][/vc_column][/vc_row][vc_row css=".vc_custom_1514805881838{padding-top: 60px !important;padding-bottom: 60px !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner width="2/3"][vc_column_text css=".vc_custom_1514806049026{margin-bottom: 0px !important;padding-right: 90px !important;}"]
+<h6 style="margin-bottom: 10px;"><strong>Purchase Theme</strong></h6>
+Between phones, tablets, and desktops, accessibility on the web is so easy that website owners need to ensure they accommodate the demand.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1514806015985{padding-top: 25px !important;}"][button text="Read More" color="gradient" hr_style="icon_left" position="text-right" icon="pe7stroke" icon_pe7stroke="pe-7s-link" size="large"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514810596148{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="How It Works" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][vc_column_text css=".vc_custom_1507850846486{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][service_box number_step="01" title="Go App Store" animation_css="wow fadeInUp" style="style4" moga_template="moga_services-style4.jpg"]Full access control of the background effects, change your elements and edit colors from style[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="02" title="Create an Account" animation_css="wow fadeInUp" animation_delay="0.2s" style="style4" moga_template="moga_services-style4.jpg"]Full access control of the background effects, change your elements and edit colors from style[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="03" title="Download the App" animation_css="wow fadeInUp" animation_delay="0.3s" style="style4" moga_template="moga_services-style4.jpg"]Full access control of the background effects, change your elements and edit colors from style[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box number_step="04" title="Enjoy &amp; Rate us!" animation_css="wow fadeInUp" animation_delay="0.4s" style="style4" moga_template="moga_services-style4.jpg"]Full access control of the background effects, change your elements and edit colors from style[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514810603039{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][title_box title="The App Features" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][vc_column_text css=".vc_custom_1507850476309{margin-bottom: 0px !important;padding-right: 30% !important;}"]
+<p style="text-align: left;">After all, as described in Web Design Trends, vision dominates a lot of our subconscious interpretation of the world around us. On top it, pleasing images create a better user experience.</p>
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/4"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-wristwatch" title="Easy To Customize" animation_css="wow fadeInUp" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-speaker" title="ECommerce Ready" animation_css="wow fadeInUp" animation_delay="0.2s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box icon="etline" icon_etline="icon-speedometer" title="SEO Friendly" animation_css="wow fadeInUp" animation_delay="0.3s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box icon="etline" icon_etline="icon-pencil" title="Clean Code" animation_css="wow fadeInUp" animation_delay="0.4s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/4"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-stopwatch" title="Lifetime Update" animation_css="wow fadeInUp" animation_delay="0.5s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-box2" title="Limitless Colors" animation_css="wow fadeInUp" animation_delay="0.6s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-network" title="Browser Compatible" animation_css="wow fadeInUp" animation_delay="0.7s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-medal" title="Adventure Time" animation_css="wow fadeInUp" animation_delay="0.8s" style="style6" moga_template="moga_services-style6.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3544" css=".vc_custom_1514810689030{padding-top: 130px !important;padding-bottom: 150px !important;}" el_class="white_txt "][vc_column css=".vc_custom_1514807653593{padding-right: 12% !important;padding-left: 12% !important;}"][video_fancybox_button title="Let’s Go To Download Software" description="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book." video_link="#"][/vc_column][/vc_row][vc_row css=".vc_custom_1514815028295{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/4" css=".vc_custom_1507849587643{padding-top: 30px !important;}"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-cloud-download" title="Download App" animation_css="wow fadeInUp" animation_delay="0.2s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="Social Share" animation_css="wow fadeInUp" animation_delay="0.4s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1507889124711{margin-bottom: 0px !important;padding-top: 30px !important;}"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-photo" title="Choose Image" animation_css="wow slideInUp" animation_delay="0.3s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-graph2" title="Edit &amp; Share" animation_css="wow fadeInUp" animation_delay="0.5s" style="style6" moga_template="moga_services-style2.jpg"]We need sure generate the internet to repeat predefine the centuries internet.[/service_box][/vc_column_inner][vc_column_inner width="2/4" css=".vc_custom_1514814674844{margin-bottom: 0px !important;padding-top: 30px !important;}"][vc_single_image image="4013" img_size="large" css_animation="fadeInRight"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514816406957{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner width="1/2"][vc_single_image image="4014" img_size="large" alignment="right" css_animation="fadeInRight"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1514808778268{margin-bottom: 0px !important;padding-top: 50px !important;}"][title_box title="Statistical Indicator" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][vc_column_text]
+<p style="text-align: left;">The web design industry has been undergoing tremendous changes to meeteo the demand of users all over to have more access to content. Between phones, tablets, and desktops, accessibility on the web is so easy that website owners need to ensure they accommodate the demand. orem Ipsum is thetonat.</p>
+[/vc_column_text][vc_progress_bar values="%5B%7B%22label%22%3A%22STRATEGY%20%22%2C%22value%22%3A%2290%22%7D%2C%7B%22label%22%3A%22MARKETING%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22DESIGN%22%2C%22value%22%3A%2285%22%7D%5D" units="%" el_class="bt-progress-style3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3515" css=".vc_custom_1514816748973{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="white_txt "][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Creative Process" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-diamond" number="2660"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Satisfied customers" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-tools" number="2763"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Custom Coding" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-star" number="2648"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="WORKING HOUR" icon_counter="pe7stroke" icon_pe7stroke="pe-7s-light" number="345"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1507894855095{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/2"][title_box title="APP PRICE" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][vc_column_text]
+<p style="text-align: left;">Get the red carpet treatment just $49 per month! It is estimated that 2.5 million established by personal blogs. From each other, we share paid WordPress themes WP Service...</p>
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Free Access" price="$49 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" animation_css="wow flipInY" animation_delay="0.2s"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="1 Year Membership" price="$59 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" animation_css="wow flipInY" animation_delay="0.3s" el_class="pricing-best depth"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="2 Year Membership" price="$69 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" animation_css="wow flipInY" animation_delay="0.4s"][/vc_column_inner][vc_column_inner width="1/4"][Package_box style="style2" title="Lifetime Update" price="$79 " content_package="
+<ul>
+ 	<li>Unlimited users</li>
+ 	<li>1 GB Bandwidth</li>
+ 	<li>256 MB Memory</li>
+ 	<li>Free Domain Name</li>
+ 	<li>24x7 Support</li>
+</ul>
+" animation_css="wow flipInY" animation_delay="0.5s"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-gradient white_txt" css=".vc_custom_1514811795481{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column width="4/6" el_class="white_txt"][vc_column_text css=".vc_custom_1514811925349{padding-top: 15px !important;}"]AMAZING FEATURES
+<h6>Find Infinite Inspiration &amp; Share Great Photos!</h6>
+[/vc_column_text][/vc_column][vc_column width="1/6" offset="vc_hidden-sm vc_hidden-xs"][vc_single_image image="4002" img_size="large" onclick="custom_link" link="#" css=".vc_custom_1514811813756{padding-top: 30px !important;}"][/vc_column][vc_column width="1/6" offset="vc_hidden-sm vc_hidden-xs"][vc_single_image image="4001" img_size="large" onclick="custom_link" link="#" css=".vc_custom_1514811806832{padding-top: 30px !important;}"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="1352" css=".vc_custom_1507894816386{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="Happy Clients" position="text-left" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][image_carousel images="3391,3392,3393,3394,3395,3407" image_size="medium"][testimonial_carousel tpl="tpl3" col_lg="3" item_space="30" loop="true" autoplay="true" nav="true" nav_position="nav-right" dots_nav_color="light"][/vc_column][/vc_row][vc_row css=".vc_custom_1514818090828{padding-top: 90px !important;padding-bottom: 90px !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2018/01/wave3.png?id=4064) !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner][title_box title="Pre-order now!" style_title="title-section_fourth" moga_template="moga_heading-style2.jpg"][vc_column_text css=".vc_custom_1514823916770{padding-right: 20% !important;padding-left: 20% !important;}"]
+<p style="text-align: center;">Get the red carpet treatment just $49 per month! It is estimated that 2.5 million established by personal blogs. From each other, we share paid WordPress themes WP Service.</p>
+<p style="text-align: center;">info@motivoweb.com / 010 322 66 56</p>
+[/vc_column_text][contact-form-7 id="3183"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home11" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/portfolio-home/">PORTFOLIO HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row canvas="star" css=".vc_custom_1514659910319{padding-top: 250px !important;}"][vc_column width="2/3"][vc_column_text css=".vc_custom_1514561131620{margin-bottom: 0px !important;}"]
+<h2 class="color-gradient"><strong>We are a design &amp; development agency.</strong></h2>
+[/vc_column_text][vc_empty_space height="15px"][social_accounts color="dark" style="style3" alignment="left" social_networks="%5B%7B%22social_icons%22%3A%22twitter%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22facebook%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22linkedin%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22behance%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%2C%7B%22social_icons%22%3A%22dribbble%22%2C%22soc_url%22%3A%22url%3A%2523%7C%7C%7C%22%7D%5D"][/vc_column][vc_column width="1/3"][/vc_column][/vc_row][vc_row css=".vc_custom_1514561225548{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][vc_row_inner][vc_column_inner][portfolio_grid tpl="grid2" posts_per_page="9" animation_css="wow fadeInUp"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home12" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/parallax/">PARALLAX HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row full_width="stretch_row_content_no_spaces" el_id="home"][vc_column][rev_slider alias="parallax-home"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3633" el_id="services" css=".vc_custom_1515964082352{padding-top: 120px !important;padding-bottom: 120px !important;}" el_class="bg-gradient white_txt"][vc_column][vc_row_inner][vc_column_inner width="1/3" css=".vc_custom_1507934154408{padding-top: 30px !important;}"][vc_column_text]
+<h6><strong>Enjoy your website, filled with the things you care about</strong></h6>
+We craft beautiful and unique digital experiences. With more than 10 years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed! We cover all print and digital needs a business, big or small, might have.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-wine" title="Unique Design" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-vector" title="Different Layout" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-rocket" title="Portfolio Styles" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-help2" title="WordPress Theme" moga_template="moga_services-style1.jpg"]We’re full service which means we’ve got you covered on design and content right through to digital. You’ll form a lasting relationship with us.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content" bt_bg_overlay="rgba(0,0,0,0.49)" bt_bg_fixed="true" css=".vc_custom_1514065753493{padding-top: 10% !important;background-image: url(http://motivoweb.com/moga/demo/wp-content/uploads/2017/12/parallax10.png?id=3652) !important;background-position: 0 0 !important;background-repeat: no-repeat !important;}" el_id="portifolio"][vc_column][title_box title="PORTFOLIO" moga_template="moga_heading-style3.jpg"][vc_column_text css=".vc_custom_1514063130249{padding-right: 25% !important;padding-left: 25% !important;}"]
+<p style="text-align: center;">Add your creation to relevant collections curated by people like you and get your work instantly noticed. Or start a collection of your own and use it however you like. We craft beautiful and unique digital experiences. With more than 10 years of knowledge and expertise we design and code clean websites and apps.</p>
+[/vc_column_text][portfolio_grid tpl="grid2" posts_per_page="10" column="col-5" margin="0"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3633" css=".vc_custom_1514574265846{padding-top: 100px !important;padding-bottom: 150px !important;}" el_class="bg-dark white_txt"][vc_column][vc_row_inner css=".vc_custom_1507977685791{padding-right: 15% !important;padding-left: 15% !important;}"][vc_column_inner css=".vc_custom_1507934154408{padding-top: 30px !important;}"][video_fancybox_button title="Create beautiful photo stories, mood boards, visual essays and much more. It’s easy!" description="We began our operations a few decades ago and have grown due to excellent relationships with our clients. We started out small, with just a few people and a small office, but today we have offices in multiple countries with hundreds of people working inside them." video_link="#"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row bt_bg_overlay="rgba(0,0,0,0.49)" bt_bg_fixed="true" css=".vc_custom_1514575365163{background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-grey"][vc_column][vc_row_inner css=".vc_custom_1507981036587{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column_inner width="1/4"][counter_up style="style2" title="HAPPY CLIENTS" icon_counter="etline" icon_etline="icon-profile-male" number="209"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="WORK COMPLETED" icon_counter="etline" icon_etline="icon-strategy" number="567"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="TELEPHONIC TALK" icon_counter="etline" icon_etline="icon-wine" number="134"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="PROJECTS FINISHED" icon_counter="etline" icon_etline="icon-heart" number="456"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3635" el_class="bg-dark-black" css=".vc_custom_1514060371049{padding-top: 120px !important;padding-bottom: 120px !important;}"][vc_column][title_box title="OUR TEAM" moga_template="moga_heading-style3.jpg"][vc_column_text css=".vc_custom_1514063150408{padding-right: 15% !important;padding-left: 15% !important;}"]
+<p style="text-align: center;">We craft unique digital experiences. With more than ten years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed!</p>
+[/vc_column_text][team_carousel loop="true" autoplay="true"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="3651" css=".vc_custom_1514068598569{padding-top: 150px !important;padding-bottom: 150px !important;}" el_id="contact" el_class="white_txt"][vc_column width="1/2"][contact-form-7 id="3182"][/vc_column][vc_column width="1/2"][vc_row_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-call" title="LET'S TALK" moga_template="moga_services-style1.jpg"]Phone: +2-300-282-300
+Fax: +2-300-282-301[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-users" title="CAREERS" moga_template="moga_services-style1.jpg"]team@motivoweb.com
+support@motivoweb.com[/service_box][/vc_column_inner][vc_column_inner width="1/2"][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-paper-plane" title="E-MAIL US" moga_template="moga_services-style1.jpg"]info@motivoweb.com
+support@motivoweb.com[/service_box][service_box icon="pe7stroke" icon_pe7stroke="pe-7s-map-marker" title="VISIT OUR OFFICE" moga_template="moga_services-style1.jpg"]PO Box 234177
+Lonsdale London
+Dist 8011 England[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home13" class="tab-pane fade">
+  <h7><strong><a href="http://motivoweb.com/moga/demo/home/shop-home/">SHOP HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row][vc_column][rev_slider_vc alias="shop-home14"][/vc_column][/vc_row][vc_row css=".vc_custom_1508882449551{padding-top: 90px !important;padding-bottom: 30px !important;}"][vc_column][title_box title="NEW ARRIVAL" style_title="title-section_third" moga_template="moga_heading-style3.jpg"][vc_empty_space height="30px"][products_grid tpl="tpl2" number="8"][/vc_column][/vc_row][vc_row css=".vc_custom_1514124758123{padding-top: 60px !important;padding-bottom: 60px !important;}" el_class="bg-grey"][vc_column][vc_row_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-layers" title="Free Shipping" style="style6" moga_template="moga_services-style6.jpg"]100% money back guarantee[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-speedometer" title="24/7 Support" style="style6" moga_template="moga_services-style6.jpg"]Online supports 24/7[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="etline" icon_etline="icon-strategy" title="2 Year Guarantee" style="style6" moga_template="moga_services-style6.jpg"]100% Original
+
+[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514121149083{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: contain !important;}"][vc_column][title_box title="Autumn Collection" subtitle="2017 COLLECTION" style_title="title-section_third" moga_template="moga_heading-style3.jpg"][vc_row_inner][vc_column_inner width="2/4"][ad_banner image="3271" title="Headphones" button_label="SHOP NOW" link="#"][/vc_column_inner][vc_column_inner width="1/4"][ad_banner image="3265" title="Backpack" button_label="SHOP NOW" link="#"][vc_empty_space height="1px" css=".vc_custom_1514117672296{margin-bottom: 0px !important;}"][ad_banner image="3263" title="FASHION YEAR" button_label="SHOP NOW" link="#"][/vc_column_inner][vc_column_inner width="1/4"][ad_banner image="3275" title="furniture" button_label="SHOP NOW" link="#"][vc_empty_space height="1px" css=".vc_custom_1514117672296{margin-bottom: 0px !important;}"][ad_banner image="3266" title="FINAL SALE" button_label="SHOP NOW" link="#"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1514124768151{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-grey"][vc_column][title_box title="Testimonials" subtitle="SHARE YOUR STORY" style_title="title-section_third" moga_template="moga_heading-style3.jpg"][vc_row_inner css=".vc_custom_1514124871615{padding-top: 30px !important;}"][vc_column_inner][testimonial_carousel col_lg="3" loop="true" autoplay="true"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1514125604342{padding-top: 60px !important;padding-right: 15px !important;padding-left: 15px !important;}"][vc_column_inner][image_carousel images="3407,3392,3391,3393,3394,3395" item_space="0" loop="true" el_class="box-shadow"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content"][vc_column][instagram title_insta="Follow on instagram" username_insta="leagueoto" count_img="6" style="col-md-2"][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+<div id="home14" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/moga/demo/home/digital-agency/">BLOG HOME</a></strong></h7>
+  <p>
+  <textarea data-lang="html">[vc_row parallax="content-moving" parallax_image="430" css=".vc_custom_1507990422851{margin-bottom: 0px !important;}"][vc_column][rev_slider_vc alias="blog-home"][/vc_column][/vc_row][vc_row el_class="bg-grey" css=".vc_custom_1507990230506{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner css=".vc_custom_1499523481069{margin-bottom: 0px !important;}"][vc_column_inner][blog columns="3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]</textarea>
+  </p>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<section id="build-an-example">
+  <div class="content">
+    <h5>Elements area on page</h5>
+    <p><strong>THIS IS GUIDE ON HOW TO BUILD HOME PAGE MANUALLY FOR <a href="http://www.motivoweb.com/moga/">Moga HOME PAGE 01</a></strong></p>
+    <p><img src="images/wp_page_builder28.png"></p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="content">
+      <h5><span class="step">Add Portfolio Items</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click the 'Portfolio' tab.</p>
+      <p><strong>Step 3</strong> - Click the 'Add New Portfolio Item' sub-tab.</p>
+      <p><strong>Step 4</strong> - Start filling in the blanks: enter your portfolio title in the upper field, and enter your portfolio body content in the main post editing box below it.</p>
+      <p><strong>Step 5</strong> - Add categories to your item, the tags will be used as a filter on Portfolio Template pages.</p>
+      <p><strong>Step 6</strong> - Upload a featured image for your portfolio item then publish it.</p>
+      <p><strong>Step 7</strong> - Scroll down until you see the Portfolio Settings to Select thumbnail Link Type .</p>
+      <p><img src="images/wp-portfolio.jpg"></p>
+
+      <h5><span class="step">Create Portfolio page</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+      <p><strong>Step 4</strong> - Click on the Add Element button</p>
+      <p><strong>Step 5</strong> - Select the Portfolio module.</p>
+      <p><img src="images/wp-portfolio2.jpg"></p>
+      <p><strong>Step 6</strong> - The Portfolio Settings should appear. You can customize the Portfolio by modifying the settings</p>
+      <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="content">
+    <h5><span class="step">Create Team Post</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click the Team Members > Add New.</p>
+    <p><strong>Step 3</strong> - Fill the title field with the team name, position and short bio if needed.</p>
+    <p><strong>Step 4</strong> - Add a featured image, it will represent your team member's image.</p>
+    <p><strong>Step 5</strong> - Scroll down until you see the Team Member Social.</p>
+    <p><img src="images/wp-team.jpg"></p>
+
+    <h5><span class="step">Create Team page ( standard )</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button</p>
+    <p><strong>Step 5</strong> - Select the Team Or Team Carousel module.</p>
+    <p><strong>Step 6</strong> - The Team should appear. You can customize the Team by modifying the settings</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+    <p><img src="images/wp-team2.jpg"></p>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="content">
+    <h5><span class="step">Create Blog page</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button. </p>
+    <p><img src="images/wp_page_builder13.jpg"></p>
+    <p><strong>Step 5</strong> - Select the Blog module. </p>
+    <p><img src="images/wp-blog.jpg"></p>
+    <p><strong>Step 6</strong> - The Blog Settings should appear. You can customize the Blog by modifying the settings.</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <p>For each page you can change the title style, title background color, select to use a slider and much more! Check the screenshot and read the documentation to see how it works </p>
+    <p><img src="images/wp-page-options.jpg"></p>
+
+    <h5><span class="step">General setting</h5>
+    <p><strong>Body Layout</strong> - Select body layout for page ( Boxed - Wide ).</p>
+
+    <h5><span class="step">Header setting</h5>
+    <p><strong>Select Header</strong> - Select header layout for page.</p>
+    <p><strong>Logo</strong> - Select an image logo for page.</p>
+    <p><strong>Select Menu</strong> - Select menu for page.</p>
+    <p><strong>Select Position</strong> - Select position menu for page.</p>
+    <p><strong>Disable Stick Menu</strong> - Disable Stick Menu for page.</p>
+
+    <h5><span class="step">Title Bar setting</h5>
+    <p><strong>Background</strong> - Select Background title bar for page.</p>
+    <p><strong>Select title bar style</strong> - Select style title bar for page ( Snow - Particles - Animator ).</p>
+
+    <h5><span class="step">Footer setting</h5>
+    <p><strong>Select Footer</strong> - Select footer layout for page ( Footer V1 - Footer V2 - Footer V3 ).</p>
+</div>
+</section>
+
+<section id="general-options">
+  <h2>Theme Options</h2>
+  <div class="document-content">
+    <p>The theme comes with an extensive Theme Options Panel. From the Theme options panel you will be able to set or change the color of the theme, layout, header style, social icons and a lot more. You should take the time to go through all of these options to ensure that you are getting the most out of the theme.</p>
+    <p>Click <strong> Appearance > Theme Options </strong>to access the Theme Options Panel.</p>
+
+    <h5><span class="step">General setting</span></h5>
+    <p><strong>Layout</strong> - Body layout with wide or boxed.</p>
+    <p><strong>Page Loader</strong> - Enable/Disable page loader.</p>
+    <p><img src="images/wp_theme_options.jpg"></p>
+  </div>
+</section>
+
+<section id="color-options">
+  <div class="document-content">
+    <h5><span class="step">Color setting</span></h5>
+    <p><strong>Theme Stylesheet</strong> - Set stylesheet to change colors.</p>
+    <p><strong>Body Background</strong> - Body background with image, color, etc.</p>
+    <p><strong>Primary Color</strong> - Set primary color.</p>
+    <p><strong>Secondary Color</strong> - Set secondary color.</p>
+    <p><img src="images/wp_theme_options2.jpg"></p>
+  </div>
+</section>
+
+<section id="typography-options">
+  <div class="document-content">
+    <h5><span class="step">Typography</span></h5>
+    <p><strong>Body Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>H1/H2/H3/H4/H5/H6 Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><img src="images/wp_theme_options3.jpg"></p>
+  </div>
+</section>
+
+<section id="logo-options">
+  <div class="document-content">
+    <h5><span class="step">Logo setting</span></h5>
+    <p><strong>Logo</strong> - Select an image file for your logo.</p>
+    <p><strong>favicon</strong> - Select an image file for your favicon.</p>
+    <p><img src="images/wp_theme_options4.jpg"></p>
+  </div>
+</section>
+
+<section id="header-options">
+  <div class="document-content">
+    <h5><span class="step">Header setting</span></h5>
+    <p><strong>Header Layout</strong> - Select header layout in your site.</p>
+    <p><img src="images/wp_theme_options5.jpg"></p>
+  </div>
+</section>
+
+<section id="main-menu-options">
+  <div class="document-content">
+    <h5><span class="step">Main Menu setting</span></h5>
+    <p><strong>Fixed</strong> - Enable/Disable fixed menu.</p>
+    <p><strong>Stick</strong> - Enable/Disable stick menu.</p>
+    <p><strong>First Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Background</strong> - Seclect background for menu.</p>
+    <p><strong>Background Sub Level</strong> - Seclect background for dropdown menu.</p>
+    <p><img src="images/wp_theme_options6.jpg"></p>
+  </div>
+</section>
+
+<section id="footer-options">
+  <div class="document-content">
+    <h5><span class="step">Footer setting</span></h5>
+    <p><strong>Footer Layout</strong> - Select footer layout in your site.</p>
+    <p><strong>Footer Top Margin</strong> - Enter the value of margin for Footer Top.</p>
+    <p><strong>Footer Top Padding</strong> - Enter the value of padding for Footer Top.</p>
+    <p><strong>Footer Background</strong> - Seclect background for Footer .</p>
+    <p><strong>Font Options title</strong> - Set value of Font Family, Font Subsets, etc. for Footer Title.</p>
+    <p><strong>Font Options</strong> - Set value of Font Family, Font Subsets, etc. for Footer Font.</p>
+    <p><img src="images/wp_theme_options7.jpg"></p>
+    <p><img src="images/wp_theme_options8.jpg"></p>
+  </div>
+</section>
+
+<section id="title-bar-options">
+  <div class="document-content">
+    <h5><span class="step">Title Bar setting</span></h5>
+    <p><strong>Dimensions (Height) Option</strong> - Enter the value of Height for Title Bar.</p>
+    <p><strong>Padding</strong> - Enter the value of padding for Title Bar.</p>
+    <p><strong>Background</strong> - Seclect background for Title Bar.</p>
+    <p><strong>Canvas Style</strong> - Seclect canvas style for Title Bar ( Snow - Particles - Animator ).</p>
+    <p><strong>Title Bar Heading</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Title Bar Path</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Text</strong> - Enter sub text of Title Bar.</p>
+    <p><strong>Sub Text Format</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Delimiter</strong> - Enter Delimiter of page breadcrumb in Title Bar.</p>
+    <p><img src="images/wp_theme_options9.jpg"></p>
+  </div>
+</section>
+
+<section id="blog-options">
+  <div class="document-content">
+    <h5><span class="step">Blog setting</span></h5>
+    <p><strong>Select Layout</strong> - Select layout of blog.</p>
+    <p><strong>Content Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Sidebar Right Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Read More Text</strong> - Enter text of label button read more in blog.</p>
+    <p><strong>Show share</strong> - Show or not share on your single blog.</p>
+    <p><strong>Show Navigation</strong> - Show or not post navigation on your single blog.</p>
+    <p><strong>Show Author</strong> - Show or not post author on your single blog.</p>
+    <p><strong>Show Comment</strong> - Show or not post comment on your single blog.</p>
+    <p><img src="images/wp_theme_options10.jpg"></p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <h5><span class="step">Page setting</span></h5>
+    <p><strong>Show Page Comment</strong> - Show or not page comment on your page.</p>
+    <p><img src="images/wp_theme_options11.jpg"></p>
+  </div>
+</section>
+
+<section id="custom-css">
+  <div class="document-content">
+    <h5><span class="step">Custom CSS</span></h5>
+    <p><strong>Custom CSS Code</strong> - Quickly add some CSS to your theme by adding it to this block.</p>
+    <p><img src="images/wp_theme_options12.jpg"></p>
+  </div>
+</section>
+
+<section id="contact-form-settings">
+	<div class="document-content">
+   <h5><span class="step">Contact Forms Settings</span></h5>
+   <p>You can do step by step as image below to build contact form</p>
+   <p><img src="images/wp_contact_form1.jpg"></p>
+   <p><img src="images/wp_contact_form2.jpg"></p>
+   <p>You can visit <a href="https://wordpress.org/plugins/contact-form-7/" target="_blank">Contact Form 7 Plugin</a> to further details.</p>
+   <p>Or copy and paste content to <b>Form</b> field like this:</p>
+   <p>Example: Value Content for Contact form</p>
+   <p><textarea data-lang="html">
+   <div class="row">
+        <div class="col-sm-6 input">
+           [text* your-name class:input_field_line placeholder "Name *"]
+        </div>
+        <div class="col-sm-6 input">
+          [email* your-email class:input_field_line placeholder "Email *"]
+        </div>
+    </div>
+    
+    <div class="row">
+       <div class="col-sm-6 input">
+         [text your-subject class:input_field_line placeholder "Subject"] 
+      </div>
+       <div class="col-sm-6 input">
+           [text your-phone class:input_field_line placeholder "phone number"]
+        </div>
+    </div>
+
+    <div class="row">
+      <div class="col-sm-12 input">
+         [textarea your-message id:your-message x4 class:input_field_line placeholder "Message"]
+       </div>
+    </div>
+
+    <div class="row">
+       <div class="col-sm-12">
+         [submit class:button class:primary class:outline "SEND"]
+       </div>
+    </div> 
+   </textarea></p>
+</section>
+
+			<section id="mailchimp-setting">
+					<div class="document-content">
+          <h5><span class="step">Mail Chimp Settings</span></h5>
+					<p><strong>Step 1</strong> Go to <b>MailChimp for WP > MailChimp Settings</b></p>
+					<p><img src="images/wp_mailchimp1.png"></p>
+					<p><strong>Step 2</strong></p>
+					<p><img src="images/wp_mailchimp2.png"></p>
+					<p><strong>Step 3</strong></p>
+					<p><img src="images/wp_mailchimp3.png"></p>
+					<p><strong>Step 4</strong></p>
+					<p><img src="images/wp_mailchimp4.png"></p>
+					<p><strong>Step 5</strong></p>
+					<p><img src="images/wp_mailchimp5.png"></p>
+					<p><strong>Step 6</strong></p>
+					<p><img src="images/wp_mailchimp6.png"></p>
+			</section>
+
+      <section id="woocommerce">
+        <div class="document-content">
+         <h5><span class="step"> Set Up WooCommerce ( eShop )</span></h5>
+         <p>Moga themes is 100% compatible with the WooCommerce plugin for WordPress.
+          It includes full design integration of the WooCommerce pages, shortcodes and widgets.</p>
+         <p>If you want to use Woocommerce you will have to install the plugin, to do so go to <strong> Plugins > Add New , search for Woocommerce.
+          The Plugin you need to install is WooCommerce - excelling eCommerce by WooThemes</strong> </p>
+         <p><img src="images/woocommerce1.png"></p>
+         <p>For full documentation visit the following websites:</p>
+         <ul>
+  					<li> <a href="http://www.woothemes.com/woocommerce/">WooCommerce Plugin Page</a></li>
+  					<li> <a href="http://docs.woothemes.com/documentation/plugins/woocommerce/woocommerce-user-guide/getting-started/">WooCommerce Documentation</a></li>
+  					<li> <a href="http://wordpress.org/support/plugin/woocommerce">WooCommerce Community Forums</a></li>
+  					<li> <a href="http://docs.woothemes.com/document/woocommerce-shortcodes/">WooCommerce Builtin Shortcodes</a></li>
+  				</ul>
+      </section>
+
+      <section id="update-theme">
+				<div class="document-content">
+          <h5><span class="step">Theme Update via WordPress</span></h5>
+          <p>Updating the theme via WordPress is very similar to the install process via WordPress.</p>
+          <p>Follow the steps below to update your theme via WordPress:</p>
+          <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+          <p><strong>Step 2</strong> - Go to Appearance > Themes.</p>
+          <p><strong>Step 3</strong> - Deactivate the Moga Theme by simply activating a different theme. Once you activate a different theme, you can delete the Moga theme.</p>
+          <p><strong>Step 4</strong> - Delete the Moga Theme. Do not worry, your content will not be lost!</p>
+          <p><strong>Step 5</strong> - Then simply upload the new Moga.zip” file in the Appearance > Themes section. Click on the Install Themes tab at the top and choose to upload the zip file. You have this step explained in section: Theme Installation via WordPress.</p>
+
+          <h5><span class="step">Theme Update via FTP</span></h5>
+          <p>Updating the theme via FTP is very similar to the install process via FTP.</p>
+          <p>Follow the steps below to update your theme via FTP:</p>
+          <p><strong>Step 1</strong> - Go to .../wp-content > themes location on your server using a FTP client and backup your "Moga" theme folder by saving it to your computer, or you can choose to simply delete it. Your content will not be lost.</p>
+          <p><strong>Step 2</strong> - Download the new version of Moga theme from your Themeforest and retrieve Moga folder by unpacking the zip that you download from Themeforest and Moga_(version.number).zip.</p>
+          <p><strong>Step 3</strong> - Then simply drag and drop the new "Moga" theme folder into .../wp-content > themes location. Choose to “Replace” the current one if you did not delete it.</p>
+          <p><strong>Step 4</strong> - Log into your WordPress Dasrdoard, go to Appearance > Themes and activate the new Moga theme.
+
+          <h2>Thank you for purchasing our theme</h2>
+          <p>If you have any questions that are beyond the scope of this documentation or have any troubles configuring your website applications with the above settings you can contact the MotivoWeb Support Team by signing up and submit a new topic. MotivoWeb Support Team will be glad to assist you.</p>
+          Please Send Email: <a href="mailto:suport@motivoweb.com">info@motivoweb.com</a></p>
+          <p><strong>Thanks so much for purchasing Moga!</strong></p>
+
+        </div>
+			</section>
+</body>
+</html>

@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<html>
+<head lang="en">
+<meta charset="UTF-8">
+<title>Zad - Documentions</title>
+<link rel="stylesheet" href="css/prism.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/jquery.easing.js"></script>
+<script src="js/jquery.scrollTo.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/clipboard.min.js"></script>
+<script src="js/perfectscroll.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<div class="wrapper-left">
+  <div class="logo"> <img src="images/logo.png" alt=""/> </div>
+  <div class="nav-wrapper">
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li> <a href="#installation">Installation</a>
+          <ul>
+            <li><a href="#theme-installation">Theme Installation</a></li>
+            <li><a href="#plugin-installation">Plugins Installation</a></li>
+            <li><a href="#wordPress-importer">Demo Content</a></li>
+            <li><a href="#one-click-installation">One Click Installation</a></li>
+            <li><a href="#update-premium-plugins">Update Premium Plugins</a></li>
+            <li><a href="#update-theme"> Updating Theme </a></li>
+          </ul>
+        </li>
+
+        <li><a href="#home-page">Theme Setting Up</a>
+          <ul>
+            <li><a href="#home-page">Home Page</a></li>
+            <li><a href="#menu-setting">Menu Setup</a></li>
+            <li><a href="#one-page">Build OnePage</a></li>
+            <li><a href="#sidebar-widget">Sidebar & Widgets</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#use-page-builder">Pages Setting Up</a>
+          <ul>
+            <li><a href="#use-page-builder">Create Page</a></li>
+            <li><a href="#Config-row">Config Row</a></li>
+            <li><a href="#Config-column">Config Column</a></li>
+            <li><a href="#elements">Page Element</a></li>
+            <li><a href="#full-section">Create Full width Section</a></li>
+            <li><a href="#row-separator">Separator Section</a></li>
+            <li><a href="#background-section">Set Background Section</a></li>
+            <li><a href="#build-an-example">Example HomePage</a></li>
+            <li><a href="#page-options">Page Options</a></li>
+          </ul>
+        </li>
+
+       <li><a href="#blog">Blog</a></li>
+       <li><a href="#portfolio">Portfolio</a></li>
+
+        <li><a href="#general-options">Theme Options</a>
+          <ul>
+            <li><a href="#general-options">General Options</a></li>
+            <li><a href="#color-options">Color Options</a></li>
+            <li><a href="#typography-options">Typography Options</a></li>
+            <li><a href="#logo-options">Logo Options</a></li>
+            <li><a href="#header-options">Header Options</a></li>
+            <li><a href="#main-menu-options">Main Menu Options</a></li>
+            <li><a href="#footer-options">Footer Options</a></li>
+            <li><a href="#title-bar-options">Title Bar Options</a></li>
+            <li><a href="#blog-options">Blog Options</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact-form-settings">Contact form 7</a></li>
+        <li><a href="#mailchimp-setting">MailChimp</a></li>
+        <li><a href="#woocommerce">WooCommerce</a></li>
+        <li><a href="#update-theme">Updates</a></li>
+      </ul>
+    </nav>
+  </div>
+  <footer> Copyright MOTIVOWEB 2022 </footer>
+</div>
+<div class="wrapper-right">
+<section id="introduction">
+  <h2>Zad - Multi-Purpose Business WordPress Theme</h2>
+  <ul>
+    <p><strong>Zad</strong> is a Powerful & Modern Multi-Purpose WordPress Theme , Business , Consulting  , Startup , Technology etc. WordPress theme created with latest design trends according to all your needs to create professional and hig performance website.</p>
+    <li>By: MOTIVOWEB</li>
+    <li><a href="https://themeforest.net/user/motivoweb">https://themeforest.net/user/motivoweb</a></li>
+    <li>Email: <a href="mailto:info@motivoweb.com">support@motivoweb.com</a></li>
+  </ul>
+  <p class="thank-you">Thank you for purchasing our theme. If you have any questions that are beyond the scope of this documentation, please feel free to contact us via email. Thanks so much!</p>
+
+  <h5><span class="step">Files Included</span></h5>
+  <div class="content">
+    <ul class="files-included">
+        <li>Zad WordPress Theme</li>
+        <li>Child Theme</li>
+        <li>Theme Documentation</li>
+        <li>Plugins (included WPBakery Page Builder and Revolution Slider plugins)</li>
+     </ul>
+  </div>
+
+  <h5><span class="step">Code navigation</span></h5>
+  <div class="content">
+    <p> Zad includes other folders. Please see explanation below for more details: </p>
+    <ul class="display-table">
+      <li><strong>assets</strong>: Store sass , js, resource default and another plugin for theme. Besides include file for demo data. </li>
+      <li><strong>framework</strong>: Store all functions</li>
+      <li><strong>languages</strong>: Store .pot for translate to another language</li>
+      <li><strong>vc_templates</strong>: Store template that override WPBakery Page Builder</li>
+    </ul>
+  </div>
+</section>
+<section id="theme-installation">
+	<h5><span class="step">Download Zad Theme</span></h5>
+  <div class="content">
+    <p>Get the <strong>Zad</strong> Theme installation package from your account(after login on Themeforest.net) at <a href="http://themeforest.net/downloads">downloads page</a> and save it to your computer. </p>
+    <p><img src="images/wp_downloads.jpg" alt="dashboard" class="img-center"></p>
+  </div>
+  <div class="content">
+    <h5><span class="step">Installation via Wordpress</span></h5>
+    <p><strong>Step 1</strong> - Login to your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Go to Appearance > Themes. Click Add new button, located at the top of the screen or Add New theme ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Click on Upload button at the top of the screen.</p>
+    <p><strong>Step 4</strong> - Choose Zad.zip.</p>
+    <p><strong>Step 5</strong> - Wait while the theme is uploaded and installed then activate the theme.</p>
+    <p><img src="images/wp_upload.jpg" alt="dashboard" class="img-center"></p>
+
+    <h5><span class="step">Installation via FTP</span></h5>
+    <p><strong>Step 1</strong> - Log into your Hosting server using an FTP client (like FileZilla ).</p>
+    <p><strong>Step 2</strong> - Locate <strong>Zad.zip</strong> that you found in your ThemeForest Package and unzip it somewhere on your hard drive. Once it is unzipped it will look like a folder named Zad with all theme files in it.</p>
+    <p><strong>Step 3</strong> - Locate your Wordpress installation and upload the theme directory Zad (you unzipped in the previous step) into <i>../wp-content/themes/</i> in your Wordpress installation.</p>
+    <p><strong>Step 4</strong> - Click on the Activate button to activate Zad. Congratulations, you have now activated Zad successfully! You can now proceed with Zad Plugin Installation.</p>
+    <p> You can watch the video about installation via FTP following this tutorial.</p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/VN9Um5DMXjs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""> </iframe>
+  </div>
+</section>
+<section id="plugin-installation">
+  <h5><span class="step">Install Zad Required Plugins</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - After activating the theme a notice should appear on the top of the screen, click on begin installing plugins ( see screenshots below ).</p>
+    <p><strong>Step 2</strong> - Select all the plugin,change Bulk Actions drop to Install then click apply ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Congratulation you are ready to use Zad, check the First Steps part of our documentation to see what you may want to do before starting to edit your WordPress Site.</p>
+    <p><img class="img-center" src="images/wp_install_plugins.jpg" alt="active all required plugins"></p>
+  </div>
+</section>
+<section id="wordPress-importer">
+  <h5><span class="step">WordPress Importer</span></h5>
+  <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+  <p><strong>Step 2</strong> - Go to Tools > Import. Then click on WordPress ( bottom of the list ).</p>
+  <p><strong>Step 3</strong> - A window should appear click the Install now button which is on bottom right. </p>
+  <p><strong>Step 4</strong> - Click Activate plugin & Run Importer. Then choose the <strong>content.xml</strong> file and click upload file and import Do not interrupt/cancel the import process!</p>
+  <p><strong>Step 5</strong> - Done! But you still need to set the Menu, Homepage.</p>
+  <p><img class="img-center" src="images/wp_import_demo.jpg" alt="import demo"></p>
+
+   <h5><span class="step">Theme Options Importer</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Import/Export and import theme options.</p>
+   <p><img class="img-center" src="images/wp_import_demo2.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Widget Importer</span></h5>
+    <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Install plugin Widget Importer & Exporter.</p>
+    <p><strong>Step 3</strong> - Go to Tools > Widget Importer/Exporter and import widget.</p>
+    <p><img class="img-center" src="images/wp_import_demo3.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Revolution Importer</span></h5>
+    <p><strong>Step 1</strong> - Go to "Revolution Slider"</p>
+    <p><strong>Step 2</strong> - Click "Import Slider" button</p>
+    <p><strong>Step 3</strong> - When a popup appear, click "Browse" and select one of zip sliders(these files include in main file downloaded) file.</p>
+    <p><strong>Step 4</strong> - Click "Import Slider" button to start import the selected slider</p>
+    <p>Repeat the steps to import all</p>
+    <p><img class="img-center" src="images/wp_import_demo4.jpg" alt="import demo"></p>
+</section>
+
+<section id="one-click-installation">
+   <h5><span class="step">One Click Installation</span></h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Demo Importer</p>
+   <p><img class="img-center" src="images/wp_import_demo5.jpg" alt="import demo"></p>
+</section>
+
+<section id="update-premium-plugins">
+   <h5><span class="step">Premium plugins Update Process</span></h5>
+   <p>Please note that Zad theme does include updates for our Premium Plugins (<a title="rev slider" href="https://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">WPBakery Page Builder</a>), however, this does not mean that you will receive an individual license for these Premium Plugins. Due to Envato’s licensing rules, we can only issue updates for these plugins when we issue a theme update. Please continue reading below for further information on the process of how these updates are given.</p>
+   
+   <p>When you purchase a theme that bundles <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">WPBakery Page Builder</a>, you get to use these Premium Sliders with the theme. However, your purchase of Zad theme does not give you an <strong>individual license</strong> for the <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">WPBakery Page Builder</a> to use or download as you wish.</p>
+   
+   <p>Due to license rules, we can only issue new plugin updates when we issue new theme updates. So anytime Zad theme are updated, the latest plugin for the <a title="rev slider" href="http://codecanyon.net/item/slider-revolution-responsive-wordpress-plugin/2751380" target="_blank">Revolution Slider</a> and <a href="https://codecanyon.net/item/visual-composer-page-builder-for-wordpress/242431">WPBakery Page Builder</a> will be included. This is according to the licensing rules enforced by Envato, and is something out of our control and must abide by.</p>
+   
+   <p><strong>To update the plugins:</strong> </p>
+   <p><strong> Step 1: </strong> - Deactivate WP Bakery Page Builder & Revolution Slider and remove it:.</p>
+   <p><img class="img-center" src="images/wp_update_plugin1.jpg" alt="page builder"/></p>
+   <p><strong> Step 2: </strong> - Re-install WP Bakery Page Builder & Revolution Slider : </p>
+   <p><img class="img-center" src="images/wp_update_plugin2.jpg" alt="page builder"/></p>
+</section>
+
+<section id="update-theme">
+   <h5><span class="step">Update Zad Theme</span></h5>
+   <p>You can download the latest version of the Zad.zip at your downloads page, after downloading there are 2 ways of updating the theme manually: </p>
+   <br>
+   <p><strong>Updating via WordPress</strong> </p>
+   <p><strong> Step 1: </strong> Navigate to Appearance > Themes </p>
+   <p><strong> Step 2: </strong> Deactivate Ave by activating a default WordPress theme, such as; Twenty Fifteen, Twenty Seventeen. The reason for this action is to enable the deleting functionality - WordPress does not allow to delete the active theme. </p>
+   <p> <strong> Step 3: </strong> Now you will be able to delete the Zad theme, by selecting the Theme Details and then clicking on Delete (Right Bottom Corner). This won't remove the previous theme options, so the information will not alter once you install the newest version.</p>
+   <p><strong> Step 4: </strong> Press Add New on this same page, then select Upload Theme, find the Zad.zip file on your computer and click Install Now button.</p>
+	<br>
+   <p><strong>Updating via FTP</strong> </p>
+   <p><strong> Step 1: </strong> Connect to your hosting via an FTP software</p>
+   <p><strong> Step 2: </strong> Unzip the Zad.zip file on your computer</p>
+   <p><strong> Step 3: </strong> Upload the extracted Ave theme folder to wp-content/themes/Zad, the theme will be updated by overwriting all the files of the previous version.</p>
+</section>
+
+<section id="use-page-builder">
+  <div class="content">
+    <h2>Use Page Builder</h2>
+    <h5><span class="step">Creat a new page with page builder</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel.</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Click on Backend Editor.</p>
+    <p><img class="img-center" src="images/wp_page_builder1.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Add and modify Row Layout</h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder2.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon) to Edit the Row element ( in our example we use row with 3 columns filled with text block ) </p>
+    <p><img class="img-center" src="images/wp_page_builder4.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - To change the Row layout ( number of columns ) you need to click the second Icon from the left then select a layout or custom to make your own </p>
+    <p><img class="img-center" src="images/wp_page_builder5.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Duplicate Element</span></h5>
+    <p><strong>Pages Icon</strong> - To Duplicate Row or Module you need to click the Pages icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder7.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Remove Element</span></h5>
+    <p><strong>Trash Box Icon</strong> - To Remove Row, Column or Module you need to click the Trash Box icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder8.jpg" alt="page builder"></p>
+
+    <h5><span class="step">About Row / Column / Custom heading / Text Block Design options</h5>
+    <p><strong>Design Options</strong> - When you edit row / column / custom heading / text block module, you can edit the design options.</p>
+    <p><img class="img-center" src="images/wp_page_builder9.jpg" alt="page builder"></p>
+    <p>Row / Custom Heading / Text Block element have a default Bottom Margin of 35 pixel, you may want to set it to 0 if you don't want to have bottom space.</p>
+    <p><img class="img-center" src="images/wp_page_builder10.jpg" alt="page builder"></p>
+    <p>Left and Right Margin should NEVER be modified, please left blank</p>
+    <p><img class="img-center" src="images/wp_page_builder12.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="Config-row">
+  <h5><span class="step">Configure row</span></h5>
+  <div class="content">
+    <p> Content management is a breeze with Fortuna and it requires absolutely no coding skills. Using a highly customized version of the WPBakery Page Builder plugin the theme offers a user friendly Drag'n'Drop interface for easy page creation and editing. Follow these simple steps to create a Page with Zad: </p>
+    <p><strong>Step 1</strong> - Go to <b>Pages > Add new</b> in your Dashboard. Add a Title to your Page (top field).</p>
+    <p><strong>Step 2</strong> - Switch to <b>Backend Editor</b> if you are currently under Classic Mode (button below Title field).</p>
+    <p><strong>Step 3</strong> - Start adding page content by clicking on the Plus button or <b>Add Element</b>.</p>
+    <p><img src="images/wp_page_builder21.jpg" alt=""/></p>
+    <p><strong>Step 4</strong>The <b>Add Element</b> Popup appears, click on the first element in order to add a new <b>Row</b> to your page. A Row is a main building block of a page, you can split your Rows into Columns, place various elements into your rows, set Row Backgrounds, effects etc.</p>
+    <p><img src="images/wp_page_builder14.jpg" alt=""/></p>
+    <p><strong>Step 5</strong> - Once you have the new Row added to your page you can split that Row into Columns in order to organize elements nicely in it. Once you split your Row into column you can start adding different Page Elements into your columns. If you want to edit your Row/Column Settings click on the small Pen icon (top right corner of the Row/Column). You can also Duplicate your Row with the Icon (duplicate icon) next to it or Remove the Row/Column with the icon to the right (trash bin icon).</p>
+    <p><img src="images/wp_page_builder22.jpg" alt=""/></p>
+  </div>
+  
+  <h5><span class="step">Row Animation</span></h5>
+  <div class="content">
+  <p>You can add row content animation for row. Simply open the row settings and go to animation tab. You can adjust the settings as you like:</p>
+  <p><img src="images/wp_page_builder22_3.jpg" alt=""/></p>
+  </div>
+</section>
+
+<section id="Config-column">
+  <h5><span class="step">Columns on Mobile/Desktop</span></h5>
+  <div class="content">
+  <p> You can hide the columns on specific devices. Simply open the column settings and go to Responsive Options tab. You can adjust the settings as you like:</p>
+  <p><img src="images/wp_page_builder22_1.jpg" alt=""/></p>
+  </div>
+
+  <h5><span class="step">Columns Parallax Options</span></h5>
+  <div class="content">
+  <p>You can add Parallax animation for columns. Simply open the column settings and go to Columns Parallax tab. You can adjust the settings as you like:</p>
+  <p><img src="images/wp_page_builder22_2.jpg" alt=""/></p>
+  </div>
+</section>
+
+<section id="elements">
+  <h5><span class="step">Add / Edit Page Elements</span></h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - Click on one of the Plus Icons within the column you want to add a new element to.</p>
+    <p><img src="images/wp_page_builder25.jpg" alt=""/></p>
+    <p><strong>Step 2</strong> - The Page Elements dialog will appear, click on the element you want to add to your Column/Row.</p>
+    <p><img src="images/wp_page_builder26.jpg" alt=""/></p>
+    <p><strong>Step 3</strong>- The Element Settings Dialog of the Element you are adding appears. Customize your element anyway you want, then click <b>Save</b>.</p>
+    <p><strong>Step 4</strong> - Your element is now in the Column you added it to. Once you hover your newly added element you will see a small popup that let's you manage it. You can do the following with your elements:</p>
+    <p><b>Move</b> - Drag your element via the Direction Icon to move it around within the Column,Row or Page.</p>
+    <p><b>Edit</b> - Click on the Pen Icon to edit your Element's properties.</p>
+    <p><b>Clone</b> - Click on the Copy Icon to duplicate your Element.</p>
+    <p><b>Delete</b> - Click on the Trash Bin Icon to remove your Element.</p>
+    <p><img src="images/wp_page_builder27.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="full-section">
+  <div class="content">
+    <h5><span class="step">Create Full width Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder13.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> -Click on the Edit This Row (pencil icon)</p>
+    <p><img class="img-center" src="images/wp_page_builder15.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - Change the Type setting to Full width content then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder16.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+
+<section id="row-separator">
+  <div class="content">
+    <h5><span class="step">Create Row Separator Section</span></h5>
+    <p><strong>Step 1</strong> - Go to your page, Click on the Edit This Row (pencil icon)</p>
+    <p><strong>Step 2</strong> - Select Custom options tap</p>
+    <p><strong>Step 3</strong> - Select row style of this row, position separator (top - bottom - top and bottom), color separator then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder_row.jpg" alt="page builder"></p>
+  </div>
+</section>
+
+<section id="background-section">
+  <div class="content">
+      <h5><span class="step">Set Color Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Click on Design Options , select Background color and content text color</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+
+	  <h5><span class="step">Set Fixed Background Section</span></h5>
+      <p><strong>Step 4</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Update or Publish your page and you should now have a section with background fixed</p>
+
+      <h5><span class="step">Parallax Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Add parallax type background for row (Note: If no image is specified, parallax will use background image from Design Options).</p>
+      <p><img class="img-center" src="images/wp_page_builder19.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with parallax background</p>
+
+      <h5><span class="step">Video Background Section</span></h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - If checked, video will be used as row background.</p>
+      <p><img class="img-center" src="images/wp_page_builder20.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - You can edit the Design options ( remove margin and add padding "optional" ) and then Saves Changes and Update / Publish your page. You should now have a Full width Section with Video</p>
+    </div>
+  </section>
+
+  <section id="home-page">
+    <div class="document-content">
+      <h5><span class="step">Setting a static page as Home</span></h5>
+        <p>If you installed <strong>Zad Demo Data,</strong> you don’t need to create a new Home Page,
+          you just need to choose from the list Home Pages that were automatically created from the demo content, following these steps:</p>
+          <ul>
+			  <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+			  <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+			  <li>Choose any homepage as you want... from the dropdown for Front page</li>
+			  <li>Click <strong>Save Changes</strong></li>
+          </ul>
+          <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+          <p><strong>Save all your changes!</strong></p>
+    </div>
+  </section>
+  
+  <section id="menu-setting">
+    <div class="document-content">
+         <h5><span class="step">Creating your menu</span></h5>
+         <p><strong>Step 1</strong> - Login to the WordPress Dasrdoard.</p>
+         <p><strong>Step 2</strong> - From the 'Appearance' menu on the left-hand side of the Dasrdoard, select the 'Menus' option to bring up the Menu Editor.</p>
+         <p><img class="img-center" src="images/wp_mega_menu1.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select Create a new menu at the top of the page.</p>
+         <p><strong>Step 4</strong> - Enter a name for your new menu in the Menu Name box.</p>
+         <p><strong>Step 5</strong> - Click the Create Menu button.</p>
+         <p>Your menu is now defined, and you can now add pages to it (steps below).</p>
+
+         <h5><span class="step">Adding pages to your menu</span></h5>
+         <p>The Screen Options allow you to choose which items you can use to add to a menu. Certain items, like Posts are hidden by default. The Screen Options are located in the top right corner of your WordPress Dasrdoard.</p>
+         <p><strong>Step 1</strong> - Locate the pane entitled Pages.
+         <p><strong>Step 2</strong> - Within this pane, select the View All link to bring up a list of all the currently published Pages on your site.
+         <p><img class="img-center" src="images/wp_mega_menu2.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select the Pages that you want to add by clicking the checkbox next to each Page's title.
+         <p><strong>Step 4</strong> - Click the Add to Menu button located at the bottom of this pane to add your selection(s) to the menu that you created in the previous step.</p>
+         <p><strong>Step 5</strong> - Click the Save Menu button once you've added all the menu items you want.</p>
+         <p>Your custom menu has now been saved.</p>
+
+         <h5><span class="step">Assigning a Menu to a Location</span></h5>
+         <p>Once you've created a menu and filled it with items, it's time to assign it to one of the theme pre-defined locations.</p>
+         <p><strong>Step 1</strong> - Go to Appearance > Menus and click Manage Locations.</p>
+         <p><strong>Step 2</strong> - Assign each Theme Location with a menu. You can assign menus to multiple Theme Locations.</p>
+         <p><strong>Step 3</strong> - Click the Save Changes button.</p>
+         <p><img class="img-center" src="images/wp_mega_menu3.jpg" alt="mega menu"></p>
+         <h5><span class="step">Mega Menu</span></h5>
+         <p>Zad features Mega Menus. The mega menus are available only for top level navigations items only in "Main Menu" area.</p>
+         <p>Follow the steps below to create a mega menu:</p>
+         <p><strong>Step 1</strong> - Add a an item to the menu editor. This has to be a top level item!</p>
+         <p><strong>Step 2</strong> - Click on arrow icon in the top right-hand and exapnd.</p>
+         <p><strong>Step 3</strong> - Seclect the columns number you want to use (from 2 to 4) in Submenu Type.</p>
+         <p><img class="img-center" src="images/wp_mega_menu4.jpg" alt="mega menu"></p>
+         <p><strong>Step 4</strong> - Now, you need to add child menu items, which will represent columns in the mega menu.</p>
+         <p>First level of child items will represent Titles in each of 3 columns.</p>
+         <p>Add 3 sub child menu items, like on the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu5.jpg" alt="mega menu"></p>
+         <p><strong>Step 5</strong> - Now, add child items to each of those columns. This will represent your actual sub-menu pages. Take a look at the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu6.jpg" alt="mega menu"></p>
+         <p><strong>Step 6</strong> - If you want to Remove the Titles (First Column, Second Column Third Column) Go back to the Mega menu setting and check Hide Mega Menu heading.</p>
+    </div>
+  </section>
+  
+  <section id="one-page">
+    <div class="document-content">
+      <h5><span class="step">Building OnePage</span></h5>
+      <p>Home OnePage aims to focus the user's attention to the content that they want. When you choose an item on Main Menu of OnePage, it immediately navigates to the section that you've chosen</p>
+      <ul>
+        <li><b>OnePage</b> style was used for <a href="http://motivoweb.com/Zad">Home Version 01</a> Demo</li>
+      </ul>
+      <p>If you want to build your Home OnePage please consult our guide below:</p>
+      <p><strong>Step 1</strong> - You just have to create a Menu with Links as items.</p>
+      <p><img src="images/wp-one-page1.jpg"></p>
+      <p><strong>Step 2</strong> - Go to your homepage, anywhere you want the menu item to navigate to section, please edit row by WPBakery Page Builder and type id on field: Row ID</p>
+      <p><img src="images/wp-one-page2.jpg"></p>
+    </div>
+  </section>
+
+<section id="sidebar-widget">
+  <div class="document-content">
+      <h5><span class="step">Sidebars and Widgets</span></h5>
+      <p>theme comes with Custom widget created specially for the theme.</p>
+      <p>To set the Widget go to Appearance > Widgets.</p>
+      <p><img src="images/wp-sidebar-widgets1.jpg"></p>
+      <p><img src="images/wp-sidebar-widgets2.jpg"></p>
+  </div>
+</section>
+
+<section id="build-an-example">
+  <div class="content">
+    <h5>Elements area on page</h5>
+    <p><strong>THIS IS GUIDE ON HOW TO BUILD HOME PAGE MANUALLY FOR <a href="http://www.motivoweb.com/Zad/demo">Zad HOME PAGE 01</a></strong></p>
+    <p><img src="images/wp_page_builder28.jpg"></p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="content">
+      <h5><span class="step">Add Portfolio Items</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click the 'Portfolio' tab.</p>
+      <p><strong>Step 3</strong> - Click the 'Add New Portfolio Item' sub-tab.</p>
+      <p><strong>Step 4</strong> - Start filling in the blanks: enter your portfolio title in the upper field, and enter your portfolio body content in the main post editing box below it.</p>
+      <p><strong>Step 5</strong> - Add categories to your item, the tags will be used as a filter on Portfolio Template pages.</p>
+      <p><strong>Step 6</strong> - Upload a featured image for your portfolio item then publish it.</p>
+      <p><strong>Step 7</strong> - Scroll down until you see the Portfolio Settings to Select thumbnail Link Type .</p>
+      <p><img src="images/wp-portfolio.jpg"></p>
+
+      <h5><span class="step">Create Portfolio page</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the WPBakery Page Builder plugin activated ).</p>
+      <p><strong>Step 4</strong> - Click on the Add Element button</p>
+      <p><strong>Step 5</strong> - Select the Portfolio module.</p>
+      <p><img src="images/wp-portfolio2.jpg"></p>
+      <p><strong>Step 6</strong> - The Portfolio Settings should appear. You can customize the Portfolio by modifying the settings</p>
+      <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="content">
+    <h5><span class="step">Create Blog page</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the WPBakery Page Builder plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button. </p>
+    <p><img src="images/wp_page_builder13.jpg"></p>
+    <p><strong>Step 5</strong> - Select the Blog module. </p>
+    <p><img src="images/wp-blog.jpg"></p>
+    <p><strong>Step 6</strong> - The Blog Settings should appear. You can customize the Blog by modifying the settings.</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <p>For each page you can change the title style, title background color, select to use a slider and much more! Check the screenshot and read the documentation to see how it works </p>
+    <p><img src="images/wp-page-options.jpg"></p>
+
+    <h5><span class="step">General setting</h5>
+    <p><strong>Body Layout</strong> - Select body layout for page ( Boxed - Wide - Lines - Shapes ).</p>
+    <p><strong>Container Width	</strong> - Select container width layout for page ( 1170px - 1240px - 1440px).</p>
+    <p><strong>Mouse Cursor </strong> - Select mouse cursor for page ( Style1 - Style2 - Style3).</p>	
+    <p><strong>Theme Color	</strong> - Select theme color for page (Blue - Dark Blue - Purple - Rose - Red - Orange - Gold ).</p>
+    <p><strong>Theme Primary Font </strong> - Select theme primary font for page (Poppins - Nunito - Muli - Hind - Cookie - Lato - Oswald... ).</p>
+    <p><strong>Body Background	</strong> - Select body background for page.</p>
+    <h5><span class="step">Header setting</h5>
+    <p><strong>Select Header</strong> - Select header layout for page.</p>
+    <p><strong>Logo</strong> - Select an image logo for page.</p>
+    <p><strong>Select Menu</strong> - Select menu for page.</p>
+    <p><strong>Select Position</strong> - Select position menu for page.</p>
+    <p><strong>Disable Stick Menu</strong> - Disable Stick Menu for page.</p>
+
+    <h5><span class="step">Title Bar setting</h5>
+    <p><strong>Background</strong> - Select Background title bar for page.</p>
+    <p><strong>Select title bar style</strong> - Select style title bar for page ( Snow - Particles - Animator ).</p>
+
+    <h5><span class="step">Footer setting</h5>
+    <p><strong>Select Footer</strong> - Select footer layout for page ( Footer V1 - Footer V2 - Footer V3 ).</p>
+</div>
+</section>
+
+<section id="general-options">
+  <h2>Theme Options</h2>
+  <div class="document-content">
+    <p>The theme comes with an extensive Theme Options Panel. From the Theme options panel you will be able to set or change the color of the theme, layout, header style, social icons and a lot more. You should take the time to go through all of these options to ensure that you are getting the most out of the theme.</p>
+    <p>Click <strong> Appearance > Theme Options </strong>to access the Theme Options Panel.</p>
+
+    <h5><span class="step">General setting</span></h5>
+    <p><strong>Layout</strong> - Body layout with wide or boxed.</p>
+    <p><strong>Page Loader</strong> - Enable/Disable page loader.</p>
+    <p><img src="images/wp_theme_options.jpg"></p>
+    <br>
+    <p>- For each page you can change ( Body Layout - Container Width - Mouse Cursor ) from page > page option.</p>
+    <p><img src="images/wp-page-options1.jpg"></p>
+  </div>
+</section>
+
+<section id="color-options">
+  <div class="document-content">
+    <h5><span class="step">Color setting</span></h5>
+    <p><strong>Theme Stylesheet</strong> - Set stylesheet to change colors.</p>
+    <p><strong>Body Background</strong> - Body background with image, color, etc.</p>
+    <p><strong>Primary Color</strong> - Set primary color.</p>
+    <p><strong>Secondary Color</strong> - Set secondary color.</p>
+    <p><img src="images/wp_theme_options2.jpg"></p>
+    <br>
+    <p>- For each page you can change theme color from page > page option.</p>
+    <p><img src="images/wp-page-options2.jpg"></p>
+  </div>
+</section>
+
+<section id="typography-options">
+  <div class="document-content">
+    <h5><span class="step">Typography</span></h5>
+    <p><strong>Body Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>H1/H2/H3/H4/H5/H6 Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><img src="images/wp_theme_options3.jpg"></p>
+    <br>
+    <p>- For each page you can change theme primary font type from page > page option.</p>
+    <p><img src="images/wp-page-options3.jpg"></p>
+  </div>
+</section>
+
+<section id="logo-options">
+  <div class="document-content">
+    <h5><span class="step">Logo setting</span></h5>
+    <p><strong>Logo</strong> - Select an image file for your logo.</p>
+    <p><strong>favicon</strong> - go to Appearance » Customize and click on the ‘Site Identity’ tab.</p>
+    <p><img src="images/wp_theme_options4.jpg"></p>
+    <br>
+    <p>- For each page you can change logo from page > page option.</p>
+    <p><img src="images/wp-page-options4.jpg"></p>
+  </div>
+</section>
+
+<section id="header-options">
+  <div class="document-content">
+    <h5><span class="step">Header setting</span></h5>
+    <p><strong>Header Layout</strong> - Select header layout in your site.</p>
+    <p><img src="images/wp_theme_options5.jpg"></p>
+    <br>
+    <p>- For each page you can change header from page > page option.</p>
+    <p><img src="images/wp-page-options5.jpg"></p>
+  </div>
+</section>
+
+<section id="main-menu-options">
+  <div class="document-content">
+    <h5><span class="step">Main Menu setting</span></h5>
+    <p><strong>Fixed</strong> - Enable/Disable fixed menu.</p>
+    <p><strong>Stick</strong> - Enable/Disable stick menu.</p>
+    <p><strong>First Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Background</strong> - Seclect background for menu.</p>
+    <p><strong>Background Sub Level</strong> - Seclect background for dropdown menu.</p>
+    <p><img src="images/wp_theme_options6.jpg"></p>
+  </div>
+</section>
+
+<section id="footer-options">
+  <div class="document-content">
+    <h5><span class="step">Footer setting</span></h5>
+    <p><strong>Footer Layout</strong> - Select footer layout in your site.</p>
+    <p><strong>Footer Top Margin</strong> - Enter the value of margin for Footer Top.</p>
+    <p><strong>Footer Top Padding</strong> - Enter the value of padding for Footer Top.</p>
+    <p><strong>Footer Background</strong> - Seclect background for Footer .</p>
+    <p><strong>Font Options title</strong> - Set value of Font Family, Font Subsets, etc. for Footer Title.</p>
+    <p><strong>Font Options</strong> - Set value of Font Family, Font Subsets, etc. for Footer Font.</p>
+    <p><img src="images/wp_theme_options7.jpg"></p>
+    <p><img src="images/wp_theme_options8.jpg"></p>
+    <br>
+    <p>- For each page you can change Footer from page > page option.</p>
+    <p><img src="images/wp-page-options7.jpg"></p>
+  </div>
+</section>
+
+<section id="title-bar-options">
+  <div class="document-content">
+    <h5><span class="step">Title Bar setting</span></h5>
+    <p><strong>Dimensions (Height) Option</strong> - Enter the value of Height for Title Bar.</p>
+    <p><strong>Padding</strong> - Enter the value of padding for Title Bar.</p>
+    <p><strong>Background</strong> - Seclect background for Title Bar.</p>
+    <p><strong>Canvas Style</strong> - Seclect canvas style for Title Bar ( Snow - Particles - Animator ).</p>
+    <p><strong>Title Bar Heading</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Title Bar Path</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Text</strong> - Enter sub text of Title Bar.</p>
+    <p><strong>Sub Text Format</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Delimiter</strong> - Enter Delimiter of page breadcrumb in Title Bar.</p>
+    <p><img src="images/wp_theme_options9.jpg"></p>
+  </div>
+</section>
+
+<section id="blog-options">
+  <div class="document-content">
+    <h5><span class="step">Blog setting</span></h5>
+    <p><strong>Select Layout</strong> - Select layout of blog.</p>
+    <p><strong>Content Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Sidebar Right Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Read More Text</strong> - Enter text of label button read more in blog.</p>
+    <p><strong>Show share</strong> - Show or not share on your single blog.</p>
+    <p><strong>Show Navigation</strong> - Show or not post navigation on your single blog.</p>
+    <p><strong>Show Author</strong> - Show or not post author on your single blog.</p>
+    <p><strong>Show Comment</strong> - Show or not post comment on your single blog.</p>
+    <p><img src="images/wp_theme_options10.jpg"></p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <h5><span class="step">Page setting</span></h5>
+    <p><strong>Show Page Comment</strong> - Show or not page comment on your page.</p>
+    <p><img src="images/wp_theme_options11.jpg"></p>
+  </div>
+</section>
+
+<section id="contact-form-settings">
+	<div class="document-content">
+   <h5><span class="step">Contact Forms Settings</span></h5>
+   <p>You can do step by step as image below to build contact form</p>
+   <p><img src="images/wp_contact_form1.jpg"></p>
+   <p><img src="images/wp_contact_form2.jpg"></p>
+   <p>You can visit <a href="https://wordpress.org/plugins/contact-form-7/" target="_blank">Contact Form 7 Plugin</a> to further details.</p>
+   <p>Or copy and paste content to <b>Form</b> field like this:</p>
+   <p>Example: Value Content for Contact form</p>
+   <p><textarea data-lang="html">
+   <div class="row">
+        <div class="col-sm-6 input">
+           [text* your-name class:input_field_line placeholder "Name *"]
+        </div>
+        <div class="col-sm-6 input">
+          [email* your-email class:input_field_line placeholder "Email *"]
+        </div>
+    </div>
+    
+    <div class="row">
+       <div class="col-sm-6 input">
+         [text your-subject class:input_field_line placeholder "Subject"] 
+      </div>
+       <div class="col-sm-6 input">
+           [text your-phone class:input_field_line placeholder "phone number"]
+        </div>
+    </div>
+
+    <div class="row">
+      <div class="col-sm-12 input">
+         [textarea your-message id:your-message x4 class:input_field_line placeholder "Message"]
+       </div>
+    </div>
+
+    <div class="row">
+       <div class="col-sm-12">
+         [submit class:button class:primary class:outline "SEND"]
+       </div>
+    </div> 
+   </textarea></p>
+</section>
+
+			<section id="mailchimp-setting">
+					<div class="document-content">
+          <h5><span class="step">Mail Chimp Settings</span></h5>
+					<p><strong>Step 1</strong> Go to <b>MailChimp for WP > MailChimp Settings</b></p>
+					<p><img src="images/wp_mailchimp1.png"></p>
+					<p><strong>Step 2</strong></p>
+					<p><img src="images/wp_mailchimp2.png"></p>
+					<p><strong>Step 3</strong></p>
+					<p><img src="images/wp_mailchimp3.png"></p>
+					<p><strong>Step 4</strong></p>
+					<p><img src="images/wp_mailchimp4.png"></p>
+					<p><strong>Step 5</strong></p>
+					<p><img src="images/wp_mailchimp5.png"></p>
+					<p><strong>Step 6</strong></p>
+					<p><img src="images/wp_mailchimp6.png"></p>
+			</section>
+
+      <section id="woocommerce">
+        <div class="document-content">
+         <h5><span class="step"> Set Up WooCommerce ( eShop )</span></h5>
+         <p>Zad themes is 100% compatible with the WooCommerce plugin for WordPress.
+          It includes full design integration of the WooCommerce pages, shortcodes and widgets.</p>
+         <p>If you want to use Woocommerce you will have to install the plugin, to do so go to <strong> Plugins > Add New , search for Woocommerce.
+          The Plugin you need to install is WooCommerce - excelling eCommerce by WooThemes</strong> </p>
+         <p><img src="images/woocommerce1.jpg"></p>
+         <p>For full documentation visit the following websites:</p>
+         <ul>
+  					<li> <a href="http://www.woothemes.com/woocommerce/">WooCommerce Plugin Page</a></li>
+  					<li> <a href="http://docs.woothemes.com/documentation/plugins/woocommerce/woocommerce-user-guide/getting-started/">WooCommerce Documentation</a></li>
+  					<li> <a href="http://wordpress.org/support/plugin/woocommerce">WooCommerce Community Forums</a></li>
+  					<li> <a href="http://docs.woothemes.com/document/woocommerce-shortcodes/">WooCommerce Builtin Shortcodes</a></li>
+  				</ul>
+      </section>
+
+      <section id="update-theme">
+				<div class="document-content">
+          <h5><span class="step">Theme Update via WordPress</span></h5>
+          <p>Updating the theme via WordPress is very similar to the install process via WordPress.</p>
+          <p>Follow the steps below to update your theme via WordPress:</p>
+          <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+          <p><strong>Step 2</strong> - Go to Appearance > Themes.</p>
+          <p><strong>Step 3</strong> - Deactivate the Zad Theme by simply activating a different theme. Once you activate a different theme, you can delete the Zad theme.</p>
+          <p><strong>Step 4</strong> - Delete the Zad Theme. Do not worry, your content will not be lost!</p>
+          <p><strong>Step 5</strong> - Then simply upload the new Zad.zip” file in the Appearance > Themes section. Click on the Install Themes tab at the top and choose to upload the zip file. You have this step explained in section: Theme Installation via WordPress.</p>
+
+          <h5><span class="step">Theme Update via FTP</span></h5>
+          <p>Updating the theme via FTP is very similar to the install process via FTP.</p>
+          <p>Follow the steps below to update your theme via FTP:</p>
+          <p><strong>Step 1</strong> - Go to .../wp-content > themes location on your server using a FTP client and backup your "Zad" theme folder by saving it to your computer, or you can choose to simply delete it. Your content will not be lost.</p>
+          <p><strong>Step 2</strong> - Download the new version of Zad theme from your Themeforest and retrieve Zad folder by unpacking the zip that you download from Themeforest and Zad_(version.number).zip.</p>
+          <p><strong>Step 3</strong> - Then simply drag and drop the new "Zad" theme folder into .../wp-content > themes location. Choose to “Replace” the current one if you did not delete it.</p>
+          <p><strong>Step 4</strong> - Log into your WordPress Dasrdoard, go to Appearance > Themes and activate the new Zad theme.
+
+          <h2>Thank you for purchasing our theme</h2>
+          <p>If you have any questions that are beyond the scope of this documentation or have any troubles configuring your website applications with the above settings you can contact the MotivoWeb Support Team by signing up and submit a new topic. MotivoWeb Support Team will be glad to assist you.</p>
+          Please Send Email: <a href="mailto:suport@motivoweb.com">suport@motivoweb.com</a></p>
+          <p><strong>Thanks so much for purchasing Zad!</strong></p>
+
+        </div>
+			</section>
+</body>
+</html>

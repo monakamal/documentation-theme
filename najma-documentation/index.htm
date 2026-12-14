@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="http://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<html>
+<head lang="en">
+<meta charset="UTF-8">
+<title>NAJMA - DOCUMENTATIONS</title>
+<link rel="stylesheet" href="css/prism.css"/>
+<link rel="stylesheet" href="css/style.css"/>
+<script src="js/jquery-1.11.0.min.js"></script>
+<script src="js/jquery.easing.js"></script>
+<script src="js/jquery.scrollTo.js"></script>
+<script src="js/prism.js"></script>
+<script src="js/clipboard.min.js"></script>
+<script src="js/perfectscroll.min.js"></script>
+<script src="js/script.js"></script>
+</head>
+<body>
+<div class="wrapper">
+<div class="wrapper-left">
+  <div class="logo"> <img src="images/logo.png" alt=""/> </div>
+  <div class="nav-wrapper">
+    <nav>
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li> <a href="#installation">Installation</a>
+          <ul>
+            <li><a href="#theme-installation">Theme Installation</a></li>
+            <li><a href="#plugin-installation">Plugins Installation</a></li>
+            <li><a href="#wordPress-importer">Demo Content</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#home-page">Theme Setting Up</a>
+          <ul>
+            <li><a href="#home-page">Home Page</a></li>
+            <li><a href="#menu-setting">Menu Setup</a></li>
+            <li><a href="#one-page">Build OnePage</a></li>
+            <li><a href="#sidebar-widget">Sidebar & Widgets</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#use-page-builder">Pages Setting Up</a>
+          <ul>
+            <li><a href="#use-page-builder">Create Page</a></li>
+            <li><a href="#row-column">Config Row and Column</a></li>
+            <li><a href="#elements">Page Element</a></li>
+            <li><a href="#full-section">Create Full width Section</a></li>
+            <li><a href="#background-section">Set Background Section</a></li>
+            <li><a href="#building-homepage">Build HomePage</a></li>
+            <li><a href="#build-an-example">Example HomePage</a></li>
+            <li><a href="#page-options">Page Options</a></li>
+          </ul>
+        </li>
+
+       <li><a href="#blog">Blog</a></li>
+       <li><a href="#portfolio">Portfolio</a></li>
+       <li><a href="#team">Team</a></li>
+
+        <li><a href="#general-options">Theme Options</a>
+          <ul>
+            <li><a href="#general-options">General Options</a></li>
+            <li><a href="#color-options">Color Options</a></li>
+            <li><a href="#typography-options">Typography Options</a></li>
+            <li><a href="#logo-options">Logo Options</a></li>
+            <li><a href="#header-options">Header Options</a></li>
+            <li><a href="#main-menu-options">Main Menu Options</a></li>
+            <li><a href="#footer-options">Footer Options</a></li>
+            <li><a href="#title-bar-options">Title Bar Options</a></li>
+            <li><a href="#blog-options">Blog Options</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#contact-form-settings">Contact form 7</a></li>
+        <li><a href="#mailchimp-setting">MailChimp</a></li>
+        <li><a href="#woocommerce">WooCommerce</a></li>
+        <li><a href="#update-theme">Updates</a></li>
+      </ul>
+    </nav>
+  </div>
+  <footer> Copyright MOTIVOWEB 2017 </footer>
+</div>
+<div class="wrapper-right">
+<section id="introduction">
+  <h2>Najma - Multi-Purpose WordPress Theme</h2>
+  <ul>
+    <h5><span class="step">WORDPRESS VERSION</span></h5>
+    <p><strong>Najma</strong> is a creative wordPress theme , creative and professional, readily responsive WordPress multipurpose website theme.
+         Whoever you are, whatever business you are doing, Najma is the right one for you!</p>
+    <li>By: MOTIVOWEB</li>
+    <li><a href="https://themeforest.net/user/motivoweb">https://themeforest.net/user/motivoweb</a></li>
+    <li>Email: <a href="mailto:info@motivoweb.com">support@motivoweb.com</a></li>
+  </ul>
+  <p class="thank-you">Thank you for purchasing our theme. If you have any questions that are beyond the scope of this documentation, please feel free to contact us via email. Thanks so much!</p>
+
+  <h5><span class="step">Files Included</span></h5>
+  <div class="content">
+    <ul class="files-included">
+        <li>Najma WordPress Theme</li>
+        <li>Child Theme</li>
+        <li>Theme Documentation</li>
+        <li>Premium Plugins</li>
+        <li>Premium Plugins documentations (included Visual Composer and Revolution Slider plugins)</li>
+     </ul>
+  </div>
+
+  <h5><span class="step">Code navigation</span></h5>
+  <div class="content">
+    <p> Najma includes other folders. Please see explanation below for more details: </p>
+    <ul class="display-table">
+      <li><strong>assets</strong>: Store sass , js, resource default and another plugin for theme. Besides include file for demo data. </li>
+      <li><strong>framework</strong>: Store all functions</li>
+      <li><strong>languages</strong>: Store .pot for translate to another language</li>
+      <li><strong>vc_templates</strong>: Store template that override visual composer</li>
+    </ul>
+  </div>
+</section>
+<section id="theme-installation">
+  <h5><span class="step">Download Najma Theme</h5>
+  <div class="content">
+    <p>Get the <strong>Najma</strong> Theme installation package from your account(after login on Themeforest.net) at <a href="http://themeforest.net/downloads">downloads page</a> and save it to your computer. </p>
+    <p><img src="images/wp_downloads.png" alt="dashboard" class="img-center"></p>
+  </div>
+  <div class="content">
+    <h5><span class="step">Installation via Wordpress</h5>
+    <p><strong>Step 1</strong> - Login to your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Go to Appearance > Themes. Click Add new button, located at the top of the screen or Add New theme ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Click on Upload button at the top of the screen.</p>
+    <p><strong>Step 4</strong> - Choose Najma.zip.</p>
+    <p><strong>Step 5</strong> - Wait while the theme is uploaded and installed then activate the theme.</p>
+    <p><img src="images/wp_upload.jpg" alt="dashboard" class="img-center"></p>
+
+    <h5><span class="step">Installation via FTP</h5>
+    <p><strong>Step 1</strong> - Log into your Hosting server using an FTP client (like FileZilla or WinSCP).</p>
+    <p><strong>Step 2</strong> - Locate <strong>Najma.zip</strong> that you found in your ThemeForest Package and unzip it somewhere on your hard drive. Once it is unzipped it will look like a folder named Najma with all theme files in it.</p>
+    <p><strong>Step 3</strong> - Locate your Wordpress installation and upload the theme directory Najma (you unzipped in the previous step) into <i>../wp-content/themes/</i> in your Wordpress installation.</p>
+    <p><strong>Step 4</strong> - Click on the Activate button to activate Najma. Congratulations, you have now activated Najma successfully! You can now proceed with Najmal's Plugin Installation.</p>
+  </div>
+</section>
+<section id="plugin-installation">
+  <h5><span class="step">Install Najma Required Plugins</h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - After activating the theme a notice should appear on the top of the screen, click on begin installing plugins ( see screenshots below ).</p>
+    <p><strong>Step 2</strong> - Select all the plugin,change Bulk Actions drop to Install then click apply ( see screenshots below ).</p>
+    <p><strong>Step 3</strong> - Congratulation you are ready to use Najma, check the First Steps part of our documentation to see what you may want to do before starting to edit your WordPress Site.</p>
+    <p><img class="img-center" src="images/wp_install_plugins.jpg" alt="active all required plugins"></p>
+  </div>
+</section>
+<section id="wordPress-importer">
+  <h5><span class="step">WordPress Importer</h5>
+  <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+  <p><strong>Step 2</strong> - Go to Tools > Import. Then click on WordPress ( bottom of the list ).</p>
+  <p><strong>Step 3</strong> - A window should appear click the Install now button which is on bottom right. </p>
+  <p><strong>Step 4</strong> - Click Activate plugin & Run Importer. Then choose the <strong>content.xml</strong> file and click upload file and import Do not interrupt/cancel the import process!</p>
+  <p><strong>Step 5</strong> - Done! But you still need to set the Menu, Homepage.</p>
+  <p><img class="img-center" src="images/wp_import_demo.jpg" alt="import demo"></p>
+
+   <h5><span class="step">Theme Options Importer</h5>
+   <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+   <p><strong>Step 2</strong> - Go to Appearance > Theme Options > Import/Export and import theme options.</p>
+   <p><img class="img-center" src="images/wp_import_demo2.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Widget Importer</h5>
+    <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+    <p><strong>Step 2</strong> - Install plugin Widget Importer & Exporter.</p>
+    <p><strong>Step 3</strong> - Go to Tools > Widget Importer/Exporter and import widget.</p>
+    <p><img class="img-center" src="images/wp_import_demo3.jpg" alt="import demo"></p>
+
+    <h5><span class="step">Revolution Importer</h5>
+    <p><strong>Step 1</strong> - Go to "Revolution Slider"</p>
+    <p><strong>Step 2</strong> - Click "Import Slider" button</p>
+    <p><strong>Step 3</strong> - When a popup appear, click "Browse" and select one of zip sliders(these files include in main file downloaded) file.</p>
+    <p><strong>Step 4</strong> - Click "Import Slider" button to start import the selected slider</p>
+    <p>Repeat the steps to import all</p>
+    <p><img class="img-center" src="images/wp_import_demo4.jpg" alt="import demo"></p>
+</section>
+
+<section id="use-page-builder">
+  <div class="content">
+    <h2>Use Page Builder</h2>
+    <h5><span class="step">Creat a new page with page builder</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel.</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Click on Backend Editor.</p>
+    <p><img class="img-center" src="images/wp_page_builder1.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Add and modify Row Layout</h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder2.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder3.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon) to Edit the Row element ( in our example we use row with 3 columns filled with text block ) </p>
+    <p><img class="img-center" src="images/wp_page_builder4.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - To change the Row layout ( number of columns ) you need to click the second Icon from the left then select a layout or custom to make your own </p>
+    <p><img class="img-center" src="images/wp_page_builder5.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Edit Element</h5>
+    <p><strong>Pencil Icon</strong> - To Edit Row, Column or Module you need to click the Pencil icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder6.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Duplicate Element</h5>
+    <p><strong>Pages Icon</strong> - To Duplicate Row or Module you need to click the Pages icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder7.jpg" alt="page builder"></p>
+
+    <h5><span class="step">Remove Element</h5>
+    <p><strong>Trash Box Icon</strong> - To Remove Row, Column or Module you need to click the Trash Box icon.</p>
+    <p><img class="img-center" src="images/wp_page_builder8.jpg" alt="page builder"></p>
+
+    <h5><span class="step">About Row / Column / Custom heading / Text Block Design options</h5>
+    <p><strong>Design Options</strong> - When you edit row / column / custom heading / text block module, you can edit the design options.</p>
+    <p><img class="img-center" src="images/wp_page_builder9.jpg" alt="page builder"></p>
+    <p>Row / Custom Heading / Text Block element have a default Bottom Margin of 35 pixel, you may want to set it to 0 if you don't want to have bottom space.</p>
+    <p><img class="img-center" src="images/wp_page_builder10.jpg" alt="page builder"></p>
+    <p>It is Good to add bottom Padding to your Column, so they will looks good on mobile</p>
+    <p><img class="img-center" src="images/wp_page_builder11.jpg" alt="page builder"></p>
+    <p>Left and Right Margin should NEVER be modified, please left blank</p>
+    <p><img class="img-center" src="images/wp_page_builder12.jpg" alt="page builder"></p>
+  </div>
+</section>
+<section id="row-column">
+  <h5><span class="step">Configure row / column</h5>
+  <div class="content">
+    <p> Content management is a breeze with Fortuna and it requires absolutely no coding skills. Using a highly customized version of the Visual Composer plugin the theme offers a user friendly Drag'n'Drop interface for easy page creation and editing. Follow these simple steps to create a Page with Najma: </p>
+    <p><strong>Step 1</strong> - Go to <b>Pages > Add new</b> in your Dashboard. Add a Title to your Page (top field).</p>
+    <p><strong>Step 2</strong> - Switch to <b>Backend Editor</b> if you are currently under Classic Mode (button below Title field).</p>
+    <p><strong>Step 3</strong> - Start adding page content by clicking on the Plus button or <b>Add Element</b>.</p>
+    <p><img src="images/wp_page_builder21.jpg" alt=""/></p>
+    <p><strong>Step 4</strong>The <b>Add Element</b> Popup appears, click on the first element in order to add a new <b>Row</b> to your page. A Row is a main building block of a page, you can split your Rows into Columns, place various elements into your rows, set Row Backgrounds, effects etc.</p>
+    <p><img src="images/wp_page_builder14.jpg" alt=""/></p>
+    <p><strong>Step 5</strong> - Once you have the new Row added to your page you can split that Row into Columns in order to organize elements nicely in it. Once you split your Row into column you can start adding different Page Elements into your columns. If you want to edit your Row/Column Settings click on the small Pen icon (top right corner of the Row/Column). You can also Duplicate your Row with the Icon (duplicate icon) next to it or Remove the Row/Column with the icon to the right (trash bin icon).</p>
+    <p><img src="images/wp_page_builder22.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="elements">
+  <h5><span class="step">Add / Edit Page Elements</h5>
+  <div class="content">
+    <p><strong>Step 1</strong> - Click on one of the Plus Icons within the column you want to add a new element to.</p>
+    <p><img src="images/wp_page_builder25.jpg" alt=""/></p>
+    <p><strong>Step 2</strong> - The Page Elements dialog will appear, click on the element you want to add to your Column/Row.</p>
+    <p><img src="images/wp_page_builder26.jpg" alt=""/></p>
+    <p><strong>Step 3</strong>- The Element Settings Dialog of the Element you are adding appears. Customize your element anyway you want, then click <b>Save</b>.</p>
+    <p><strong>Step 4</strong> - Your element is now in the Column you added it to. Once you hover your newly added element you will see a small popup that let's you manage it. You can do the following with your elements:</p>
+    <p><b>Move</b> - Drag your element via the Direction Icon to move it around within the Column,Row or Page.</p>
+    <p><b>Edit</b> - Click on the Pen Icon to edit your Element's properties.</p>
+    <p><b>Clone</b> - Click on the Copy Icon to duplicate your Element.</p>
+    <p><b>Delete</b> - Click on the Trash Bin Icon to remove your Element.</p>
+    <p><img src="images/wp_page_builder27.jpg" alt=""/></p>
+  </div>
+</section>
+<section id="full-section">
+  <div class="content">
+    <h5><span class="step">Create Full width Section</h5>
+    <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+    <p><img class="img-center" src="images/wp_page_builder13.jpg" alt="page builder"></p>
+    <p><strong>Step 2</strong> - Select the Row Module</p>
+    <p><img class="img-center" src="images/wp_page_builder14.jpg" alt="page builder"></p>
+    <p><strong>Step 3</strong> -Click on the Edit This Row (pencil icon)</p>
+    <p><img class="img-center" src="images/wp_page_builder15.jpg" alt="page builder"></p>
+    <p><strong>Step 4</strong> - Change the Type setting to Full width content then click Save changes</p>
+    <p><img class="img-center" src="images/wp_page_builder16.jpg" alt="page builder"></p>
+  </div>
+</section>
+<section id="background-section">
+  <div class="content">
+      <h5><span class="step">Set Fixed Background Section</h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><img class="img-center" src="images/wp_page_builder17.jpg" alt="page builder"></p>
+      <p><strong>Step 4</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><img class="img-center" src="images/wp_page_builder18.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Seclect background overlay and Enable background fixed in this row.</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with background fixed</p>
+
+      <h5><span class="step">Parallax Background Section</h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - Add parallax type background for row (Note: If no image is specified, parallax will use background image from Design Options).</p>
+      <p><img class="img-center" src="images/wp_page_builder19.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - Click on Design Options ADD padding and REMOVE margin for better result, add a Background Image change to Cover and then Saves changes</p>
+      <p><strong>Step 6</strong> - Update or Publish your page and you should now have a section with parallax background</p>
+
+      <h5><span class="step">Video Background Section</h5>
+      <p><strong>Step 1</strong> - Go to your page / post, first activate the backend editor and click Add Element</p>
+      <p><strong>Step 2</strong> - Select the Row Module</p>
+      <p><strong>Step 3</strong> - Click on the Edit This Row (pencil icon)</p>
+      <p><strong>Step 4</strong> - If checked, video will be used as row background.</p>
+      <p><img class="img-center" src="images/wp_page_builder20.jpg" alt="page builder"></p>
+      <p><strong>Step 5</strong> - You can edit the Design options ( remove margin and add padding "optional" ) and then Saves Changes and Update / Publish your page. You should now have a Full width Section with Video</p>
+    </div>
+  </section>
+
+  <section id="home-page">
+    <div class="document-content">
+      <h5><span class="step">Setting a static page as Home</span></h5>
+        <p>If you installed <strong>Najma Demo Data,</strong> you don’t need to create a new Home Page,
+          you just need to choose from the list Home Pages that were automatically created from the demo content, following these steps:</p>
+          <ul>
+          <li>Go to <strong>Settings &gt; Reading</strong>.</li>
+          <li>For Front page displays, select <strong>A static page</strong> (select below)</li>
+          <li>Choose any homepage as you want... from the dropdown for Front page</li>
+          <li>Click <strong>Save Changes</strong></li>
+          </ul>
+          <p><img class="img-center" src="images/wp_home-page.jpg" alt="home page"></p>
+          <p><strong>Save all your changes!</strong></p>
+    <div>
+  </section>
+  <section id="menu-setting">
+    <div class="document-content">
+         <h5><span class="step">Creating your menu</span></h5>
+         <p><strong>Step 1</strong> - Login to the WordPress Dasrdoard.</p>
+         <p><strong>Step 2</strong> - From the 'Appearance' menu on the left-hand side of the Dasrdoard, select the 'Menus' option to bring up the Menu Editor.</p>
+         <p><img class="img-center" src="images/wp_mega_menu1.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select Create a new menu at the top of the page.</p>
+         <p><strong>Step 4</strong> - Enter a name for your new menu in the Menu Name box.</p>
+         <p><strong>Step 5</strong> - Click the Create Menu button.</p>
+         <p>Your menu is now defined, and you can now add pages to it (steps below).</p>
+
+         <h5><span class="step">Adding pages to your menu</span></h5>
+         <p>The Screen Options allow you to choose which items you can use to add to a menu. Certain items, like Posts are hidden by default. The Screen Options are located in the top right corner of your WordPress Dasrdoard.</p>
+         <p><strong>Step 1</strong> - Locate the pane entitled Pages.
+         <p><strong>Step 2</strong> - Within this pane, select the View All link to bring up a list of all the currently published Pages on your site.
+         <p><img class="img-center" src="images/wp_mega_menu2.jpg" alt="mega menu"></p>
+         <p><strong>Step 3</strong> - Select the Pages that you want to add by clicking the checkbox next to each Page's title.
+         <p><strong>Step 4</strong> - Click the Add to Menu button located at the bottom of this pane to add your selection(s) to the menu that you created in the previous step.</p>
+         <p><strong>Step 5</strong> - Click the Save Menu button once you've added all the menu items you want.</p>
+         <p>Your custom menu has now been saved.</p>
+
+         <h5><span class="step">Assigning a Menu to a Location</span></h5>
+         <p>Once you've created a menu and filled it with items, it's time to assign it to one of the theme pre-defined locations.</p>
+         <p><strong>Step 1</strong> - Go to Appearance > Menus and click Manage Locations.</p>
+         <p><strong>Step 2</strong> - Assign each Theme Location with a menu. You can assign menus to multiple Theme Locations.</p>
+         <p><strong>Step 3</strong> - Click the Save Changes button.</p>
+         <p><img class="img-center" src="images/wp_mega_menu3.jpg" alt="mega menu"></p>
+
+         <h5><span class="step">Mega Menu</span></h5>
+         <p>Najma features Mega Menus. The mega menus are available only for top level navigations items only in "Main Menu" area.</p>
+         <p>Follow the steps below to create a mega menu:</p>
+         <p><strong>Step 1</strong> - Add a an item to the menu editor. This has to be a top level item!</p>
+         <p><strong>Step 2</strong> - Click on arrow icon in the top right-hand and exapnd.</p>
+         <p><strong>Step 3</strong> - Seclect the columns number you want to use (from 2 to 4) in Submenu Type.</p>
+         <p><img class="img-center" src="images/wp_mega_menu4.jpg" alt="mega menu"></p>
+         <p><strong>Step 4</strong> - Now, you need to add child menu items, which will represent columns in the mega menu.</p>
+         <p>First level of child items will represent Titles in each of 3 columns.</p>
+         <p>Add 3 sub child menu items, like on the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu5.jpg" alt="mega menu"></p>
+         <p><strong>Step 5</strong> - Now, add child items to each of those columns. This will represent your actual sub-menu pages. Take a look at the image below.</p>
+         <p><img class="img-center" src="images/wp_mega_menu6.jpg" alt="mega menu"></p>
+         <p>The menu dropdown should now look something like this :</p>
+         <p><img class="img-center" src="images/wp_mega_menu7.jpg" alt="mega menu"></p>
+         <p><strong>Step 6</strong> - If you want to Remove the Titles (First Column, Second Column Third Column) Go back to the Mega menu setting and check Hide Mega Menu heading.
+         <p><strong>Step 7</strong> - Enter class icon FontAwesome for icon input. Ex: fa fa-heart.
+         <p><img class="img-center" src="images/wp_mega_menu8.jpg" alt="mega menu"></p>
+         <p><strong>Step 8</strong> - DropDown menu align with Dropdown Type select(Alignleft, Alignright, Aligncenter, Fullwith).
+         <p><img class="img-center" src="images/wp_mega_menu9.jpg" alt="mega menu"></p>
+         <p><strong>Step 9</strong> - Choose image for DropDown menu Background Image.
+         <p><img class="img-center" src="images/wp_mega_menu10.jpg" alt="mega menu"></p>
+    </div>
+  </section>
+  <section id="one-page">
+    <div class="document-content">
+      <h5><span class="step">Building OnePage</span></h5>
+      <p>Home OnePage aims to focus the user's attention to the content that they want. When you choose an item on Main Menu of OnePage, it immediately navigates to the section that you've chosen</p>
+      <ul>
+        <li><b>OnePage</b> style was used for <a href="http://motivoweb.com/Najma">Home Version 01</a> Demo</li>
+      </ul>
+      <p>If you want to build your Home OnePage please consult our guide below:</p>
+      <p><strong>Step 1</strong> - You just have to create a Menu with Links as items.</p>
+      <p><img src="images/wp-one-page1.jpg"></p>
+      <p><strong>Step 2</strong> - Go to your homepage, anywhere you want the menu item to navigate to section, please edit row by Visual Composer and type id on field: Row ID</p>
+      <p><img src="images/wp-one-page2.jpg"></p>
+    </div>
+  </section>
+
+<section id="sidebar-widget">
+  <div class="document-content">
+      <h5><span class="step">Sidebars and Widgets</span></h5>
+      <p>theme comes with Custom widget created specially for the theme.</p>
+      <p>To set the Widget go to Appearance > Widgets.</p>
+      <p><img src="images/wp-sidebar-widgets1.jpg"></p>
+      <p><img src="images/wp-sidebar-widgets2.jpg"></p>
+  </div>
+</section>
+
+<section id="building-homepage">
+<h5><span class="step">Building Hompage</h5>
+<div class="document-content">
+<p>Now you can start fiddling with <strong>Visual Composer</strong> to build your home page with any design that you like.</p>
+<p>In case you don't have time for experience with it, you can switch to <strong>Classic Mode</strong> and use one of the shortcode sets provided below to build your frontshop based on one of the pre-made home page we offer.</p>
+<p>To create a page similar to Homepage in our the demo, choose the <b>Classic Mode</b> and switch to the <b>Text</b> tab, then paste this code into the content of your page:</p>
+<ul class="nav nav-tabs">
+  <li class="active"><a data-toggle="tab" href="#home1">Architecture</a></li>
+  <li><a data-toggle="tab" href="#home2">Blog</a></li>
+  <li><a data-toggle="tab" href="#home3">Business</a></li>
+  <li><a data-toggle="tab" href="#home4">Classic Agency</a></li>
+  <li><a data-toggle="tab" href="#home5">Corporate</a></li>
+  <li><a data-toggle="tab" href="#home6">Creative Agency</a></li>
+  <li><a data-toggle="tab" href="#home7">Digital Agency</a></li>
+  <li><a data-toggle="tab" href="#home8">Freelance</a></li>
+  <li><a data-toggle="tab" href="#home9">Interior</a></li>
+  <li><a data-toggle="tab" href="#home10">Parallax</a></li>
+  <li><a data-toggle="tab" href="#home11">Photographer</a></li>
+  <li><a data-toggle="tab" href="#home12">Portfolio 1</a></li>
+  <li><a data-toggle="tab" href="#home13">Portfolio 2</a></li>
+  <li><a data-toggle="tab" href="#home14">Resume</a></li>
+  <li><a data-toggle="tab" href="#home15">Shop</a></li>
+</ul>
+<div class="tab-content">
+
+<div id="home1" class="tab-pane fade in active">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/architecture/">Architecture</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+[vc_row full_width="stretch_row_content_no_spaces"][vc_column][rev_slider_vc alias="home-slider-5"][/vc_column][/vc_row][vc_row css=".vc_custom_1484872605417{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInLeft" width="1/2"][vc_column_text]
+
+Enjoy The Best Design And Functions Combined Together
+
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="wow fadeInRight" width="1/2" css=".vc_custom_1496173813079{padding-top: 70px !important;}"][vc_column_text]Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box style="style6" icon="pe-7s-phone" title="MOBILE APP"][/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style6" icon="pe-7s-world" title="GRAPHIC DESIGN"][/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style6" icon="pe-7s-medal" title="MARKETING"][/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1494452461974{padding-top: 80px !important;padding-bottom: 80px !important;}" el_class="bg-light-grey"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInDown" width="5/6"][vc_column_text css=".vc_custom_1495501688903{margin-right: 20% !important;}"]
+
+Latest Projects
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/vc_column_text][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][portfolio_grid posts_per_page="8" margin="5" orderby="ID" order="ASC"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="408" bt_bg_fixed="true" css=".vc_custom_1498383638748{padding-top: 80px !important;padding-bottom: 80px !important;background-position: center;background-repeat: no-repeat !important;background-size: cover !important;}"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInDown" width="1/2"][vc_column_text]
+
+Our Services
+
+We have the right solutions
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box style="style4" number_step="01" title="Responsive design"]Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/service_box][service_box style="style4" number_step="03" title="Exclusive services"]Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style4" number_step="02" title="Customer friendly"]Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/service_box][service_box style="style4" number_step="04" title="Reasonable pricing"]Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-color-main" css=".vc_custom_1494436912551{padding-top: 65px !important;padding-bottom: 40px !important;}"][vc_column][vc_row_inner][vc_column_inner el_class=" wow fadeInLeft" width="1/2"][vc_column_text css=".vc_custom_1494432412056{margin-top: 8px !important;}"]
+
+Want to see more amazing works?
+
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="wow fadeInRight" width="1/2"][button text="View portfolio" link="#" position="text-right"][button text="Subscribe us" link="#" color="light" position="text-right"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="267" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" css=".vc_custom_1495032414102{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-light-grey"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInDown" width="1/2"][vc_column_text]
+
+Latest blog posts
+
+Read more about our latest news posts and be informed.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][blog columns="3" posts_per_page="3"][/vc_column][/vc_row][vc_row css=".vc_custom_1498383312717{padding-top: 80px !important;padding-bottom: 60px !important;}"][vc_column][testimonial_carousel tpl="tpl2" col_lg="1" col_md="1" col_sm="1" autoplay="true" dots="true" dots_position="dots-bottom"][/vc_column][/vc_row][vc_row el_class="bg-light-grey"][vc_column css=".vc_custom_1476225232926{padding-top: 25px !important;padding-bottom: 25px !important;}"][image_carousel images="401,402,403,404,406,405" image_size="thumbnail" click_action="custom_links" custom_links="#,#,#,#,#" col_lg="5" col_md="3" col_sm="2" col_xs="1" item_space="15" smartspeed="700"][/vc_column][/vc_row][vc_row css=".vc_custom_1497542685227{padding-top: 90px !important;padding-bottom: 60px !important;}" el_class="z-index2"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInDown"][vc_column_text]
+
+Get touch with Us
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner el_class="wow fadeInLeft" width="2/3"][maps coordinate="41.058846,-73.539423" infoclick="1" markercoordinate="41.058846,-73.539423" markertitle="Najma Office" markerdesc="PO Box 16122 Collins Street Victoria 8007 Australia" markericon="1305" style="Subtle-Grayscale"][/vc_column_inner][vc_column_inner width="1/3" css=".vc_custom_1482250014195{padding-left: 35px !important;}"][vc_column_text]
+
+Phone & Email
+
++02 22566899
+contact@motivweb.com
+
+
+
+Working hours
+
+Monday to Saturday - 8am to 5pm
+friday - Closed
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" el_class="map-style1 z-index1"][vc_column][/vc_column][/vc_row]
+	</textarea>
+  </p>
+</div>
+
+<div id="home2" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/blog/">Blog</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+      [vc_row parallax="content-moving" parallax_image="430" css=".vc_custom_1498386268146{padding-top: 210px !important;padding-bottom: 110px !important;background-color: #161616 !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/2" css=".vc_custom_1497221957511{padding-top: 30px !important;padding-bottom: 30px !important;}"][vc_column_text]
+
+Unleash your creative ideas with Najma
+
+Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/2"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-light-grey" css=".vc_custom_1498386388780{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column][vc_row_inner][vc_column_inner width="2/3"][blog][/vc_column_inner][vc_column_inner width="1/3"][vc_widget_sidebar sidebar_id="najma-main-sidebar"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+		</textarea>
+  </p>
+</div>
+
+<div id="home3" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/business/">Business</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+    [vc_row full_width="stretch_row_content_no_spaces"][vc_column][rev_slider_vc alias="home-slider-1"][/vc_column][/vc_row][vc_row el_id="about" css=".vc_custom_1478394902162{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column el_class="container-border"][vc_row_inner][vc_column_inner width="1/3"][service_box style="style2" icon="pe-7s-rocket" title="ALL OPTIONS YOU NEED "]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style2" icon="icon-strategy" title="EASY CUSTOMIZATION "]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style2" icon="pe-7s-world" title="24/7 Support Service"]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box style="style2" icon="pe-7s-paperclip" title="CREATIVE SPIRITS"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style2" icon="pe-7s-config" title="SMART SOLUTIONS"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style2" icon="pe-7s-graph1" title="EXPERT SUPPORT"]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1478292712658{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-light-grey"][vc_column css_animation="none" width="1/3"][vc_column_text css=".vc_custom_1494205474873{padding-right: 15px !important;}"]
+
+Work Experience
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/vc_column_text][/vc_column][vc_column width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Development%22%2C%22value%22%3A%2275%22%7D%2C%7B%22label%22%3A%22Marketing%22%2C%22value%22%3A%2250%22%7D%2C%7B%22label%22%3A%22Photoshop%22%2C%22value%22%3A%2295%22%7D%5D" css_animation="none" el_class="bt-progress-style1" units="%"][/vc_column][vc_column width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Branding%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22SEO%22%2C%22value%22%3A%2260%22%7D%2C%7B%22label%22%3A%22HTML5%2FCSS3%22%2C%22value%22%3A%2280%22%7D%5D" css_animation="none" el_class="bt-progress-style1" units="%"][/vc_column][/vc_row][vc_row canvas="particles" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1496294620280{padding-top: 80px !important;padding-bottom: 80px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-dark-black"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up title="Happy Clients" icon="pe-7s-study" number="320"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Projects Completed" icon="pe-7s-vector" number="250"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Comments" icon="pe-7s-wine" number="150"][/vc_column_inner][vc_column_inner width="1/4"][counter_up title="Pizzas Ordered" icon="pe-7s-rocket" number="200"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1494681124694{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="portifolio"][vc_column][title_box title="PORTITOLIO" style_title="title-section_third"][portfolio_carousel tpl="tpl2" col_lg="5" item_space="10" order="ASC"][/vc_column][/vc_row][vc_row css=".vc_custom_1478394684480{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-light-grey" el_id="team"][vc_column][title_box title="OUR TEAM" style_title="title-section_third"][vc_column_text css=".vc_custom_1494691039208{margin-right: 15% !important;margin-left: 15% !important;}"]
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][team posts_per_page="4" orderby="title" order="ASC" show_pagination="1"][/vc_column][/vc_row][vc_row css=".vc_custom_1498419297907{padding-top: 80px !important;padding-bottom: 80px !important;}" el_id="pricing" el_class="bg-dark-black"][vc_column][title_box title="PRICING TABLE" subtitle="NOW CHOOSE ON OF OUE" style_title="title-section_third"][vc_row_inner][vc_column_inner width="1/3"][Package_box style="style2" title="Startup" price="$29 " content_package="
+
+Unlimited users
+1 GB Bandwidth
+256 MB Memory
+Free Domain Name
+24x7 Support
+" el_class="wow FlipInY " icon="fa fa-trophy" button_label="BUY NOW"][/vc_column_inner][vc_column_inner width="1/3"][Package_box style="style2" title="Business" price="$49 " content_package="
+
+Unlimited users
+1 GB Bandwidth
+256 MB Memory
+Free Domain Name
+24x7 Support
+" el_class="pricing-best wow FlipInY depth" icon="fa fa-diamond" button_label="BUY NOW"][/vc_column_inner][vc_column_inner width="1/3"][Package_box style="style2" title="Commerce" price="$79 " content_package="
+
+Unlimited users
+1 GB Bandwidth
+256 MB Memory
+Free Domain Name
+24x7 Support
+" el_class="wow FlipInY " icon="fa fa-gift" button_label="BUY NOW"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1495027917996{padding-top: 60px !important;padding-bottom: 60px !important;}" el_id="blog" el_class="bg-light-grey"][vc_column][title_box title="BLOG & NEWS" style_title="title-section_third"][blog columns="3" posts_per_page="3"][/vc_column][/vc_row][vc_row css=".vc_custom_1495029947566{padding-top: 60px !important;padding-bottom: 30px !important;}" el_class="bg-grey"][vc_column][title_box title="Testimonials" style_title="title-section_third"][testimonial_carousel col_lg="1" col_md="1" col_sm="1" col_xs="1" item_space="15" dots_position="dots-bottom"][/vc_column][/vc_row][vc_row el_class="bg-grey" css=".vc_custom_1495030084001{padding-bottom: 60px !important;}"][vc_column][image_carousel images="406,401,402,403,404,405" image_size="thumbnail" click_action="custom_links" custom_links="#,#,#,#,#" col_lg="5" col_md="3" col_sm="2" col_xs="1" autoplay="true" smartspeed="700"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="455" el_id="contact" el_class="contact bg-dark-black" css=".vc_custom_1498392558832{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="Contact Us" subtitle="Get in touch with us" style_title="title-section_third"][vc_row_inner el_class="wow fadeInUp"][vc_column_inner width="1/4"][vc_column_text]
+
+Phone & Email
+
++02 22566899
+contact@motivweb.com
+
+
+
+Office Address
+
+Egypt, Damietta, El Hoda Street West Victoria 254[/vc_column_text][/vc_column_inner][vc_column_inner width="3/4"][contact-form-7 id="253"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+     </textarea>
+  </p>
+</div>
+
+<div id="home4" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/">Classic Agency</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+     [vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1495738640766{margin-bottom: 0px !important;}"][vc_column css=".vc_custom_1495738623177{margin-bottom: 0px !important;}"][rev_slider_vc alias="home-slider-2"][/vc_column][/vc_row][vc_row css=".vc_custom_1498379274857{margin-top: -35px !important;padding-top: 90px !important;padding-bottom: 90px !important;background: #eeeeee url(http://www.motivoweb.com/najma/demo/wp-content/uploads/2017/06/bg-section1.png?id=398) !important;}" el_class="bg-size bg-title-dark"][vc_column css_animation="none" el_class="container-border"][vc_row_inner][vc_column_inner width="1/4"][service_box style="style3" icon="pe-7s-exapnd2" title="Responsive Theme"]Lorem startup ipsum product customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box style="style3" icon="pe-7s-network" title="Customizable Header"]Lorem startup ipsum product customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box style="style3" icon="pe-7s-notebook" title="Different Layouts"]Lorem startup ipsum product customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box style="style3" icon="pe-7s-link" title="User Experience"]Lorem startup ipsum product customer development acquihire technical cofounder.[/service_box][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner css=".vc_custom_1494260280196{padding-top: 80px !important;padding-bottom: 40px !important;}"][title_box title="Work Experience" subtitle="WE CAN SERVE YOU"][vc_column_text css=".vc_custom_1494260197452{padding-right: 15% !important;padding-left: 15% !important;}"]
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Development%22%2C%22value%22%3A%2290%22%7D%2C%7B%22label%22%3A%22Marketing%22%2C%22value%22%3A%2280%22%7D%5D" el_class="bt-progress-style2"][/vc_column_inner][vc_column_inner width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Photoshop%22%2C%22value%22%3A%2270%22%7D%2C%7B%22label%22%3A%22HTML5%2FCSS3%22%2C%22value%22%3A%2285%22%7D%5D" el_class="bt-progress-style2"][/vc_column_inner][vc_column_inner width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Branding%22%2C%22value%22%3A%2260%22%7D%2C%7B%22label%22%3A%22SEO%22%2C%22value%22%3A%2280%22%7D%5D" el_class="bt-progress-style2"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1494434654838{padding-top: 70px !important;padding-bottom: 50px !important;}" el_class="bg-color-main"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInLeft" width="1/2"][vc_column_text css=".vc_custom_1494434401684{margin-top: 8px !important;}"]
+
+Want to see more amazing works?
+
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="wow fadeInRight" width="1/2"][button text="View portfolio" link="#" position="text-right"][button text="Subscribe us" link="#" color="light" position="text-right"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1495042527859{padding-top: 90px !important;padding-bottom: 55px !important;}" el_class="bg-light-grey"][vc_column][title_box title="PORTITOLIO" subtitle="CKECK IT OUR" style_separator="separator_third"][portfolio_grid tpl="grid2" posts_per_page="9" margin="8" orderby="title" order="ASC"][/vc_column][/vc_row][vc_row css=".vc_custom_1498379441812{padding-top: 60px !important;background-image: url(http://www.motivoweb.com/najma/demo/wp-content/uploads/2017/06/bg-section2.png?id=400) !important;}" el_class="bg-size"][vc_column][title_box title="OUR TEAM" subtitle="GET TO KNOW US" style_separator="separator_third"][vc_column_text css=".vc_custom_1495041625939{padding-right: 15% !important;padding-left: 15% !important;}"]
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][team tpl="tpl2" posts_per_page="4"][vc_row_inner el_class="bg-color-main border-radius " css=".vc_custom_1496154172729{margin-top: 60px !important;padding-top: 25px !important;padding-bottom: 25px !important;}"][vc_column_inner][testimonial_carousel tpl="tpl2" col_lg="1" col_md="1" col_sm="1" dots="true" order="DESC" dots_position="dots-bottom"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-light-grey z-1" css=".vc_custom_1495041482835{margin-top: -90px !important;padding-top: 120px !important;padding-bottom: 40px !important;}"][vc_column css_animation="none"][image_carousel images="401,402,403,404,405,406" image_size="thumbnail" col_lg="5" col_md="3" autoplay="true"][/vc_column][/vc_row]
+	</textarea>
+</div>
+<div id="home5" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/corporate/">Corporate</a></strong></h7>
+  <p>
+    <textarea data-lang="html">
+  [vc_row full_width="stretch_row_content_no_spaces"][vc_column][rev_slider_vc alias="home-slider-3"][/vc_column][/vc_row][vc_row css_animation="fadeInDown" css=".vc_custom_1496121331847{padding-top: 40px !important;padding-bottom: 40px !important;}"][vc_column width="1/2" el_class="container-border" css=".vc_custom_1494333443512{padding-top: 50px !important;}"][title_box title="What We Do" subtitle="We deliver business solutions" style_title="title-section_sec"][vc_column_text css=".vc_custom_1494334015602{padding-top: 20px !important;padding-right: 10% !important;}"]
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][/vc_column][vc_column css_animation="slideInRight" width="1/2"][vc_single_image image="434" img_size="large" alignment="right" css_animation="slideInRight"][/vc_column][/vc_row][vc_row css=".vc_custom_1494280320153{padding-top: 40px !important;padding-bottom: 80px !important;}"][vc_column el_class="container-border"][title_box title="Work Experience" style_separator="separator_sec"][vc_column_text css=".vc_custom_1494279930856{padding-right: 15% !important;padding-left: 15% !important;}"]
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][vc_row_inner][vc_column_inner width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22Photoshop%22%2C%22value%22%3A%2290%22%7D%2C%7B%22label%22%3A%22Design%22%2C%22value%22%3A%2280%22%7D%5D" el_class="bt-progress-style2" units="%"][/vc_column_inner][vc_column_inner width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22HTML5%2FCSS3%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22Marketing%22%2C%22value%22%3A%2265%22%7D%5D" el_class="bt-progress-style2" units="%"][/vc_column_inner][vc_column_inner width="1/3"][vc_progress_bar values="%5B%7B%22label%22%3A%22SEO%22%2C%22value%22%3A%2275%22%7D%2C%7B%22label%22%3A%22Branding%22%2C%22value%22%3A%2250%22%7D%5D" css_animation="none" el_class="bt-progress-style2" units="%"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="436" parallax_speed_bg="2" bt_bg_fixed="true" css=".vc_custom_1498388290545{padding-top: 80px !important;padding-bottom: 80px !important;background-position: center;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-light-grey"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Happy Clients" icon="pe-7s-vector"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Pizzas Ordered" icon="pe-7s-wine"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Comments" icon="pe-7s-speaker"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style2" title="Projects Completed" icon="pe-7s-paperclip"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-color-main" css=".vc_custom_1494436597367{padding-top: 55px !important;padding-bottom: 30px !important;}"][vc_column][vc_row_inner][vc_column_inner el_class="wow fadeInLeft" width="1/2"][vc_column_text css=".vc_custom_1494436080172{margin-top: 8px !important;}"]
+
+Want to see more amazing works?
+
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="wow fadeInRight" width="1/2"][button text="View portfolio" link="#" position="text-right"][button text="Subscribe us" link="#" color="light" position="text-right"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1496121429135{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-light-grey"][vc_column][title_box title="OUR TEAM" style_separator="separator_sec"][vc_column_text]
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry’s standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][team_carousel col_lg="3" autoplay="true" nav="true"][/vc_column][/vc_row][vc_row css=".vc_custom_1495046207618{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="OUR BLOG" style_separator="separator_sec"][blog tpl="grid4" columns="3" posts_per_page="3"][/vc_column][/vc_row][vc_row el_class="bg-dark-black black_list"][vc_column css=".vc_custom_1495050044478{margin-bottom: 0px !important;}"][vc_row_inner][vc_column_inner width="2/3" css=".vc_custom_1495059618365{margin-bottom: 0px !important;padding-top: 60px !important;padding-bottom: 15px !important;}"][title_box title="About our studio" style_title="title-section_sec"][vc_column_text]Lorem lean startup ipsum product market fit customer development
+acquihire technical cofounder.
+
+White & dark Menu bar styles .
+Awesome Google Fonts .
+Parallax sections
+Powerful shortcodes .
+Awesome Google Fonts .
+Powerful shortcodes .
+In-depth documentation .
+White & dark Menu bar styles .
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="scale-over" width="1/3"][vc_single_image image="437" img_size="large" alignment="center" css_animation="slideInRight" css=".vc_custom_1498388338020{margin-bottom: 0px !important;}" el_class="img_border_shadow"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1495059917474{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-light-grey"][vc_column][vc_row_inner][vc_column_inner width="1/3"][Package_box title="Basic" price="$99" period="month" content_package="
+
+Total Users
+Unlimited Styles
+Advance Protection
+Cloud Storage
+24/7 Customer Service
+Backup Service
+" button_label="BUY NOW" icon="fa fa-trophy"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Premium" price="$199" period="month" content_package="
+
+Total Users
+Unlimited Styles
+Advance Protection
+Cloud Storage
+24/7 Customer Service
+Backup Service
+" el_class="pricing-best wow fadeInUp depth" button_label="BUY NOW" icon="fa fa-diamond"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Ultimate" price="$299" period="month" content_package="
+
+Total Users
+Unlimited Styles
+Advance Protection
+Cloud Storage
+24/7 Customer Service
+Backup Service
+" button_label="BUY NOW" icon="fa fa-gift"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1495059931553{padding-top: 60px !important;padding-bottom: 60px !important;}" el_class="bg-color-main"][vc_column][vc_row_inner][vc_column_inner][image_carousel images="406,401,402,403,404,405" image_size="thumbnail" col_lg="6" col_md="4" autoplay="true" nav="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+    </textarea>
+  </p>
+</div>
+<div id="home6" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/creative-agency/">Creative Agency</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+   [vc_row full_width="stretch_row_content"][vc_column][rev_slider_vc alias="home-slider-4"][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1494267436513{margin-top: -35px !important;}"][vc_column][vc_row_inner][vc_column_inner el_class="bg-dark-black wow fadeInLeft" width="1/3" css=".vc_custom_1496101199343{padding-top: 50px !important;padding-right: 30px !important;padding-bottom: 50px !important;padding-left: 30px !important;}"][title_box title="Photography" style_title="title-section_sec"][vc_column_text css=".vc_custom_1494639545704{margin-bottom: 20px !important;}"]Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/vc_column_text][button text="Learn More" link="#" position="text-left"][/vc_column_inner][vc_column_inner el_class="bg-dark wow fadeInLeft" width="1/3" css=".vc_custom_1496101206875{padding-top: 50px !important;padding-right: 30px !important;padding-bottom: 50px !important;padding-left: 30px !important;}"][title_box title="Marketing" style_title="title-section_sec"][vc_column_text css=".vc_custom_1494639532892{margin-bottom: 20px !important;}"]Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/vc_column_text][button text="Learn More" link="#" position="text-left"][/vc_column_inner][vc_column_inner el_class="bg-color-main wow fadeInLeft" width="1/3" css=".vc_custom_1496101214089{padding-top: 50px !important;padding-right: 30px !important;padding-bottom: 50px !important;padding-left: 30px !important;}"][title_box title="Branding Design" style_title="title-section_sec"][vc_column_text css=".vc_custom_1494639521268{margin-bottom: 20px !important;}"]Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.[/vc_column_text][button text="Learn More" link="#" position="text-left"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1494639854621{padding-top: 80px !important;padding-bottom: 80px !important;}" el_class="bg-grey"][vc_column css_animation="fadeInDown"][vc_row_inner][vc_column_inner width="1/4"][vc_pie value="55" color="custom" title="OUR STORY" units="%" custom_color="#ffe200"][vc_column_text]
+
+Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_pie value="75" color="custom" title="SMOOTH PARALLAX" units="%" custom_color="#ffe200"][vc_column_text]
+
+Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_pie value="90" color="custom" title="MARKETING" units="%" custom_color="#ffe200"][vc_column_text]
+
+Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][vc_pie color="custom" title="BUSINESS" units="%" custom_color="#ffe200"][vc_column_text]
+
+Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1497463928109{padding-top: 90px !important;}" el_class="bg-light-grey" el_id="portifolio"][vc_column][title_box title="PORTITOLIO" subtitle="CKECK IT OUR" style_title="title-section_third"][portfolio_grid all_filter="all" posts_per_page="8" margin="5" orderby="title"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="414" css=".vc_custom_1498384160178{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Completed projects" icon="pe-7s-paperclip" number="201"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Happy clients " icon="pe-7s-medal" number="120"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Success Rate" icon="pe-7s-cup" number="340"][/vc_column_inner][vc_column_inner width="1/4"][counter_up style="style3" title="Awards won" icon="pe-7s-gift" number="150"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1495140268742{padding-top: 60px !important;padding-bottom: 60px !important;}" el_class="bg-light-grey"][vc_column][vc_row_inner css=".vc_custom_1495140592374{padding-bottom: 25px !important;}"][vc_column_inner width="1/3"][vc_single_image image="416" img_size="large" el_class="img_border_shadow scale-over"][/vc_column_inner][vc_column_inner width="1/3"][vc_single_image image="417" img_size="large" el_class="img_border_shadow scale-over"][/vc_column_inner][vc_column_inner width="1/3"][vc_single_image image="418" img_size="large" el_class="img_border_shadow scale-over"][/vc_column_inner][/vc_row_inner][vc_row_inner el_class="box-shadow border-radius" css=".vc_custom_1495140942130{margin-right: 0px !important;margin-bottom: 35px !important;margin-left: 0px !important;background-color: #ffffff !important;}"][vc_column_inner css=".vc_custom_1495141316310{margin-right: 0px !important;margin-bottom: 0px !important;margin-left: 0px !important;}"][vc_column_text css=".vc_custom_1497603371685{padding-top: 60px !important;padding-right: 15% !important;padding-bottom: 60px !important;padding-left: 15% !important;}"]
+
+What we do?
+
+we think you'll love working with us
+
+Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][Package_box title="Commerce" price="$79" content_package="
+
+Unlimited users
+1 GB Bandwidth
+256 MB Memory
+Free Domain Name
+24x7 Support
+" button_label="BUY NOW"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Commerce" price="$79" content_package="
+
+Unlimited users
+1 GB Bandwidth
+256 MB Memory
+Free Domain Name
+24x7 Support
+" button_label="BUY NOW"][/vc_column_inner][vc_column_inner width="1/3"][Package_box title="Commerce" price="$79" content_package="
+
+Unlimited users
+1 GB Bandwidth
+256 MB Memory
+Free Domain Name
+24x7 Support
+" button_label="BUY NOW"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" el_id="contact"][vc_column][vc_row_inner][vc_column_inner el_class="bg-dark-black wow fadeInLeft" width="1/3" css=".vc_custom_1496101420616{padding-bottom: 25px !important;background-color: #2e2e2e !important;}"][vc_single_image image="419" alignment="center"][vc_column_text]
+
+OFFICE ADDRESS
+
+Egypt, Damietta, El Hoda Street
+
+West Victoria 254
+
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="bg-dark wow fadeInLeft" width="1/3" css=".vc_custom_1496101414067{padding-bottom: 25px !important;background-color: #3a3a3b !important;}"][vc_single_image image="420" alignment="center"][vc_column_text]
+
+Working hours
+
+Monday to Saturday - 8am to 5pm
+
+friday - Closed
+
+[/vc_column_text][/vc_column_inner][vc_column_inner el_class="bg-dark-black wow fadeInLeft" width="1/3" css=".vc_custom_1496101406495{padding-bottom: 25px !important;background-color: #4c4c4c !important;}"][vc_single_image image="421" alignment="center"][vc_column_text]
+
+Call us now
+
++02 22566899 - +02 22466858
+
++02 0122466858
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+   	</textarea>
+  </p>
+</div>
+<div id="home7" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/digital-agency/">Digital Agency</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  [vc_row][vc_column][vc_row_inner][vc_column_inner][rev_slider alias="home-slider-10"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1497241521320{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column el_class="container-border"][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]
+
+Creative graphic design & digital advertising agency.
+
+We help brands and business meet the unspoken needs of the user to drive value through engagement and participation.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/4"][service_box style="style5" image_icon="444" title="Photography"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box style="style5" image_icon="443" title="Development"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box style="style5" image_icon="442" title="Graphic Design"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][vc_column_inner width="1/4"][service_box style="style5" image_icon="441" title="Planning"]Lorem lean startup ipsum product market fit customer development acquihire technical .[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" css=".vc_custom_1497254427292{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center !important;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-light-grey"][vc_column width="1/4"][counter_up title="Pizzas Ordered" number="200"][/vc_column][vc_column width="1/4"][counter_up title="Happy Clients" number="320"][/vc_column][vc_column width="1/4"][counter_up title="Projects Completed" number="250"][/vc_column][vc_column width="1/4"][counter_up title="Comments" number="150"][/vc_column][/vc_row][vc_row full_width="stretch_row_content"][vc_column][vc_row_inner][vc_column_inner el_class="bg-dark-black" width="1/2" css=".vc_custom_1497245382200{padding-top: 60px !important;padding-right: 90px !important;padding-bottom: 60px !important;padding-left: 90px !important;}"][vc_column_text css=".vc_custom_1497247382394{padding-top: 8px !important;padding-bottom: 10px !important;}"]
+
+Creativity Process
+
+Success is no accident. It is hard work, perseverance, learning, studying, sacrifice and most of all, love of what you are doing or learning to do.[/vc_column_text][vc_progress_bar values="%5B%7B%22label%22%3A%22Branding%22%2C%22value%22%3A%2280%22%7D%2C%7B%22label%22%3A%22SEO%22%2C%22value%22%3A%2260%22%7D%2C%7B%22label%22%3A%22Typography%22%2C%22value%22%3A%2290%22%7D%5D" el_class="bt-progress-style1" units="%"][/vc_column_inner][vc_column_inner el_class="bg-dark" width="1/2" offset="vc_hidden-xs" css=".vc_custom_1497245369798{padding-top: 60px !important;padding-right: 90px !important;padding-bottom: 60px !important;padding-left: 90px !important;}"][service_box icon="icon-global" title="Flexibly Layout"]Lorem lean startup ipsum product market fit customer development technical .[/service_box][service_box icon="icon-hotairballoon" title="Advanced Portifolo" el_class="sec-service"]Lorem lean startup ipsum product market fit customer development technical .[/service_box][service_box icon=" icon-circle-compass" title="Animation & Motion" el_class="sec-service"]Lorem lean startup ipsum product market fit customer development technical .[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1478394617536{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="pricing"][vc_column][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]
+
+Plans & Pricing
+
+We help brands and business meet the unspoken needs of the user to drive value through engagement and participation.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][Package_box style="style2" title="Basic" price="$99" content_package="
+
+Total Users
+Unlimited Styles
+Advance Protection
+Cloud Storage
+24/7 Customer Service
+Backup Service
+" icon="fa fa-trophy"][/vc_column_inner][vc_column_inner width="1/3"][Package_box style="style2" title="Premium" price="$199" content_package="
+
+Total Users
+Unlimited Styles
+Advance Protection
+Cloud Storage
+24/7 Customer Service
+Backup Service
+" el_class="pricing-best wow fadeInUp depth" icon="fa fa-diamond"][/vc_column_inner][vc_column_inner width="1/3"][Package_box style="style2" title="Ultimate" price="$299" content_package="
+
+Total Users
+Unlimited Styles
+Advance Protection
+Cloud Storage
+24/7 Customer Service
+Backup Service
+" icon="fa fa-gift"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row" parallax="content-moving" parallax_image="430" parallax_speed_bg="5" bt_bg_overlay="#8657db" bt_bg_second_overlay="#2969b0" bt_bg_fixed="true" el_class="bg-dark-black" css=".vc_custom_1498390962123{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]
+
+We are professional web development & search engine specialists .
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][video_fancybox_button video_link="http://www.youtube.com/watch?v=0O2aH4XLbto"][/vc_column][/vc_row][vc_row css=".vc_custom_1497250747038{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="container-fluid"][vc_column el_class="client-logo"][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text]
+
+Our Clients
+
+What they say about us
+
+For clients with traditional brand strategies and campaign ideas, planning team works with clients to evolve existing brands into digital.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner][image_carousel images="406,401,405,404,403,402" image_size="thumbnail" click_action="custom_links" custom_links="#,#,#,#,#,#" col_lg="6" col_sm="2" col_xs="1" item_space="15" smartspeed="700"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1497252668831{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-dark"][vc_column el_class="bg-dark"][testimonial_carousel dots="true" dots_nav_color="light"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home8" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/freelance/">Freelance</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+   [vc_row parallax="content-moving" parallax_image="423" css=".vc_custom_1498421119895{padding-top: 190px !important;padding-bottom: 150px !important;}" el_id="home"][vc_column][vc_column_text css=".vc_custom_1497317273877{padding-top: 60px !important;padding-bottom: 60px !important;}"]
+
+Hi, i’m Najma.
+
+A Creative Freelance.
+
+[/vc_column_text][/vc_column][/vc_row][vc_row css=".vc_custom_1497317781452{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="about"][vc_column][vc_row_inner][vc_column_inner offset="vc_col-lg-6 vc_col-md-12" css=".vc_custom_1497320627399{padding-right: 50px !important;}"][vc_column_text css_animation="fadeInLeft"]
+
+Who is Najma?
+
+Made for a freelancer, dressmaker or smaller corporations who are looking for fashionable, professional and minimum appearance. the overall minimalist coming near is the one of Befolio key point besides consumer-friendly experience and super layout. key point besides consumer-friendly experience and super layout.[/vc_column_text][/vc_column_inner][vc_column_inner offset="vc_col-lg-6 vc_col-md-12"][vc_progress_bar values="%5B%7B%22label%22%3A%22PHOTOSHOP%22%2C%22value%22%3A%2262%22%7D%2C%7B%22label%22%3A%22WORDPRESS%22%2C%22value%22%3A%2253%22%7D%2C%7B%22label%22%3A%22HTML%22%2C%22value%22%3A%2292%22%7D%5D" units="%" el_class="bt-progress-style1"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_id="services" css=".vc_custom_1497317850109{padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/4"][vc_raw_html]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMEElMDklMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjUwLjg2NSUyMDY3LjU5NCUyMDE4MCUyMDE4MCUyMiUyMGVuYWJsZS1iYWNrZ3JvdW5kJTNEJTIybmV3JTIwNTAuODY1JTIwNjcuNTk0JTIwMTgwJTIwMTgwJTIyJTBBJTA5JTIweG1sJTNBc3BhY2UlM0QlMjJwcmVzZXJ2ZSUyMiUzRSUwQSUzQ2clM0UlMEElMEElMDklMDklM0NyZWN0JTIwY2xhc3MlM0QlMjJzcXVhcmUlMjIlMjB4JTNEJTIyODcuODY1JTIyJTIweSUzRCUyMjEwNS43MzYlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIwd2lkdGglM0QlMjIxMDUuOTk5JTIyJTIwaGVpZ2h0JTNEJTIyMTE0LjM1OSUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI5OS42NDklMjIlMjB5MSUzRCUyMjk1LjA5NCUyMiUyMHgyJTNEJTIyOTkuNjQ5JTIyJTIweTIlM0QlMjIxMTUuNzk4JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjExMy40MDclMjIlMjB5MSUzRCUyMjk1LjA5NCUyMiUyMHgyJTNEJTIyMTEzLjQwNyUyMiUyMHkyJTNEJTIyMTE1Ljc5OCUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMjcuMTY1JTIyJTIweTElM0QlMjI5NS4wOTQlMjIlMjB4MiUzRCUyMjEyNy4xNjUlMjIlMjB5MiUzRCUyMjExNS43OTglMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTQwLjkyMiUyMiUyMHkxJTNEJTIyOTUuMDk0JTIyJTIweDIlM0QlMjIxNDAuOTIyJTIyJTIweTIlM0QlMjIxMTUuNzk4JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjE1NC42OCUyMiUyMHkxJTNEJTIyOTUuMDk0JTIyJTIweDIlM0QlMjIxNTQuNjglMjIlMjB5MiUzRCUyMjExNS43OTglMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTY4LjQzNiUyMiUyMHkxJTNEJTIyOTUuMDk0JTIyJTIweDIlM0QlMjIxNjguNDM2JTIyJTIweTIlM0QlMjIxMTUuNzk4JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjE4Mi4xOTQlMjIlMjB5MSUzRCUyMjk1LjA5NCUyMiUyMHgyJTNEJTIyMTgyLjE5NCUyMiUyMHkyJTNEJTIyMTE1Ljc5OCUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMTMuNDA3JTIyJTIweTElM0QlMjIxMzkuMTE1JTIyJTIweDIlM0QlMjIxNjguMzc5JTIyJTIweTIlM0QlMjIxMzkuMTE1JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjExMy40MDclMjIlMjB5MSUzRCUyMjE1Ny4zNDMlMjIlMjB4MiUzRCUyMjE2OC4zNzklMjIlMjB5MiUzRCUyMjE1Ny4zNDMlMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTEzLjQwNyUyMiUyMHkxJTNEJTIyMTc1LjU3JTIyJTIweDIlM0QlMjIxNjguMzc5JTIyJTIweTIlM0QlMjIxNzUuNTclMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTEzLjQwNyUyMiUyMHkxJTNEJTIyMTkzLjc5OSUyMiUyMHgyJTNEJTIyMTY4LjM3OSUyMiUyMHkyJTNEJTIyMTkzLjc5OSUyMiUyRiUzRSUwQSUzQyUyRmclM0UlMEElM0MlMkZzdmclM0U=[/vc_raw_html][service_box style="style5" title="WEB DESIGN"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][vc_raw_html]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMEElMDklMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjYzLjk3OCUyMDcyLjg5NiUyMDE4MCUyMDE4MCUyMiUyMGVuYWJsZS1iYWNrZ3JvdW5kJTNEJTIybmV3JTIwNjMuOTc4JTIwNzIuODk2JTIwMTgwJTIwMTgwJTIyJTBBJTA5JTIweG1sJTNBc3BhY2UlM0QlMjJwcmVzZXJ2ZSUyMiUzRSUwQSUzQ2clM0UlMEElMEElMDklMDklM0NyZWN0JTIwY2xhc3MlM0QlMjJzcXVhcmUlMjIlMjB4JTNEJTIyMTUwLjMxOCUyMiUyMHklM0QlMjIxMDIuODg5JTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHdpZHRoJTNEJTIyNS44NTElMjIlMjBoZWlnaHQlM0QlMjI1Ljg1OSUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMjAuNjI2JTIyJTIweTElM0QlMjIxMDUuODIlMjIlMjB4MiUzRCUyMjE4Ny4zMjglMjIlMjB5MiUzRCUyMjEwNS44MiUyMiUyRiUzRSUwQSUwOSUzQ3BhdGglMjBjbGFzcyUzRCUyMmNpcmNsZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjBkJTNEJTIyJTBBJTA5JTA5TTE5OC4xNzElMkMxMDUuODJjMCUyQzIuOTk5LTIuNDA0JTJDNS40Mi01LjQyNyUyQzUuNDJjLTIuOTc5JTJDMC01LjQxNi0yLjQyMS01LjQxNi01LjQyYzAtMi45ODclMkMyLjQzOC01LjQyNSUyQzUuNDE2LTUuNDI1JTBBJTA5JTA5QzE5NS43NjclMkMxMDAuMzk1JTJDMTk4LjE3MSUyQzEwMi44MzMlMkMxOTguMTcxJTJDMTA1LjgyeiUyMiUyRiUzRSUwQSUwOSUzQ3BhdGglMjBjbGFzcyUzRCUyMmNpcmNsZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjBkJTNEJTIyJTBBJTA5JTA5TTEyMC42MjYlMkMxMDUuODJjMCUyQzIuOTk5LTIuNDA4JTJDNS40Mi01LjQxNSUyQzUuNDJjLTIuOTk1JTJDMC01LjQyOC0yLjQyMS01LjQyOC01LjQyYzAtMi45ODclMkMyLjQzMy01LjQyNSUyQzUuNDI4LTUuNDI1JTBBJTA5JTA5QzExOC4yMTglMkMxMDAuMzk1JTJDMTIwLjYyNiUyQzEwMi44MzMlMkMxMjAuNjI2JTJDMTA1LjgyeiUyMiUyRiUzRSUwQSUwOSUzQ3BhdGglMjBjbGFzcyUzRCUyMmNpcmNsZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjBkJTNEJTIyJTBBJTA5JTA5TTE1My41MDclMkMxMDguNDM5bC0yNy45ODQlMkM1Mi41MjhjNy41MzklMkMxNS41NzIlMkMxMS44ODIlMkMzNy45OTUlMkMxMS44ODIlMkMzNy45OTVjMC42NzElMkM2LjE5NS0wLjMyOSUyQzkuMDM5LTAuMzI5JTJDOS4wMzloMzQuMzE1JTBBJTA5JTA5Yy0xLjE4NC0xLjAwNy0wLjUxLTguMDM1LTAuNTEtOC4wMzVjMS44MzktMTQuODk0JTJDMTEuNTUtMzguOTk4JTJDMTEuNTUtMzguOTk4TDE1My41MDclMkMxMDguNDM5JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDcmVjdCUyMGNsYXNzJTNEJTIyc3F1YXJlJTIyJTIweCUzRCUyMjEzMy4xMzglMjIlMjB5JTNEJTIyMjE1LjQ5MyUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB3aWR0aCUzRCUyMjQxLjY3OCUyMiUyMGhlaWdodCUzRCUyMjkuOTAyJTIyJTJGJTNFJTBBJTA5JTNDcGF0aCUyMGNsYXNzJTNEJTIyY2lyY2xlJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMGQlM0QlMjIlMEElMDklMDlNMTY1LjA2JTJDMTU4LjIyMmMwJTJDNi4xMTQtNC45NTMlMkMxMS4wNy0xMS4wNzUlMkMxMS4wN2MtNi4xMiUyQzAtMTEuMDc0LTQuOTU2LTExLjA3NC0xMS4wN2MwLTYuMTExJTJDNC45NTQtMTEuMDcxJTJDMTEuMDc0LTExLjA3MSUwQSUwOSUwOUMxNjAuMTA2JTJDMTQ3LjE1MSUyQzE2NS4wNiUyQzE1Mi4xMSUyQzE2NS4wNiUyQzE1OC4yMjJ6JTIyJTJGJTNFJTBBJTNDJTJGZyUzRSUwQSUzQyUyRnN2ZyUzRQ==[/vc_raw_html][service_box style="style5" title="GRAPHIC DESIGN"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][vc_column_inner width="1/4" css=".vc_custom_1497314980597{margin-bottom: 0px !important;}"][vc_raw_html css=".vc_custom_1498424702848{margin-bottom: 0px !important;}"]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMEElMDklMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjAlMjAwJTIwMTgwJTIwMTgwJTIyJTIwZW5hYmxlLWJhY2tncm91bmQlM0QlMjJuZXclMjAwJTIwMCUyMDE4MCUyMDE4MCUyMiUyMHhtbCUzQXNwYWNlJTNEJTIycHJlc2VydmUlMjIlM0UlMEElM0NnJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjg2LjAxMSUyMiUyMHkxJTNEJTIyOTcuNzclMjIlMjB4MiUzRCUyMjk2LjQyJTIyJTIweTIlM0QlMjI4MS40MDglMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyNTAuODQyJTIyJTIweTElM0QlMjIxNTMuMDg4JTIyJTIweDIlM0QlMjI1NC4zNzUlMjIlMjB5MiUzRCUyMjE0Ny41MjglMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTI3LjU2MiUyMiUyMHkxJTNEJTIyMzIuNDIlMjIlMjB4MiUzRCUyMjEzMS4xMDQlMjIlMjB5MiUzRCUyMjI2Ljg0OCUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI1NC41NDQlMjIlMjB5MSUzRCUyMjEzNi43NiUyMiUyMHgyJTNEJTIyNTEuMjcxJTIyJTIweTIlM0QlMjIxMjIuMDc5JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjY1LjAyJTIyJTIweTElM0QlMjIxNDMuNDE1JTIyJTIweDIlM0QlMjI2MS43NDUlMjIlMjB5MiUzRCUyMjEyOC43MyUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI5NS41MjElMjIlMjB5MSUzRCUyMjcwLjY0NiUyMiUyMHgyJTNEJTIyOTIuMjU0JTIyJTIweTIlM0QlMjI1NS45NjYlMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTA1Ljk5NCUyMiUyMHkxJTNEJTIyNzcuMzAzJTIyJTIweDIlM0QlMjIxMDIuNzIyJTIyJTIweTIlM0QlMjI2Mi42MTYlMjIlMkYlM0UlMEElMDklM0NwYXRoJTIwY2xhc3MlM0QlMjJjaXJjbGUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIwZCUzRCUyMiUwQSUwOSUwOU04NC41MzElMkM5Ny45NjNjMTMuNTE1JTJDOC41OTQlMkMxNy41MSUyQzI2LjQ5NyUyQzguOTEyJTJDNDAuMDEzYy04LjU4NyUyQzEzLjUwOC0yNi41MDIlMkMxNy41MDMtNDAuMDA5JTJDOC45MTYlMEElMDklMDljLTEzLjUxNi04LjU5OC0xNy41MDEtMjYuNTEyLTguOTE1LTQwLjAxOUM1My4xMTMlMkM5My4zNTUlMkM3MS4wMjMlMkM4OS4zNzklMkM4NC41MzElMkM5Ny45NjN6JTIyJTJGJTNFJTBBJTA5JTNDcGF0aCUyMGNsYXNzJTNEJTIyY2lyY2xlJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMGQlM0QlMjIlMEElMDklMDlNMTI2LjU1MyUyQzMxLjg3M2MxMy41MSUyQzguNTkxJTJDMTcuNTAyJTJDMjYuNTA3JTJDOC45MDYlMkM0MC4wMTRjLTguNTc5JTJDMTMuNTA1LTI2LjQ5NiUyQzE3LjQ5NS00MC4wMTIlMkM4LjkwNiUwQSUwOSUwOWMtMTMuNTAxLTguNTg5LTE3LjQ5Mi0yNi41MDktOC45MTMtNDAuMDA5Qzk1LjEyOSUyQzI3LjI3MSUyQzExMy4wNDUlMkMyMy4yODUlMkMxMjYuNTUzJTJDMzEuODczeiUyMiUyRiUzRSUwQSUzQyUyRmclM0UlMEElM0MlMkZzdmclM0U=[/vc_raw_html][service_box style="style5" title="STRATEGY"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][vc_column_inner width="1/4"][vc_raw_html]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjAlMjAwJTIwMTgwJTIwMTgwJTIyJTIwZW5hYmxlLWJhY2tncm91bmQlM0QlMjJuZXclMjAwJTIwMCUyMDE4MCUyMDE4MCUyMiUyMHhtbCUzQXNwYWNlJTNEJTIycHJlc2VydmUlMjIlM0UlMEElM0NnJTNFJTBBJTBBJTA5JTA5JTNDcmVjdCUyMGNsYXNzJTNEJTIybGluZSUyMiUyMHglM0QlMjIxNy44MjQlMjIlMjB5JTNEJTIyMjcuNDUyJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHdpZHRoJTNEJTIyMTQ0LjYyNiUyMiUyMGhlaWdodCUzRCUyMjEyNSUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxNy44MjQlMjIlMjB5MSUzRCUyMjQ5LjQ3OSUyMiUyMHgyJTNEJTIyMTYyLjQ1JTIyJTIweTIlM0QlMjI0OS40NzklMjIlMkYlM0UlMEElMDklM0NnJTNFJTBBJTA5JTA5JTNDZyUzRSUwQSUwQSUwOSUwOSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI3My45ODglMjIlMjB5MSUzRCUyMjg4LjQ1MiUyMiUyMHgyJTNEJTIyNjUuMTgxJTIyJTIweTIlM0QlMjI5Ny4yNiUyMiUyRiUzRSUwQSUwQSUwOSUwOSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI2NS4xODElMjIlMjB5MSUzRCUyMjk3LjI2JTIyJTIweDIlM0QlMjI3NC4xMDQlMjIlMjB5MiUzRCUyMjEwNi4xODQlMjIlMkYlM0UlMEElMDklMDklM0MlMkZnJTNFJTBBJTA5JTA5JTNDZyUzRSUwQSUwQSUwOSUwOSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMDYuMTg4JTIyJTIweTElM0QlMjI4OC40NTIlMjIlMjB4MiUzRCUyMjExNC45OTYlMjIlMjB5MiUzRCUyMjk3LjI2JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjExNC45OTYlMjIlMjB5MSUzRCUyMjk3LjI2JTIyJTIweDIlM0QlMjIxMDYuMDclMjIlMjB5MiUzRCUyMjEwNi4xODQlMjIlMkYlM0UlMEElMDklMDklM0MlMkZnJTNFJTBBJTBBJTA5JTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjk4LjYwNyUyMiUyMHkxJTNEJTIyNzcuMjc4JTIyJTIweDIlM0QlMjI4MS41NjklMjIlMjB5MiUzRCUyMjExOC4xNjglMjIlMkYlM0UlMEElMDklM0MlMkZnJTNFJTBBJTNDJTJGZyUzRSUwQSUzQyUyRnN2ZyUzRQ==[/vc_raw_html][service_box style="style5" title="DEVELOPMENT"]Ever wondered how some graphic designers always manage to produce beautiful looking designs for their brochures.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" el_id="portifolio" css=".vc_custom_1497320768736{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-light-grey"][vc_column][title_box title="projects" style_title="title-section_third"][vc_row_inner][vc_column_inner][portfolio_carousel tpl="tpl2" item_space="15" autoplay="true" nav="true"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_id="blog" css=".vc_custom_1497320781652{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner][blog tpl="grid4" columns="3" posts_per_page="3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="424" el_id="contact" css=".vc_custom_1498385037788{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column css_animation="fadeInLeft" width="2/3"][contact-form-7 id="254"][/vc_column][vc_column css_animation="fadeInRight" width="1/3"][vc_column_text]
+
+Phone & Email
+
++02 22566899
+contact@motivweb.com
+
+
+
+Working Hours
+
+Monday to Saturday - 8am to 5pm
+friday - Closed[/vc_column_text][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home9" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/interior/">Interior</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+     [vc_row][vc_column][rev_slider_vc alias="home-slider-6"][/vc_column][/vc_row][vc_row][vc_column][vc_row_inner css=".vc_custom_1495154014719{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column_inner width="1/2" css=".vc_custom_1495154407163{padding-left: 20% !important;}"][vc_single_image image="449" img_size="large" css_animation="zoomIn" el_class="img_border_shadow img_about"][/vc_column_inner][vc_column_inner width="1/2" css=".vc_custom_1495154466015{padding-left: 80px !important;}"][service_box icon="icon-circle-compass" title="What We Do"]Lorem ipsum dolor sit amet, consectetur et adipiscing elit. Int get commodo tristique odio, qui is aliquet ut.[/service_box][service_box icon="icon-tools-2" title="High Quality Products "]Lorem ipsum dolor sit amet, consectetur et adipiscing elit. Int get commodo tristique odio, qui is aliquet ut.[/service_box][service_box icon="icon-trophy" title="100% Tested "]Lorem ipsum dolor sit amet, consectetur et adipiscing elit. Int get commodo tristique odio, qui is aliquet ut.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" css=".vc_custom_1495159387842{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column][vc_column_text css_animation="fadeInDown" css=".vc_custom_1497529499380{padding-right: 25% !important;padding-left: 25% !important;}"]
+
+LOOK WHAT WE DO BEST.
+
+Look at our projects. We presented just a part of works. Our team of experts has competences of different branches and specializations.
+
+[/vc_column_text][portfolio_carousel tpl="tpl2" col_lg="5" item_space="15" autoplay="true" nav="true"][/vc_column][/vc_row][vc_row css=".vc_custom_1495159974933{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column][vc_column_text css_animation="fadeInDown" css=".vc_custom_1497529604559{padding-right: 25% !important;padding-left: 25% !important;}"]
+
+OUR MAGIC TEAM.
+
+Our team of experts has competences of different
+branches and specializations.
+
+[/vc_column_text][team_carousel col_lg="3" nav="true"][/vc_column][/vc_row][vc_row css=".vc_custom_1495159974933{padding-top: 60px !important;padding-bottom: 60px !important;}"][vc_column][vc_column_text css_animation="fadeInDown" css=".vc_custom_1497529592953{padding-right: 25% !important;padding-left: 25% !important;}"]
+
+CLIENTS ABOUT US.
+
+Our Feedbacks has competences of different
+branches and specializations.
+
+[/vc_column_text][testimonial_carousel tpl="tpl3" col_lg="3" col_md="2" item_space="15"][/vc_column][/vc_row][vc_row el_class="bg-light-grey" css=".vc_custom_1495202709149{padding-top: 40px !important;padding-bottom: 40px !important;}"][vc_column][image_carousel images="406,405,404,403,402,401" image_size="thumbnail" click_action="light_box" col_lg="5" col_md="3" autoplay="true"][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="453" css=".vc_custom_1498391379365{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column css_animation="fadeInUp"][vc_row_inner][vc_column_inner width="2/3"][contact-form-7 id="254"][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text]
+
+Phone & Email
+
++02 22566899
+contact@motivweb.com
+
+
+
+Working Hours
+
+Monday to Saturday - 8am to 5pm
+friday - Closed
+
+
+
+Office Address
+
+Egypt, Damietta, El Hoda Street West Victoria 254[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home10" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/parallax/">Parallax</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  [vc_row full_width="stretch_row_content_no_spaces" el_id="home"][vc_column][rev_slider alias="home-slider-9"][/vc_column][/vc_row][vc_row el_id="about" css=".vc_custom_1497412696972{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-dark-black"][vc_column][vc_row_inner][vc_column_inner width="1/6"][/vc_column_inner][vc_column_inner width="2/3"][vc_column_text]
+
+Beautifully handcrafted templates for your website
+
+We craft beautiful and unique digital experiences. With more than 10 years of knowledge and expertise we design and code clean websites and apps, we build brands and help them succeed! We cover all print and digital needs a business, big or small, might have.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][vc_raw_html]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMEElMDklMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjUwLjg2NSUyMDY3LjU5NCUyMDE4MCUyMDE4MCUyMiUyMGVuYWJsZS1iYWNrZ3JvdW5kJTNEJTIybmV3JTIwNTAuODY1JTIwNjcuNTk0JTIwMTgwJTIwMTgwJTIyJTBBJTA5JTIweG1sJTNBc3BhY2UlM0QlMjJwcmVzZXJ2ZSUyMiUzRSUwQSUzQ2clM0UlMEElMEElMDklMDklM0NyZWN0JTIwY2xhc3MlM0QlMjJzcXVhcmUlMjIlMjB4JTNEJTIyODcuODY1JTIyJTIweSUzRCUyMjEwNS43MzYlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIwd2lkdGglM0QlMjIxMDUuOTk5JTIyJTIwaGVpZ2h0JTNEJTIyMTE0LjM1OSUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI5OS42NDklMjIlMjB5MSUzRCUyMjk1LjA5NCUyMiUyMHgyJTNEJTIyOTkuNjQ5JTIyJTIweTIlM0QlMjIxMTUuNzk4JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjExMy40MDclMjIlMjB5MSUzRCUyMjk1LjA5NCUyMiUyMHgyJTNEJTIyMTEzLjQwNyUyMiUyMHkyJTNEJTIyMTE1Ljc5OCUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMjcuMTY1JTIyJTIweTElM0QlMjI5NS4wOTQlMjIlMjB4MiUzRCUyMjEyNy4xNjUlMjIlMjB5MiUzRCUyMjExNS43OTglMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTQwLjkyMiUyMiUyMHkxJTNEJTIyOTUuMDk0JTIyJTIweDIlM0QlMjIxNDAuOTIyJTIyJTIweTIlM0QlMjIxMTUuNzk4JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjE1NC42OCUyMiUyMHkxJTNEJTIyOTUuMDk0JTIyJTIweDIlM0QlMjIxNTQuNjglMjIlMjB5MiUzRCUyMjExNS43OTglMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTY4LjQzNiUyMiUyMHkxJTNEJTIyOTUuMDk0JTIyJTIweDIlM0QlMjIxNjguNDM2JTIyJTIweTIlM0QlMjIxMTUuNzk4JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjE4Mi4xOTQlMjIlMjB5MSUzRCUyMjk1LjA5NCUyMiUyMHgyJTNEJTIyMTgyLjE5NCUyMiUyMHkyJTNEJTIyMTE1Ljc5OCUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMTMuNDA3JTIyJTIweTElM0QlMjIxMzkuMTE1JTIyJTIweDIlM0QlMjIxNjguMzc5JTIyJTIweTIlM0QlMjIxMzkuMTE1JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjExMy40MDclMjIlMjB5MSUzRCUyMjE1Ny4zNDMlMjIlMjB4MiUzRCUyMjE2OC4zNzklMjIlMjB5MiUzRCUyMjE1Ny4zNDMlMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTEzLjQwNyUyMiUyMHkxJTNEJTIyMTc1LjU3JTIyJTIweDIlM0QlMjIxNjguMzc5JTIyJTIweTIlM0QlMjIxNzUuNTclMjIlMkYlM0UlMEElMEElMDklMDklM0NsaW5lJTIwY2xhc3MlM0QlMjJsaW5lJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHgxJTNEJTIyMTEzLjQwNyUyMiUyMHkxJTNEJTIyMTkzLjc5OSUyMiUyMHgyJTNEJTIyMTY4LjM3OSUyMiUyMHkyJTNEJTIyMTkzLjc5OSUyMiUyRiUzRSUwQSUzQyUyRmclM0UlMEElM0MlMkZzdmclM0U=[/vc_raw_html][service_box style="style5" title="Visual Page Builder"]Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis eros lobortis, vestibulum turpis ac.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][vc_raw_html]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMEElMDklMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjYzLjk3OCUyMDcyLjg5NiUyMDE4MCUyMDE4MCUyMiUyMGVuYWJsZS1iYWNrZ3JvdW5kJTNEJTIybmV3JTIwNjMuOTc4JTIwNzIuODk2JTIwMTgwJTIwMTgwJTIyJTBBJTA5JTIweG1sJTNBc3BhY2UlM0QlMjJwcmVzZXJ2ZSUyMiUzRSUwQSUzQ2clM0UlMEElMEElMDklMDklM0NyZWN0JTIwY2xhc3MlM0QlMjJzcXVhcmUlMjIlMjB4JTNEJTIyMTUwLjMxOCUyMiUyMHklM0QlMjIxMDIuODg5JTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHdpZHRoJTNEJTIyNS44NTElMjIlMjBoZWlnaHQlM0QlMjI1Ljg1OSUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMjAuNjI2JTIyJTIweTElM0QlMjIxMDUuODIlMjIlMjB4MiUzRCUyMjE4Ny4zMjglMjIlMjB5MiUzRCUyMjEwNS44MiUyMiUyRiUzRSUwQSUwOSUzQ3BhdGglMjBjbGFzcyUzRCUyMmNpcmNsZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjBkJTNEJTIyJTBBJTA5JTA5TTE5OC4xNzElMkMxMDUuODJjMCUyQzIuOTk5LTIuNDA0JTJDNS40Mi01LjQyNyUyQzUuNDJjLTIuOTc5JTJDMC01LjQxNi0yLjQyMS01LjQxNi01LjQyYzAtMi45ODclMkMyLjQzOC01LjQyNSUyQzUuNDE2LTUuNDI1JTBBJTA5JTA5QzE5NS43NjclMkMxMDAuMzk1JTJDMTk4LjE3MSUyQzEwMi44MzMlMkMxOTguMTcxJTJDMTA1LjgyeiUyMiUyRiUzRSUwQSUwOSUzQ3BhdGglMjBjbGFzcyUzRCUyMmNpcmNsZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjBkJTNEJTIyJTBBJTA5JTA5TTEyMC42MjYlMkMxMDUuODJjMCUyQzIuOTk5LTIuNDA4JTJDNS40Mi01LjQxNSUyQzUuNDJjLTIuOTk1JTJDMC01LjQyOC0yLjQyMS01LjQyOC01LjQyYzAtMi45ODclMkMyLjQzMy01LjQyNSUyQzUuNDI4LTUuNDI1JTBBJTA5JTA5QzExOC4yMTglMkMxMDAuMzk1JTJDMTIwLjYyNiUyQzEwMi44MzMlMkMxMjAuNjI2JTJDMTA1LjgyeiUyMiUyRiUzRSUwQSUwOSUzQ3BhdGglMjBjbGFzcyUzRCUyMmNpcmNsZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjBkJTNEJTIyJTBBJTA5JTA5TTE1My41MDclMkMxMDguNDM5bC0yNy45ODQlMkM1Mi41MjhjNy41MzklMkMxNS41NzIlMkMxMS44ODIlMkMzNy45OTUlMkMxMS44ODIlMkMzNy45OTVjMC42NzElMkM2LjE5NS0wLjMyOSUyQzkuMDM5LTAuMzI5JTJDOS4wMzloMzQuMzE1JTBBJTA5JTA5Yy0xLjE4NC0xLjAwNy0wLjUxLTguMDM1LTAuNTEtOC4wMzVjMS44MzktMTQuODk0JTJDMTEuNTUtMzguOTk4JTJDMTEuNTUtMzguOTk4TDE1My41MDclMkMxMDguNDM5JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTNDcmVjdCUyMGNsYXNzJTNEJTIyc3F1YXJlJTIyJTIweCUzRCUyMjEzMy4xMzglMjIlMjB5JTNEJTIyMjE1LjQ5MyUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB3aWR0aCUzRCUyMjQxLjY3OCUyMiUyMGhlaWdodCUzRCUyMjkuOTAyJTIyJTJGJTNFJTBBJTA5JTNDcGF0aCUyMGNsYXNzJTNEJTIyY2lyY2xlJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMGQlM0QlMjIlMEElMDklMDlNMTY1LjA2JTJDMTU4LjIyMmMwJTJDNi4xMTQtNC45NTMlMkMxMS4wNy0xMS4wNzUlMkMxMS4wN2MtNi4xMiUyQzAtMTEuMDc0LTQuOTU2LTExLjA3NC0xMS4wN2MwLTYuMTExJTJDNC45NTQtMTEuMDcxJTJDMTEuMDc0LTExLjA3MSUwQSUwOSUwOUMxNjAuMTA2JTJDMTQ3LjE1MSUyQzE2NS4wNiUyQzE1Mi4xMSUyQzE2NS4wNiUyQzE1OC4yMjJ6JTIyJTJGJTNFJTBBJTNDJTJGZyUzRSUwQSUzQyUyRnN2ZyUzRQ==[/vc_raw_html][service_box style="style5" title="Powerful Theme Options"]Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis eros lobortis, vestibulum turpis ac.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][vc_raw_html]JTNDc3ZnJTIwdmVyc2lvbiUzRCUyMjEuMSUyMiUyMGNsYXNzJTNEJTIyTGF5ZXJfMSUyMiUyMHhtbG5zJTNEJTIyaHR0cCUzQSUyRiUyRnd3dy53My5vcmclMkYyMDAwJTJGc3ZnJTIyJTIweG1sbnMlM0F4bGluayUzRCUyMmh0dHAlM0ElMkYlMkZ3d3cudzMub3JnJTJGMTk5OSUyRnhsaW5rJTIyJTIweCUzRCUyMjBweCUyMiUyMHklM0QlMjIwcHglMjIlMjB3aWR0aCUzRCUyMjkwcHglMjIlMjBoZWlnaHQlM0QlMjI5MHB4JTIyJTIwdmlld0JveCUzRCUyMjAlMjAwJTIwMTgwJTIwMTgwJTIyJTIwZW5hYmxlLWJhY2tncm91bmQlM0QlMjJuZXclMjAwJTIwMCUyMDE4MCUyMDE4MCUyMiUyMHhtbCUzQXNwYWNlJTNEJTIycHJlc2VydmUlMjIlM0UlMEElM0NnJTNFJTBBJTBBJTA5JTA5JTNDcmVjdCUyMGNsYXNzJTNEJTIybGluZSUyMiUyMHglM0QlMjIxNy44MjQlMjIlMjB5JTNEJTIyMjcuNDUyJTIyJTIwZmlsbCUzRCUyMm5vbmUlMjIlMjBzdHJva2UlM0QlMjIlMjNmZmUyMDAlMjIlMjBzdHJva2Utd2lkdGglM0QlMjI2JTIyJTIwc3Ryb2tlLWxpbmVjYXAlM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1saW5lam9pbiUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLW1pdGVybGltaXQlM0QlMjIxMCUyMiUyMHdpZHRoJTNEJTIyMTQ0LjYyNiUyMiUyMGhlaWdodCUzRCUyMjEyNSUyMiUyRiUzRSUwQSUwQSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxNy44MjQlMjIlMjB5MSUzRCUyMjQ5LjQ3OSUyMiUyMHgyJTNEJTIyMTYyLjQ1JTIyJTIweTIlM0QlMjI0OS40NzklMjIlMkYlM0UlMEElMDklM0NnJTNFJTBBJTA5JTA5JTNDZyUzRSUwQSUwQSUwOSUwOSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI3My45ODglMjIlMjB5MSUzRCUyMjg4LjQ1MiUyMiUyMHgyJTNEJTIyNjUuMTgxJTIyJTIweTIlM0QlMjI5Ny4yNiUyMiUyRiUzRSUwQSUwQSUwOSUwOSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjI2NS4xODElMjIlMjB5MSUzRCUyMjk3LjI2JTIyJTIweDIlM0QlMjI3NC4xMDQlMjIlMjB5MiUzRCUyMjEwNi4xODQlMjIlMkYlM0UlMEElMDklMDklM0MlMkZnJTNFJTBBJTA5JTA5JTNDZyUzRSUwQSUwQSUwOSUwOSUwOSUwOSUzQ2xpbmUlMjBjbGFzcyUzRCUyMmxpbmUlMjIlMjBmaWxsJTNEJTIybm9uZSUyMiUyMHN0cm9rZSUzRCUyMiUyM2ZmZTIwMCUyMiUyMHN0cm9rZS13aWR0aCUzRCUyMjYlMjIlMjBzdHJva2UtbGluZWNhcCUzRCUyMnJvdW5kJTIyJTIwc3Ryb2tlLWxpbmVqb2luJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbWl0ZXJsaW1pdCUzRCUyMjEwJTIyJTIweDElM0QlMjIxMDYuMTg4JTIyJTIweTElM0QlMjI4OC40NTIlMjIlMjB4MiUzRCUyMjExNC45OTYlMjIlMjB5MiUzRCUyMjk3LjI2JTIyJTJGJTNFJTBBJTBBJTA5JTA5JTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjExNC45OTYlMjIlMjB5MSUzRCUyMjk3LjI2JTIyJTIweDIlM0QlMjIxMDYuMDclMjIlMjB5MiUzRCUyMjEwNi4xODQlMjIlMkYlM0UlMEElMDklMDklM0MlMkZnJTNFJTBBJTBBJTA5JTA5JTA5JTNDbGluZSUyMGNsYXNzJTNEJTIybGluZSUyMiUyMGZpbGwlM0QlMjJub25lJTIyJTIwc3Ryb2tlJTNEJTIyJTIzZmZlMjAwJTIyJTIwc3Ryb2tlLXdpZHRoJTNEJTIyNiUyMiUyMHN0cm9rZS1saW5lY2FwJTNEJTIycm91bmQlMjIlMjBzdHJva2UtbGluZWpvaW4lM0QlMjJyb3VuZCUyMiUyMHN0cm9rZS1taXRlcmxpbWl0JTNEJTIyMTAlMjIlMjB4MSUzRCUyMjk4LjYwNyUyMiUyMHkxJTNEJTIyNzcuMjc4JTIyJTIweDIlM0QlMjI4MS41NjklMjIlMjB5MiUzRCUyMjExOC4xNjglMjIlMkYlM0UlMEElMDklM0MlMkZnJTNFJTBBJTNDJTJGZyUzRSUwQSUzQyUyRnN2ZyUzRQ==[/vc_raw_html][service_box style="style5" title="Pixel-Perfect Design"]Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis eros lobortis, vestibulum turpis ac.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="15" bt_bg_overlay="rgba(0,0,0,0.49)" bt_bg_fixed="true" css=".vc_custom_1498394762114{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-dark-black"][vc_column][vc_row_inner][vc_column_inner width="1/6"][/vc_column_inner][vc_column_inner width="2/3"][video_fancybox_button video_link="https://player.vimeo.com/video/1084537"][vc_column_text]
+
+Hand-picked designers and developers ready for your project.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="471" el_class="bg-dark-black" css=".vc_custom_1498395295534{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="services"][vc_column][vc_row_inner][vc_column_inner width="1/6"][/vc_column_inner][vc_column_inner width="2/3"][vc_column_text]
+
+We’re full service which means we’ve got you covered on design and content right through to digital.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/6"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner width="1/3"][service_box style="style5" image_icon="441" title="Illustration"]Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis eros lobortis, vestibulum turpis ac.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style5" image_icon="443" title="Typography"]Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis eros lobortis, vestibulum turpis ac.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style5" image_icon="442" title="Photography"]Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque quis eros lobortis, vestibulum turpis ac.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row full_width="stretch_row_content_no_spaces" el_class="bg-dark-black" css=".vc_custom_1497464121932{padding-top: 90px !important;}" el_id="portifolio"][vc_column][vc_row_inner][vc_column_inner width="1/4"][/vc_column_inner][vc_column_inner width="1/2"][vc_column_text css=".vc_custom_1497463688760{padding-top: 30px !important;padding-right: 30px !important;padding-left: 30px !important;}"]
+
+Discover powerful integrity of perfect design and inspiring ideas.
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/4"][/vc_column_inner][/vc_row_inner][vc_row_inner][vc_column_inner css=".vc_custom_1497420941958{margin-bottom: 0px !important;}"][portfolio_carousel col_lg="5" item_space="5"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row parallax="content-moving" parallax_image="472" bt_bg_overlay="rgba(0,0,0,0.49)" bt_bg_fixed="true" css=".vc_custom_1498395378692{padding-top: 90px !important;padding-bottom: 90px !important;background-position: center;background-repeat: no-repeat !important;background-size: cover !important;}" el_class="bg-dark-black"][vc_column el_id="blog"][vc_row_inner][vc_column_inner][blog columns="3" posts_per_page="3"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1497463277284{padding-top: 90px !important;padding-bottom: 90px !important;}" el_id="contact" el_class="bg-dark"][vc_column][vc_row_inner el_class="bt-contact-info-section" css=".vc_custom_1459851447473{padding-bottom: 40px !important;}"][vc_column_inner width="1/3"][vc_single_image image="421" alignment="center"][vc_column_text]
+
++50 19374 6254
++50 19374 6274
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_single_image image="420" alignment="center"][vc_column_text]
+
+PO Box 234177
+Litte Lonsdale lond, London
+Dist ntu 8011 England
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_single_image image="419" alignment="center"][vc_column_text]
+
+support@yourcompany.com
+info@motivoweb.com
+
+[/vc_column_text][/vc_column_inner][/vc_row_inner][contact-form-7 id="253"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home11" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/photographer/">Photographer</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  [vc_row][vc_column][rev_slider_vc alias="home-slider-8"][/vc_column][/vc_row][vc_row css=".vc_custom_1496357579091{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner][portfolio_grid tpl="grid2"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1496373146128{padding-top: 90px !important;padding-bottom: 60px !important;}" el_class="bg-light-grey"][vc_column][blog tpl="grid4" columns="3" posts_per_page="3"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home12" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/portfolio/">Portfolio 1</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  [vc_row css=".vc_custom_1497256981552{padding-top: 210px !important;padding-bottom: 160px !important;}" el_class="bg-dark-black"][vc_column][vc_column_text css=".vc_custom_1497256963594{padding-right: 10% !important;padding-left: 10% !important;}"]
+
+Creativity studio
+
+We are graphic design agency 
+
+[/vc_column_text][button text=" View Projects" link="#"][/vc_column][/vc_row][vc_row][vc_column][title_box title="Portfolio" subtitle="We Are The Best" style_separator="separator_sec"][portfolio_grid posts_per_page="8" column="col-4"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home13" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/portfolio-2/">Portfolio 2</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  [vc_row canvas="star" css=".vc_custom_1497257529393{padding-top: 90px !important;}" el_class="bg-dark-black"][vc_column][title_box title="Portfolio."][vc_row_inner][vc_column_inner][portfolio_grid][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row el_class="bg-color-main" css=".vc_custom_1497257728199{padding-top: 50px !important;padding-right: 50px !important;padding-bottom: 20px !important;padding-left: 50px !important;}"][vc_column width="1/2"][vc_column_text]
+
+Start a new project?
+
+[/vc_column_text][/vc_column][vc_column width="1/2"][button text="Contact Us" link="#" color="dark" position="text-right"][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home14" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/resume/">Resume</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+  [vc_row full_width="stretch_row_content_no_spaces" parallax="content-moving" parallax_image="461" canvas="particles" mo_bg_overlay="" mo_bg_second_overlay="" css=".vc_custom_1498394469465{padding-top: 250px !important;padding-right: 15% !important;padding-bottom: 250px !important;padding-left: 15% !important;}"][vc_column css=".vc_custom_1498421178100{margin-bottom: 0px !important;}" el_id="home"][vc_column_text]
+
+Ahmed Kamal .
+
+web designer , freelancer
+
+[/vc_column_text][button text="Read More" link="#" position="text-left"][/vc_column][/vc_row][vc_row css=".vc_custom_1498394268391{padding-top: 90px !important;}" el_id="portifolio"][vc_column][title_box title="Our Portfolio"][vc_row_inner][vc_column_inner][portfolio_grid posts_per_page="9" margin="5" orderby="ID" order="ASC"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1498394319613{padding-bottom: 60px !important;}" el_id="about"][vc_column][vc_row_inner gap="15"][vc_column_inner width="1/3"][service_box style="style7" icon="fa fa-globe" title="SOFT WARE"]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style7" icon="fa fa-wordpress" title="WORDPRESS"]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box style="style7" icon="fa fa-graduation-cap" title="MARKETING"]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row gap="10" parallax="content-moving" parallax_image="462" css=".vc_custom_1498394343209{padding-top: 60px !important;padding-bottom: 60px !important;}" el_id="services"][vc_column][vc_row_inner gap="15"][vc_column_inner el_class="white_txt" width="1/3"][vc_column_text css=".vc_custom_1495225308739{padding-top: 25% !important;}"]
+
+Skills
+
+Provide High Quality Products
+
+[/vc_column_text][/vc_column_inner][vc_column_inner width="1/3"][vc_progress_bar el_class="bt-progress-style2" units="%"][/vc_column_inner][vc_column_inner width="1/3"][vc_progress_bar el_class="bt-progress-style2" units="%"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row][vc_column][vc_row_inner][vc_column_inner width="1/4" css=".vc_custom_1495243344231{padding-top: 60px !important;}"][service_box style="style7" icon="icon-strategy" title="ALL OPTIONS YOU NEED "]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][service_box style="style7" icon="pe-7s-rocket" title="ALL OPTIONS YOU NEED "]Lorem lean startup ipsum product market fit customer development acquihire technical cofounder.[/service_box][/vc_column_inner][vc_column_inner width="3/4" css=".vc_custom_1495243353872{padding-top: 60px !important;}"][timeline icon="icon-tools" number_step="January 2015" title="Art director"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][timeline icon="icon-chat" number_step="May 2014" title="UX specialist"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][timeline icon="icon-layers" number_step="January 2013" title="Digital designer"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][timeline icon="icon-tools" image_icon="4325" number_step="December 2012" title="Bachlor’s degree in art direction"]Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation .[/timeline][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1495243363128{padding-top: 60px !important;}"][vc_column][vc_row_inner][vc_column_inner el_class="border-radius box-shadow" css=".vc_custom_1497605241063{padding-top: 60px !important;padding-bottom: 60px !important;}"][testimonial_carousel col_lg="1" col_md="1" col_sm="1" col_xs="1" dots="true" dots_position="dots-bottom"][/vc_column_inner][/vc_row_inner][vc_row_inner css=".vc_custom_1495226399965{padding-top: 60px !important;padding-bottom: 40px !important;}"][vc_column_inner][image_carousel images="406,405,404,403,402,401" image_size="thumbnail" col_lg="5"][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row gap="15" el_id="contact" el_class="bg-size bg-title-dark" css=".vc_custom_1498394160564{padding-top: 90px !important;padding-bottom: 90px !important;background: #efefef url(http://www.motivoweb.com/najma/demo/wp-content/uploads/2017/06/bg_section13.png?id=465) !important;}"][vc_column][title_box title="GET IN TOUCH" subtitle="CONTACT US"][vc_row_inner gap="25"][vc_column_inner width="2/3"][contact-form-7 id="254"][/vc_column_inner][vc_column_inner width="1/3"][vc_column_text]
+
+Phone & Email
+
++02 22566899
+contact@motivweb.com
+
+
+
+Working hours
+
+Monday to Saturday - 8am to 5pm
+friday - Closed
+
+
+
+Office Address
+
+Egypt, Damietta, El Hoda Street West Victoria 254[/vc_column_text][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+<div id="home15" class="tab-pane fade">
+  <h7><strong><a href="http://www.motivoweb.com/najma/demo/home/shop/">Shop</a></strong></h7>
+  <p>
+  <textarea data-lang="html">
+     [vc_row][vc_column][rev_slider_vc alias="home-slider-7"][/vc_column][/vc_row][vc_row css=".vc_custom_1496969912440{padding-top: 90px !important;}"][vc_column][vc_row_inner][vc_column_inner width="1/3"][service_box icon="pe-7s-piggy" title="Money back"]100% money back guarantee[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe-7s-cart" title="Free ship & returns"]On all orders over $99[/service_box][/vc_column_inner][vc_column_inner width="1/3"][service_box icon="pe-7s-headphones" title="24/7 Support"]Online supports 24/7[/service_box][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row][vc_row css=".vc_custom_1496969002880{padding-top: 90px !important;padding-bottom: 90px !important;}"][vc_column][title_box title="New collection" style_title="title-section_third"][products_grid number="8"][/vc_column][/vc_row][vc_row css=".vc_custom_1496970774556{padding-top: 90px !important;padding-bottom: 90px !important;}" el_class="bg-dark"][vc_column][vc_row_inner][vc_column_inner width="1/3"][ad_banner image="277"]
+
+accessories
+
+Read More[/ad_banner][/vc_column_inner][vc_column_inner width="1/3"][ad_banner image="264"]
+
+bags
+
+Read More[/ad_banner][/vc_column_inner][vc_column_inner width="1/3"][ad_banner image="256"]
+
+fashion
+
+Read More[/ad_banner][/vc_column_inner][/vc_row_inner][/vc_column][/vc_row]
+  </textarea>
+  </p>
+</div>
+</section>
+
+<section id="build-an-example">
+  <div class="content">
+    <h5><span class="step">Elements area on page</h5>
+    <p><strong>THIS IS GUIDE ON HOW TO BUILD HOME PAGE MANUALLY FOR <a href="http://www.motivoweb.com/Najma/">Najma HOME PAGE 01</a></strong></p>
+    <p><img src="images/wp_page_builder28.png"></p>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="content">
+      <h5><span class="step">Add Portfolio Items</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click the 'Portfolio' tab.</p>
+      <p><strong>Step 3</strong> - Click the 'Add New Portfolio Item' sub-tab.</p>
+      <p><strong>Step 4</strong> - Start filling in the blanks: enter your portfolio title in the upper field, and enter your portfolio body content in the main post editing box below it.</p>
+      <p><strong>Step 5</strong> - Add categories to your item, the tags will be used as a filter on Portfolio Template pages.</p>
+      <p><strong>Step 6</strong> - Upload a featured image for your portfolio item then publish it.</p>
+      <p><strong>Step 7</strong> - Scroll down until you see the Portfolio Settings to Select thumbnail Link Type .</p>
+      <p><img src="images/wp-portfolio.jpg"></p>
+
+      <h5><span class="step">Create Portfolio page</span></h5>
+      <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+      <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+      <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+      <p><strong>Step 4</strong> - Click on the Add Element button</p>
+      <p><strong>Step 5</strong> - Select the Portfolio module.</p>
+      <p><img src="images/wp-portfolio2.jpg"></p>
+      <p><strong>Step 6</strong> - The Portfolio Settings should appear. You can customize the Portfolio by modifying the settings</p>
+      <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="team">
+  <div class="content">
+    <h5><span class="step">Create Team Post</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click the Team Members > Add New.</p>
+    <p><strong>Step 3</strong> - Fill the title field with the team name, position and short bio if needed.</p>
+    <p><strong>Step 4</strong> - Add a featured image, it will represent your team member's image.</p>
+    <p><strong>Step 5</strong> - Scroll down until you see the Team Member Social.</p>
+    <p><img src="images/wp-team.jpg"></p>
+
+    <h5><span class="step">Create Team page ( standard )</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button</p>
+    <p><strong>Step 5</strong> - Select the Team Or Team Carousel module.</p>
+    <p><strong>Step 6</strong> - The Team should appear. You can customize the Team by modifying the settings</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+    <p><img src="images/wp-team2.jpg"></p>
+  </div>
+</section>
+
+<section id="blog">
+  <div class="content">
+    <h5><span class="step">Create Blog page</h5>
+    <p><strong>Step 1</strong> - Log in to your WordPress Administration Panel (Dasrdoard).</p>
+    <p><strong>Step 2</strong> - Click on Pages > Add New.</p>
+    <p><strong>Step 3</strong> - Give your page a name then Change the Editor to Backend Editor ( you need to have the Visual Composer plugin activated ).</p>
+    <p><strong>Step 4</strong> - Click on the Add Element button. </p>
+    <p><img src="images/wp_page_builder13.jpg"></p>
+    <p><strong>Step 5</strong> - Select the Blog module. </p>
+    <p><img src="images/wp-blog.jpg"></p>
+    <p><strong>Step 6</strong> - The Blog Settings should appear. You can customize the Blog by modifying the settings.</p>
+    <p><strong>Step 7</strong> - After finishing, Publish the page.</p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <p>For each page you can change the title style, title background color, select to use a slider and much more! Check the screenshot and read the documentation to see how it works </p>
+    <p><img src="images/wp-page-options.jpg"></p>
+
+    <h5><span class="step">General setting</h5>
+    <p><strong>Body Layout</strong> - Select body layout for page ( Boxed - Wide ).</p>
+
+    <h5><span class="step">Header setting</h5>
+    <p><strong>Select Header</strong> - Select header layout for page.</p>
+    <p><strong>Logo</strong> - Select an image logo for page.</p>
+    <p><strong>Select Menu</strong> - Select menu for page.</p>
+    <p><strong>Select Position</strong> - Select position menu for page.</p>
+    <p><strong>Disable Stick Menu</strong> - Disable Stick Menu for page.</p>
+
+    <h5><span class="step">Title Bar setting</h5>
+    <p><strong>Background</strong> - Select Background title bar for page.</p>
+    <p><strong>Select title bar style</strong> - Select style title bar for page ( Snow - Particles - Animator ).</p>
+
+    <h5><span class="step">Footer setting</h5>
+    <p><strong>Select Footer</strong> - Select footer layout for page ( Footer V1 - Footer V2 - Footer V3 ).</p>
+</div>
+</section>
+
+<section id="general-options">
+  <h2>Theme Options</h2>
+  <div class="document-content">
+    <p>The theme comes with an extensive Theme Options Panel. From the Theme options panel you will be able to set or change the color of the theme, layout, header style, social icons and a lot more. You should take the time to go through all of these options to ensure that you are getting the most out of the theme.</p>
+    <p>Click <strong> Appearance > Theme Options </strong>to access the Theme Options Panel.</p>
+
+    <h5><span class="step">General setting</span></h5>
+    <p><strong>Layout</strong> - Body layout with wide or boxed.</p>
+    <p><strong>Page Loader</strong> - Enable/Disable page loader.</p>
+    <p><img src="images/wp_theme_options.jpg"></p>
+  </div>
+</section>
+
+<section id="color-options">
+  <div class="document-content">
+    <h5><span class="step">Color setting</span></h5>
+    <p><strong>Theme Style</strong> - Set Theme style ( White - Dark ).</p>
+    <p><strong>Theme Stylesheet</strong> - Set stylesheet to change colors.</p>
+    <p><strong>Body Background</strong> - Body background with image, color, etc.</p>
+    <p><strong>Primary Color</strong> - Set primary color.</p>
+    <p><strong>Secondary Color</strong> - Set secondary color.</p>
+    <p><img src="images/wp_theme_options2.jpg"></p>
+  </div>
+</section>
+
+<section id="typography-options">
+  <div class="document-content">
+    <h5><span class="step">Typography</span></h5>
+    <p><strong>Body Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>H1/H2/H3/H4/H5/H6 Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><img src="images/wp_theme_options3.jpg"></p>
+  </div>
+</section>
+
+<section id="logo-options">
+  <div class="document-content">
+    <h5><span class="step">Logo setting</span></h5>
+    <p><strong>Logo</strong> - Select an image file for your logo.</p>
+    <p><strong>favicon</strong> - Select an image file for your favicon.</p>
+    <p><img src="images/wp_theme_options4.jpg"></p>
+  </div>
+</section>
+
+<section id="header-options">
+  <div class="document-content">
+    <h5><span class="step">Header setting</span></h5>
+    <p><strong>Header Layout</strong> - Select header layout in your site.</p>
+    <p><img src="images/wp_theme_options5.jpg"></p>
+  </div>
+</section>
+
+<section id="main-menu-options">
+  <div class="document-content">
+    <h5><span class="step">Main Menu setting</span></h5>
+    <p><strong>Fixed</strong> - Enable/Disable fixed menu.</p>
+    <p><strong>Stick</strong> - Enable/Disable stick menu.</p>
+    <p><strong>First Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Level Font Options</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Background</strong> - Seclect background for menu.</p>
+    <p><strong>Background Sub Level</strong> - Seclect background for dropdown menu.</p>
+    <p><img src="images/wp_theme_options6.jpg"></p>
+  </div>
+</section>
+
+<section id="footer-options">
+  <div class="document-content">
+    <h5><span class="step">Footer setting</span></h5>
+    <p><strong>Footer Layout</strong> - Select footer layout in your site.</p>
+    <p><strong>Footer Top Margin</strong> - Enter the value of margin for Footer Top.</p>
+    <p><strong>Footer Top Padding</strong> - Enter the value of padding for Footer Top.</p>
+    <p><strong>Footer Background</strong> - Seclect background for Footer .</p>
+    <p><strong>Font Options title</strong> - Set value of Font Family, Font Subsets, etc. for Footer Title.</p>
+    <p><strong>Font Options</strong> - Set value of Font Family, Font Subsets, etc. for Footer Font.</p>
+    <p><img src="images/wp_theme_options7.jpg"></p>
+    <p><img src="images/wp_theme_options8.jpg"></p>
+  </div>
+</section>
+
+<section id="title-bar-options">
+  <div class="document-content">
+    <h5><span class="step">Title Bar setting</span></h5>
+    <p><strong>Dimensions (Height) Option</strong> - Enter the value of Height for Title Bar.</p>
+    <p><strong>Padding</strong> - Enter the value of padding for Title Bar.</p>
+    <p><strong>Background</strong> - Seclect background for Title Bar.</p>
+    <p><strong>Canvas Style</strong> - Seclect canvas style for Title Bar ( Snow - Particles - Animator ).</p>
+    <p><strong>Title Bar Heading</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Title Bar Path</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Sub Text</strong> - Enter sub text of Title Bar.</p>
+    <p><strong>Sub Text Format</strong> - Set value of Font Family, Font Subsets, etc.</p>
+    <p><strong>Delimiter</strong> - Enter Delimiter of page breadcrumb in Title Bar.</p>
+    <p><img src="images/wp_theme_options9.jpg"></p>
+  </div>
+</section>
+
+<section id="blog-options">
+  <div class="document-content">
+    <h5><span class="step">Blog setting</span></h5>
+    <p><strong>Select Layout</strong> - Select layout of blog.</p>
+    <p><strong>Content Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Sidebar Right Column</strong> - Enter class bootstrap content column.</p>
+    <p><strong>Read More Text</strong> - Enter text of label button read more in blog.</p>
+    <p><strong>Show share</strong> - Show or not share on your single blog.</p>
+    <p><strong>Show Navigation</strong> - Show or not post navigation on your single blog.</p>
+    <p><strong>Show Author</strong> - Show or not post author on your single blog.</p>
+    <p><strong>Show Comment</strong> - Show or not post comment on your single blog.</p>
+    <p><img src="images/wp_theme_options10.jpg"></p>
+  </div>
+</section>
+
+<section id="page-options">
+  <div class="document-content">
+    <h5><span class="step">Page setting</span></h5>
+    <p><strong>Show Page Comment</strong> - Show or not page comment on your page.</p>
+    <p><img src="images/wp_theme_options11.jpg"></p>
+  </div>
+</section>
+
+<section id="custom-css">
+  <div class="document-content">
+    <h5><span class="step">Custom CSS</span></h5>
+    <p><strong>Custom CSS Code</strong> - Quickly add some CSS to your theme by adding it to this block.</p>
+    <p><img src="images/wp_theme_options12.jpg"></p>
+  </div>
+</section>
+
+<section id="contact-form-settings">
+	<div class="document-content">
+   <h5><span class="step">Contact Forms Settings</span></h5>
+   <p>You can do step by step as image below to build contact form</p>
+   <p><img src="images/wp_contact_form1.jpg"></p>
+   <p><img src="images/wp_contact_form2.jpg"></p>
+   <p>You can visit <a href="https://wordpress.org/plugins/contact-form-7/" target="_blank">Contact Form 7 Plugin</a> to further details.</p>
+   <p>Or copy and paste content to <b>Form</b> field like this:</p>
+   <p>Example: Value Content for Contact form</p>
+   <p><textarea data-lang="html">
+     <div class="row">
+ <div class="col-sm-6 input">
+    [text* your-name class:input_field placeholder "Name *"]
+ </div>
+
+<div class="col-sm-6 input">
+   [email* your-email class:input_field placeholder "Email *"]
+ </div>
+</div>
+
+<div class="row">
+<div class="col-sm-12 input">
+  [text your-subject class:input_field placeholder "Subject"]
+</div>
+</div>
+
+<div class="row">
+<div class="col-sm-12 input">
+  [textarea your-message id:your-message class:input_field placeholder "Message"]
+</div>
+</div>
+
+<div class="row">
+<div class="col-sm-12">
+ [submit class:button "SEND"]
+</div>
+</div>
+   </textarea></p>
+</section>
+
+			<section id="mailchimp-setting">
+					<div class="document-content">
+          <h5><span class="step">Mail Chimp Settings</span></h5>
+					<p><strong>Step 1</strong> Go to <b>MailChimp for WP > MailChimp Settings</b></p>
+					<p><img src="images/wp_mailchimp1.png"></p>
+					<p><strong>Step 2</strong></p>
+					<p><img src="images/wp_mailchimp2.png"></p>
+					<p><strong>Step 3</strong></p>
+					<p><img src="images/wp_mailchimp3.png"></p>
+					<p><strong>Step 4</strong></p>
+					<p><img src="images/wp_mailchimp4.png"></p>
+					<p><strong>Step 5</strong></p>
+					<p><img src="images/wp_mailchimp5.png"></p>
+					<p><strong>Step 6</strong></p>
+					<p><img src="images/wp_mailchimp6.png"></p>
+			</section>
+
+      <section id="woocommerce">
+        <div class="document-content">
+         <h5><span class="step"> Set Up WooCommerce ( eShop )</span></h5>
+         <p>Najma themes is 100% compatible with the WooCommerce plugin for WordPress.
+          It includes full design integration of the WooCommerce pages, shortcodes and widgets.</p>
+         <p>If you want to use Woocommerce you will have to install the plugin, to do so go to <strong> Plugins > Add New , search for Woocommerce.
+          The Plugin you need to install is WooCommerce - excelling eCommerce by WooThemes</strong> </p>
+         <p><img src="images/woocommerce1.png"></p>
+         <p>For full documentation visit the following websites:</p>
+         <ul>
+  					<li> <a href="http://www.woothemes.com/woocommerce/">WooCommerce Plugin Page</a></li>
+  					<li> <a href="http://docs.woothemes.com/documentation/plugins/woocommerce/woocommerce-user-guide/getting-started/">WooCommerce Documentation</a></li>
+  					<li> <a href="http://wordpress.org/support/plugin/woocommerce">WooCommerce Community Forums</a></li>
+  					<li> <a href="http://docs.woothemes.com/document/woocommerce-shortcodes/">WooCommerce Builtin Shortcodes</a></li>
+  				</ul>
+      </section>
+
+      <section id="update-theme">
+				<div class="document-content">
+          <h5><span class="step">Theme Update via WordPress</span></h5>
+          <p>Updating the theme via WordPress is very similar to the install process via WordPress.</p>
+          <p>Follow the steps below to update your theme via WordPress:</p>
+          <p><strong>Step 1</strong> - Log into your WordPress Dasrdoard.</p>
+          <p><strong>Step 2</strong> - Go to Appearance > Themes.</p>
+          <p><strong>Step 3</strong> - Deactivate the Najma Theme by simply activating a different theme. Once you activate a different theme, you can delete the Najma theme.</p>
+          <p><strong>Step 4</strong> - Delete the Najma Theme. Do not worry, your content will not be lost!</p>
+          <p><strong>Step 5</strong> - Then simply upload the new Najma.zip” file in the Appearance > Themes section. Click on the Install Themes tab at the top and choose to upload the zip file. You have this step explained in section: Theme Installation via WordPress.</p>
+
+          <h5><span class="step">Theme Update via FTP</span></h5>
+          <p>Updating the theme via FTP is very similar to the install process via FTP.</p>
+          <p>Follow the steps below to update your theme via FTP:</p>
+          <p><strong>Step 1</strong> - Go to .../wp-content > themes location on your server using a FTP client and backup your "Najma" theme folder by saving it to your computer, or you can choose to simply delete it. Your content will not be lost.</p>
+          <p><strong>Step 2</strong> - Download the new version of Najma theme from your Themeforest and retrieve Najma folder by unpacking the zip that you download from Themeforest and Najma_(version.number).zip.</p>
+          <p><strong>Step 3</strong> - Then simply drag and drop the new "Najma" theme folder into .../wp-content > themes location. Choose to “Replace” the current one if you did not delete it.</p>
+          <p><strong>Step 4</strong> - Log into your WordPress Dasrdoard, go to Appearance > Themes and activate the new Najma theme.
+
+          <h2>Thank you for purchasing our theme</h2>
+          <p>If you have any questions that are beyond the scope of this documentation or have any troubles configuring your website applications with the above settings you can contact the MotivoWeb Support Team by signing up and submit a new topic. MotivoWeb Support Team will be glad to assist you.</p>
+          Please Send Email: <a href="mailto:info@motivoweb.com">info@motivoweb.com</a></p>
+          <p><strong>Thanks so much for purchasing Najma!</strong></p>
+
+        </div>
+			</section>
+</body>
+</html>
